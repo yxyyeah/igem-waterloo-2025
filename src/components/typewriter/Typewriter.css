@@ -1,0 +1,14 @@
+.typewriter-text {
+  white-space: pre-wrap; /* Allows multi-line text */
+  font-family: monospace; /* Optional: typewriter font */
+}
+
+.typewriter-cursor {
+  display: inline-block;
+  animation: blink 1s step-start infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}

@@ -20,6 +20,7 @@ import {
   Software,
   Sustainability,
 } from "./contents";
+import { Playground } from "./contents/playground";
 
 interface Base {
   name: string | undefined;
@@ -203,6 +204,13 @@ const Pages: (Page | Folder)[] = [
         lead: "Describe how you have evaluated your project ideas against one or more of the SDGs.",
       },
     ],
+  },
+  {
+    name: "Playground",
+    title: "Playground",
+    path: "/playground",
+    component: Playground,
+    lead: "Playground is a space for testing components and features. Feel free to experiment here!",
   },
 ];
 

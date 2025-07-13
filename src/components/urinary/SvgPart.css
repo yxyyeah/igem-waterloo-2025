@@ -1,0 +1,23 @@
+.svg-part {
+  transition: transform 0.2s ease, filter 0.2s ease;
+  transform-origin: 41% 70%;
+  cursor: pointer;
+}
+.svg-part#kidney_left {
+  transform-origin: 10% 10%;
+}
+.svg-part#kidney_right {
+  transform-origin: 70% 10%;
+}
+
+.svg-part.hovered {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 50px rgb(255, 255, 255));
+}
+.svg-part.hovered#bladder {
+  transform: scale(1.5);
+  filter: drop-shadow(0 0 50px rgba(255, 252, 186, 0.898));
+}
+.svg-part.hovered#bones {
+  filter: drop-shadow(0 0 5px rgb(255, 255, 255));
+}
