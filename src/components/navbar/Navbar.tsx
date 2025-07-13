@@ -33,7 +33,7 @@ export function Navbar() {
           title={item.name}
           id={`page-${pageIndex}`}
           show={dropdownHovered} // Show the dropdown when hovered
-          onMouseEnter={() => setDropdownHovered(true)}  // Show on hover
+          onMouseEnter={() => setDropdownHovered(true)} // Show on hover
           onMouseLeave={() => setDropdownHovered(false)} // Hide on mouse leave
           className="dropdown-animated"
         >

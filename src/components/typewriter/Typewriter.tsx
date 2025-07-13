@@ -37,7 +37,7 @@ export default function Typewriter({
           setIndex(0);
         }
       },
-      { threshold: 0.1 }
+      { threshold: 0.1 },
     );
 
     if (containerRef.current) {

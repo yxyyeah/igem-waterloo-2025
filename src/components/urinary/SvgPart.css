@@ -1,5 +1,7 @@
 .svg-part {
-  transition: transform 0.2s ease, filter 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    filter 0.2s ease;
   transform-origin: 41% 70%;
   cursor: pointer;
 }

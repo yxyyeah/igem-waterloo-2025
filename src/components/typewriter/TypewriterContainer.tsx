@@ -1,8 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import Typewriter, { TypewriterProps } from "./Typewriter";
 
-
-
 export default function TypewriterContainer({
   text,
   speed = 100,
@@ -40,10 +38,16 @@ export default function TypewriterContainer({
       </div>
 
       {/* Visible typewriter container */}
-      <div
-        style={{ height: height*1.2 }}
-      >
-        <Typewriter text={text} speed={speed} loop={loop} cursor={cursor} cursorChar={cursorChar} className={className} retype={retype}/>
+      <div style={{ height: height * 1.2 }}>
+        <Typewriter
+          text={text}
+          speed={speed}
+          loop={loop}
+          cursor={cursor}
+          cursorChar={cursorChar}
+          className={className}
+          retype={retype}
+        />
       </div>
     </>
   );

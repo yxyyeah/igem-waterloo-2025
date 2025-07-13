@@ -1,7 +1,9 @@
 /* Fancy Navbar Styles */
 .fancy-navbar {
   background: linear-gradient(to right, #004e92, #00c896);
-  transition: background 0.3s ease, padding 0.3s ease;
+  transition:
+    background 0.3s ease,
+    padding 0.3s ease;
   padding: 0.75rem 1rem;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
 }
@@ -29,7 +31,9 @@
   font-weight: 500;
   margin-left: 1rem;
   position: relative;
-  transition: color 0.3s ease, transform 0.3s;
+  transition:
+    color 0.3s ease,
+    transform 0.3s;
   opacity: 0;
   animation: fadeIn 0.6s ease forwards;
 }
@@ -74,7 +78,9 @@
 /* Animate dropdown menu*/
 .dropdown-animated .dropdown-menu {
   opacity: 0;
-  transition: opacity 500ms ease, transform 500ms ease;
+  transition:
+    opacity 500ms ease,
+    transform 500ms ease;
   pointer-events: none;
   visibility: hidden;
   position: absolute;
@@ -104,7 +110,10 @@
   color: #ffffff;
   font-weight: 500;
   padding: 0.5rem 1rem;
-  transition: background 0.3s ease, transform 0.3s ease, color 0.3s ease;
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease,
+    color 0.3s ease;
   animation: dropdownFade 0.5s ease both;
   position: relative;
 }
@@ -133,11 +142,21 @@
 }
 
 /* Animate each dropdown item slightly delayed */
-.dropdown-animated .dropdown-item:nth-child(1) { animation-delay: 0.05s; }
-.dropdown-animated .dropdown-item:nth-child(2) { animation-delay: 0.1s; }
-.dropdown-animated .dropdown-item:nth-child(3) { animation-delay: 0.15s; }
-.dropdown-animated .dropdown-item:nth-child(4) { animation-delay: 0.2s; }
-.dropdown-animated .dropdown-item:nth-child(5) { animation-delay: 0.25s; }
+.dropdown-animated .dropdown-item:nth-child(1) {
+  animation-delay: 0.05s;
+}
+.dropdown-animated .dropdown-item:nth-child(2) {
+  animation-delay: 0.1s;
+}
+.dropdown-animated .dropdown-item:nth-child(3) {
+  animation-delay: 0.15s;
+}
+.dropdown-animated .dropdown-item:nth-child(4) {
+  animation-delay: 0.2s;
+}
+.dropdown-animated .dropdown-item:nth-child(5) {
+  animation-delay: 0.25s;
+}
 /* Add more as needed */
 
 @keyframes dropdownFade {

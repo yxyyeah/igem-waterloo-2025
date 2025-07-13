@@ -4,9 +4,9 @@ import "./FloatingTrail.css";
 interface FloatingTrailProps {
   icon: React.ReactNode;
   count?: number;
-  speed?: number;  // duration in seconds for the entire group to scroll fully
-  size?: number;   // width/height of each icon
-  gap?: number;    // horizontal gap in px between icons
+  speed?: number; // duration in seconds for the entire group to scroll fully
+  size?: number; // width/height of each icon
+  gap?: number; // horizontal gap in px between icons
 }
 
 export default function FloatingTrail({

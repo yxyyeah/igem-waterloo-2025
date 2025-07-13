@@ -15,7 +15,7 @@ export default function Counter({
   const [count, setCount] = useState(0);
 
   // Calculate how many steps to reach max in durationSeconds
-  const totalSteps = Math.ceil((durationSeconds * 1000) / (intervalMs+5));
+  const totalSteps = Math.ceil((durationSeconds * 1000) / (intervalMs + 5));
   const step = max / totalSteps;
 
   useEffect(() => {

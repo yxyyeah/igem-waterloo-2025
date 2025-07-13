@@ -24,11 +24,7 @@ export default function SvgPart({
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
     >
-      {complexEffect && hovered ? (
-        replacementContent
-      ) : (
-        children
-      )}
+      {complexEffect && hovered ? replacementContent : children}
     </g>
   );
 }
