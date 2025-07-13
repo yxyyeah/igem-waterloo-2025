@@ -1,0 +1,152 @@
+/* Fancy Navbar Styles */
+.fancy-navbar {
+  background: linear-gradient(to right, #004e92, #00c896);
+  transition: background 0.3s ease, padding 0.3s ease;
+  padding: 0.75rem 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-scrolled {
+  background: linear-gradient(to right, #006644, #00b36e);
+  padding: 0.5rem 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.brand-glow {
+  font-weight: bold;
+  color: #ffffff !important;
+  font-size: 1.5rem;
+  text-shadow: 0 0 5px rgba(255, 255, 255, 0.4);
+  transition: text-shadow 0.3s ease;
+}
+
+.brand-glow:hover {
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.7);
+}
+
+.fade-in-nav .nav-link {
+  color: #ffffff !important;
+  font-weight: 500;
+  margin-left: 1rem;
+  position: relative;
+  transition: color 0.3s ease, transform 0.3s;
+  opacity: 0;
+  animation: fadeIn 0.6s ease forwards;
+}
+
+/* Animated underline on hover */
+.fade-in-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -3px;
+  left: 0;
+  background-color: #ffffff;
+  transition: width 0.3s ease;
+}
+
+/* no toggle arrow on dropdown items */
+.dropdown-toggle::after {
+  display: none !important;
+}
+
+.fade-in-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+.fade-in-nav .nav-link:hover {
+  color: #caffbf !important;
+  transform: translateY(-2px);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Animate dropdown menu*/
+.dropdown-animated .dropdown-menu {
+  opacity: 0;
+  transition: opacity 500ms ease, transform 500ms ease;
+  pointer-events: none;
+  visibility: hidden;
+  position: absolute;
+  z-index: 1000;
+}
+
+.dropdown-animated .dropdown-menu.show {
+  opacity: 0.9;
+  transform: translateY(-2px) translateX(10px);
+  pointer-events: auto;
+  visibility: visible;
+}
+
+/* Dropdown menu */
+.dropdown-animated .dropdown-menu {
+  background: linear-gradient(to right, #107ad6, #00c896);
+  border: none;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  padding: 0.5rem 0;
+  min-width: 12rem;
+  overflow: hidden;
+}
+
+/* Dropdown item styling */
+.dropdown-animated .dropdown-item {
+  color: #ffffff;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  transition: background 0.3s ease, transform 0.3s ease, color 0.3s ease;
+  animation: dropdownFade 0.5s ease both;
+  position: relative;
+}
+
+/* Hover effect for dropdown item */
+.dropdown-animated .dropdown-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #caffbf;
+  transform: translateX(5px);
+}
+
+/* Optional: Underline glow on hover */
+.dropdown-animated .dropdown-item::after {
+  content: "";
+  position: absolute;
+  bottom: 4px;
+  left: 1rem;
+  width: 0;
+  height: 2px;
+  background-color: #ffffff;
+  transition: width 0.3s ease;
+}
+
+.dropdown-animated .dropdown-item:hover::after {
+  width: calc(100% - 2rem);
+}
+
+/* Animate each dropdown item slightly delayed */
+.dropdown-animated .dropdown-item:nth-child(1) { animation-delay: 0.05s; }
+.dropdown-animated .dropdown-item:nth-child(2) { animation-delay: 0.1s; }
+.dropdown-animated .dropdown-item:nth-child(3) { animation-delay: 0.15s; }
+.dropdown-animated .dropdown-item:nth-child(4) { animation-delay: 0.2s; }
+.dropdown-animated .dropdown-item:nth-child(5) { animation-delay: 0.25s; }
+/* Add more as needed */
+
+@keyframes dropdownFade {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

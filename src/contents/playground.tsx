@@ -1,7 +1,6 @@
 import CounterAnimation from "../components/CounterAnimation";
 import FloatingTrail from "../components/floatingtrail/FloatingTrail";
 import Typewriter from "../components/typewriter/Typewriter";
-import TypewriterContainer from "../components/typewriter/TypewriterContainer";
 import InteractiveUrinary from "../components/urinary/InteractiveUrinary";
 import bacteriophage from "../../public/resource/bacteriophage.gif";
 
