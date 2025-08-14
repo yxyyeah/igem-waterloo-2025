@@ -1,5 +1,7 @@
-body {
-  padding-top: 56px;
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Inter", sans-serif;
 }
 
 .left-aligned {

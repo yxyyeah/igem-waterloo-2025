@@ -1,5 +1,7 @@
 import { defineConfig, loadEnv } from "vite";
 import react from "@vitejs/plugin-react";
+import svgr from "vite-plugin-svgr";
+import tailwindcss from "@tailwindcss/vite";
 
 function stringToSlug(string: string): string {
   let slug = String(string).toLowerCase();
@@ -16,6 +18,6 @@ export default () => {
   const env = loadEnv("dev", process.cwd());
   return defineConfig({
     base: `/${stringToSlug(env.VITE_TEAM_NAME)}/`,
-    plugins: [react()],
+    plugins: [react(), svgr(), tailwindcss()],
   });
 };

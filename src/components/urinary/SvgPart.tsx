@@ -20,7 +20,7 @@ export default function SvgPart({
   return (
     <g
       id={id}
-      className={`svg-part ${hovered ? "hovered" : ""}`}
+      // className={`svg-part ${hovered ? "hovered" : ""}`}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
     >
