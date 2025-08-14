@@ -1,12 +1,12 @@
-import UreterRight from "./parts/UreterRight";
-import UreterLeft from "./parts/UreterLeft";
-import KidneyLeft from "./parts/KidneyLeft";
-import KidneyRight from "./parts/KidneyRight";
-import Bones from "./parts/Bones";
-import Bladder from "./parts/Bladder";
+// import UreterRight from "./parts/UreterRight";
+// import UreterLeft from "./parts/UreterLeft";
+// import KidneyLeft from "./parts/KidneyLeft";
+// import KidneyRight from "./parts/KidneyRight";
+// import Bones from "./parts/Bones";
+// import Bladder from "./parts/Bladder";
 
-import SvgPart from "./SvgPart";
-import BladderWithEffect from "./parts/BladderWithEffect";
+// import SvgPart from "./SvgPart";
+// import BladderWithEffect from "./parts/BladderWithEffect";
 
 export default function InteractiveUrinary() {
   return (
