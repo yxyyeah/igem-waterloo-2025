@@ -9,12 +9,12 @@ import textSvg from "../assets/sampletext.svg?react";
 import MagnifyingGlass from "../assets/magnifyingGlass.svg?react";
 import CatheterSmall from "../assets/catheterSmall.svg?react";
 import CatheterZoom from "../assets/catheterZoom.svg?react";
-import Catheter2 from "../assets/catheter2.svg?react";
-import Catheter3 from "../assets/catheter3.svg?react";
-import Catheter4 from "../assets/catheter4.svg?react";
-import Catheter5 from "../assets/catheter5.svg?react";
-import Catheter6 from "../assets/catheter6.svg?react";
-import Catheter7 from "../assets/catheter7.svg?react";
+import Catheter2 from "../assets/Catheter2.svg?react";
+import Catheter3 from "../assets/Catheter3.svg?react";
+import Catheter4 from "../assets/Catheter4.svg?react";
+import Catheter5 from "../assets/Catheter5.svg?react";
+import Catheter6 from "../assets/Catheter6.svg?react";
+import Catheter7 from "../assets/Catheter7.svg?react";
 
 gsap.registerPlugin(ScrollTrigger);
 
