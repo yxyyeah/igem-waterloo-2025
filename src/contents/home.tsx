@@ -9,6 +9,12 @@ import textSvg from "../assets/sampletext.svg?react";
 import MagnifyingGlass from "../assets/magnifyingGlass.svg?react";
 import CatheterSmall from "../assets/catheterSmall.svg?react";
 import CatheterZoom from "../assets/catheterZoom.svg?react";
+import Catheter2 from "../assets/catheter2.svg?react";
+import Catheter3 from "../assets/catheter3.svg?react";
+import Catheter4 from "../assets/catheter4.svg?react";
+import Catheter5 from "../assets/catheter5.svg?react";
+import Catheter6 from "../assets/catheter6.svg?react";
+import Catheter7 from "../assets/catheter7.svg?react";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -58,11 +64,83 @@ export function Home() {
 
     const tl_mag = gsap.timeline();
     tl_mag
-      .to(
-        {},
+      .to("#catheter", {
+        opacity: 0,
+        duration: 1,
+      })
+      .fromTo(
+        "#catheter2",
+        { opacity: 0 },
         {
+          opacity: 1,
           duration: 1,
         },
+        "<",
+      )
+      .to("#catheter2", {
+        opacity: 0,
+        duration: 1,
+      })
+      .fromTo(
+        "#catheter3",
+        { opacity: 0 },
+        {
+          opacity: 1,
+          duration: 1,
+        },
+        "<",
+      )
+      .to("#catheter3", {
+        opacity: 0,
+        duration: 1,
+      })
+      .fromTo(
+        "#catheter4",
+        { opacity: 0 },
+        {
+          opacity: 1,
+          duration: 1,
+        },
+        "<",
+      )
+      .to("#catheter4", {
+        opacity: 0,
+        duration: 1,
+      })
+      .fromTo(
+        "#catheter5",
+        { opacity: 0 },
+        {
+          opacity: 1,
+          duration: 1,
+        },
+        "<",
+      )
+      .to("#catheter5", {
+        opacity: 0,
+        duration: 1,
+      })
+      .fromTo(
+        "#catheter6",
+        { opacity: 0 },
+        {
+          opacity: 1,
+          duration: 1,
+        },
+        "<",
+      )
+      .to("#catheter6", {
+        opacity: 0,
+        duration: 1,
+      })
+      .fromTo(
+        "#catheter7",
+        { opacity: 0 },
+        {
+          opacity: 1,
+          duration: 1,
+        },
+        "<",
       )
       .to("#mag", {
         rotation: 130,
@@ -71,10 +149,10 @@ export function Home() {
       })
       .to("#mag", {
         scale: 2,
-        duration: 1, // seconds
+        duration: 1,
         ease: "power1.inOut",
       })
-      .to("#catheter", {
+      .to("#catheter7", {
         opacity: 0,
         duration: 0.5,
         ease: "power1.inOut",
@@ -93,9 +171,8 @@ export function Home() {
       id: "mag",
       animation: tl_mag,
       trigger: "#scroll-container",
-      start: () => cardAnimationST.end,
-      end: "+=10%",
-      toggleActions: "play none reverse reverse",
+      start: () => cardAnimationST.end - window.innerHeight * 0.1,
+      toggleActions: "play none none reverse",
       markers: dev,
     });
   });
@@ -141,6 +218,24 @@ export function Home() {
         <div className="relative z-5">
           <div id="catheter" className="absolute inset-0">
             <CatheterSmall className="w-full h-auto rotate-[18deg] scale-155" />
+          </div>
+          <div id="catheter2" className="absolute inset-0">
+            <Catheter2 className="w-full h-auto rotate-[18deg] scale-155" />
+          </div>
+          <div id="catheter3" className="absolute inset-0">
+            <Catheter3 className="w-full h-auto rotate-[18deg] scale-155" />
+          </div>
+          <div id="catheter4" className="absolute inset-0">
+            <Catheter4 className="w-full h-auto rotate-[18deg] scale-155" />
+          </div>
+          <div id="catheter5" className="absolute inset-0">
+            <Catheter5 className="w-full h-auto rotate-[18deg] scale-155" />
+          </div>
+          <div id="catheter6" className="absolute inset-0">
+            <Catheter6 className="w-full h-auto rotate-[18deg] scale-155" />
+          </div>
+          <div id="catheter7" className="absolute inset-0">
+            <Catheter7 className="w-full h-auto rotate-[18deg] scale-155" />
           </div>
 
           <div id="catheterZoom" className="absolute inset-0">
