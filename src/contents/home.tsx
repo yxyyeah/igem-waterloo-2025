@@ -8,10 +8,12 @@ import UrinarySystem from "../assets/urinarysystem.svg?react";
 import textSvg from "../assets/sampletext.svg?react";
 import MagnifyingGlass from "../assets/magnifyingGlass.svg?react";
 import CatheterSmall from "../assets/catheterSmall.svg?react";
+import CatheterZoom from "../assets/catheterZoom.svg?react";
 
 gsap.registerPlugin(ScrollTrigger);
 
 export function Home() {
+  const dev = false;
   const [showCard1, setShowCard1] = useState(false);
   const [showCard2, setShowCard2] = useState(false);
   const [showCard3, setShowCard3] = useState(false);
@@ -36,14 +38,15 @@ export function Home() {
         },
       );
 
-    ScrollTrigger.create({
+    const cardAnimationST = ScrollTrigger.create({
       animation: tl,
+      id: "cards",
       trigger: "#scroll-container",
       start: "top 10%",
-      end: "+=4000",
+      end: "+=200%",
       pin: true,
       scrub: 1,
-      markers: true,
+      markers: dev,
       anticipatePin: 1,
       onUpdate: (self) => {
         const progress = self.progress;
@@ -51,6 +54,49 @@ export function Home() {
         setShowCard2(progress >= 0.37);
         setShowCard3(progress >= 0.48);
       },
+    });
+
+    const tl_mag = gsap.timeline();
+    tl_mag
+      .to(
+        {},
+        {
+          duration: 1,
+        },
+      )
+      .to("#mag", {
+        rotation: 130,
+        x: "60%",
+        y: "160%",
+      })
+      .to("#mag", {
+        scale: 2,
+        duration: 1, // seconds
+        ease: "power1.inOut",
+      })
+      .to("#catheter", {
+        opacity: 0,
+        duration: 0.5,
+        ease: "power1.inOut",
+      })
+      .fromTo(
+        "#catheterZoom",
+        { opacity: 0 },
+        {
+          opacity: 1,
+          duration: 0.5,
+          ease: "power1.inOut",
+        },
+        "<",
+      );
+    ScrollTrigger.create({
+      id: "mag",
+      animation: tl_mag,
+      trigger: "#scroll-container",
+      start: () => cardAnimationST.end,
+      end: "+=10%",
+      toggleActions: "play none reverse reverse",
+      markers: dev,
     });
   });
 
@@ -66,7 +112,7 @@ export function Home() {
       </div>
 
       <div id="scroll-container">
-        <div className="flex flex-row relative pt-30 pb-30">
+        <div className="flex flex-row relative pt-[10%] pb-[50%]">
           <Card
             id="card1"
             className="rotate-[-15deg] translate-x-[25%] scale-120"
@@ -85,13 +131,23 @@ export function Home() {
             textSvg={textSvg}
             showText={showCard3}
           />
-          <div className="absolute top-[40%] right-[75%] w-[50%] h-auto flex items-center justify-center rotate-[50deg]">
-            <MagnifyingGlass />
+        </div>
+        <div
+          id="mag"
+          className="absolute top-[15%] right-[75%] w-[50%] h-auto flex items-center justify-center rotate-[50deg] z-10"
+        >
+          <MagnifyingGlass />
+        </div>
+        <div className="relative z-5">
+          <div id="catheter" className="absolute inset-0">
+            <CatheterSmall className="w-full h-auto rotate-[18deg] scale-155" />
+          </div>
+
+          <div id="catheterZoom" className="absolute inset-0">
+            <CatheterZoom className="w-full h-auto -translate-y-[50%]" />
           </div>
         </div>
-        <div className="pt-[20%]">
-          <CatheterSmall className="w-full h-auto rotate-[18deg] scale-155" />
-        </div>
+        <div className="pt-[80%]"></div>
       </div>
     </>
   );

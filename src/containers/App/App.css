@@ -4,6 +4,13 @@
   --font-display: "Inter", sans-serif;
 }
 
+@layer base {
+  html,
+  body {
+    @apply overflow-x-hidden;
+  }
+}
+
 .left-aligned {
   margin-left: auto;
 }
