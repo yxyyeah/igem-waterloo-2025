@@ -56,7 +56,7 @@ export function Home() {
       anticipatePin: 1,
       onUpdate: (self) => {
         const progress = self.progress;
-        setShowCard1(progress >= 0.05);
+        setShowCard1(progress >= 0.08);
         setShowCard2(progress >= 0.37);
         setShowCard3(progress >= 0.48);
       },
@@ -64,99 +64,120 @@ export function Home() {
 
     const tl_mag = gsap.timeline();
     tl_mag
-      .to("#catheter", {
-        opacity: 0,
-        duration: 1,
-      })
+      
       .fromTo(
         "#catheter2",
         { opacity: 0 },
         {
           opacity: 1,
-          duration: 1,
-        },
-        "<",
+          duration: 0.4,
+        ease: "power2.inOut",
+        }
       )
-      .to("#catheter2", {
+      .to("#catheter", {
         opacity: 0,
-        duration: 1,
-      })
+        duration: 0.4,
+        ease: "power2.inOut",
+      },
+        "<0.01",)
+      
       .fromTo(
         "#catheter3",
         { opacity: 0 },
         {
           opacity: 1,
-          duration: 1,
-        },
-        "<",
+          duration: 0.4,
+        ease: "power2.inOut",
+        }
       )
-      .to("#catheter3", {
+      .to("#catheter2", {
         opacity: 0,
-        duration: 1,
-      })
+        duration: 0.4,
+        ease: "power2.inOut",
+      },
+        "<0.01",)
+      
       .fromTo(
         "#catheter4",
         { opacity: 0 },
         {
           opacity: 1,
-          duration: 1,
-        },
-        "<",
+          duration: 0.4,
+        ease: "power2.inOut",
+        }
       )
-      .to("#catheter4", {
+      .to("#catheter3", {
         opacity: 0,
-        duration: 1,
-      })
+        duration: 0.4,
+        ease: "power2.inOut",
+      },
+        "<0.01",)
+      
       .fromTo(
         "#catheter5",
         { opacity: 0 },
         {
           opacity: 1,
-          duration: 1,
-        },
-        "<",
+          duration: 0.4,
+        ease: "power2.inOut",
+        }
       )
-      .to("#catheter5", {
+      .to("#catheter4", {
         opacity: 0,
-        duration: 1,
-      })
+        duration: 0.4,
+        ease: "power2.inOut",
+      },
+        "<0.01",)
+      
       .fromTo(
         "#catheter6",
         { opacity: 0 },
         {
           opacity: 1,
-          duration: 1,
-        },
-        "<",
+          duration: 0.4,
+        ease: "power2.inOut",
+        }
       )
-      .to("#catheter6", {
+      .to("#catheter5", {
         opacity: 0,
-        duration: 1,
-      })
+        duration: 0.4,
+        ease: "power2.inOut",
+      },
+        "<0.01",)
+      
       .fromTo(
         "#catheter7",
         { opacity: 0 },
         {
           opacity: 1,
-          duration: 1,
-        },
-        "<",
+          duration: 0.4,
+        ease: "power2.inOut",
+        }
       )
+      .to("#catheter6", {
+        opacity: 0,
+        duration: 0.4,
+        ease: "power2.inOut",
+      },
+        "<0.01",)
       .to("#mag", {
         rotation: 130,
         x: "60%",
-        y: "160%",
+        y: "170%",
       })
       .to("#mag", {
         scale: 2,
         duration: 1,
-        ease: "power1.inOut",
+        ease: "power2.inOut",
       })
       .to("#catheter7", {
-        opacity: 0,
-        duration: 0.5,
-        ease: "power1.inOut",
-      })
+        opacity: 1,
+        duration: 1,
+        scale: 2.65,
+        ease: "power2.inOut",
+        transformOrigin: "-4% 0%",
+      },
+        "<0.2")
       .fromTo(
         "#catheterZoom",
         { opacity: 0 },
@@ -165,14 +186,20 @@ export function Home() {
           duration: 0.5,
           ease: "power1.inOut",
         },
-        "<",
-      );
+        "<0.75",
+      )
+      .to("#catheter7", {
+        opacity: 0,
+        duration: 0.5,
+        ease: "power1.inOut",
+      },
+        "<");
     ScrollTrigger.create({
       id: "mag",
       animation: tl_mag,
       trigger: "#scroll-container",
       start: () => cardAnimationST.end - window.innerHeight * 0.1,
-      toggleActions: "play none none reverse",
+      toggleActions: "play none none reset",
       markers: dev,
     });
   });
@@ -215,7 +242,7 @@ export function Home() {
         >
           <MagnifyingGlass />
         </div>
-        <div className="relative z-5">
+        <div className="relative z-5 -mt-[10%]">
           <div id="catheter" className="absolute inset-0">
             <CatheterSmall className="w-full h-auto rotate-[18deg] scale-155" />
           </div>
@@ -239,7 +266,7 @@ export function Home() {
           </div>
 
           <div id="catheterZoom" className="absolute inset-0">
-            <CatheterZoom className="w-full h-auto -translate-y-[50%]" />
+            <CatheterZoom className="w-full h-auto rotate-[18deg] -translate-y-[10%] scale-140" />
           </div>
         </div>
         <div className="pt-[80%]"></div>
