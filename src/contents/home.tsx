@@ -192,6 +192,7 @@ export function Home() {
         opacity: 0,
         duration: 0.5,
         ease: "power1.inOut",
+        force3D: true,
       },
         "<");
     ScrollTrigger.create({
@@ -261,7 +262,7 @@ export function Home() {
           <div id="catheter6" className="absolute inset-0">
             <Catheter6 className="w-full h-auto rotate-[18deg] scale-155" />
           </div>
-          <div id="catheter7" className="absolute inset-0">
+          <div id="catheter7" className="absolute inset-0 will-change-transform will-change-opacity">
             <Catheter7 className="w-full h-auto rotate-[18deg] scale-155" />
           </div>
 
