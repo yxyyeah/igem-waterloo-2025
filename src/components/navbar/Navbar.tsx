@@ -23,7 +23,7 @@ export function Navbar() {
 
   const pages = Pages.map((item, pageIndex) => {
     if ("folder" in item && item.folder) {
-      const [dropdownHovered, setDropdownHovered] = useState(false);  // eslint-disable-line react-hooks/rules-of-hooks
+      const [dropdownHovered, setDropdownHovered] = useState(false); // eslint-disable-line react-hooks/rules-of-hooks
 
       const folderItems = item.folder.map((subpage, subpageIndex) => {
         if (subpage.path) {
