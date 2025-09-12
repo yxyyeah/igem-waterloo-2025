@@ -11,7 +11,7 @@ export function MarsRover(props: any) {
     "https://static.igem.wiki/teams/5572/public/rover-processed.glb",
     (loader) => {
       const dracoLoader = new DRACOLoader();
-      dracoLoader.setDecoderPath("https://www.gstatic.com/draco/v1/decoders/");
+      dracoLoader.setDecoderPath("draco/");
       loader.setDRACOLoader(dracoLoader);
     },
   );
