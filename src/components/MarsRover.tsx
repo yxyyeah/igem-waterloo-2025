@@ -2,10 +2,21 @@
 
 import { useLoader } from "@react-three/fiber";
 import { Mesh } from "three";
+import { DRACOLoader } from "three/examples/jsm/loaders/DRACOLoader.js";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 
 export function MarsRover(props: any) {
-  const { nodes, materials } = useLoader(GLTFLoader, "rover.glb");
+  const gltf = useLoader(
+    GLTFLoader,
+    "rover-processed.glb",
+    (loader) => {
+      const dracoLoader = new DRACOLoader();
+      dracoLoader.setDecoderPath("https://www.gstatic.com/draco/v1/decoders/"); 
+      loader.setDRACOLoader(dracoLoader);
+    }
+  );
+
+  const { nodes, materials } = gltf;
   return (
     <group {...props} dispose={null}>
       <mesh
@@ -66,4 +77,3 @@ export function MarsRover(props: any) {
   );
 }
 
-// useGLTF.preload('../assets/24584_Curiosity_static.glb')
