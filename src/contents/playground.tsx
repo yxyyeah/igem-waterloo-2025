@@ -11,6 +11,7 @@ export function Playground() {
   return (
     <>
       <div
+        className="bg-white/20 rounded-xl shadow-lg p-6"
         onWheel={(e) => e.stopPropagation()}
         onTouchMove={(e) => e.stopPropagation()}
         style={{ height: "100vh" }}
