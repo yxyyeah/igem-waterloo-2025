@@ -64,102 +64,120 @@ export function Home() {
 
     const tl_mag = gsap.timeline();
     tl_mag
-      
+
       .fromTo(
         "#catheter2",
         { opacity: 0 },
         {
           opacity: 1,
           duration: 0.4,
-        ease: "power2.inOut",
-        }
+          ease: "power2.inOut",
+        },
       )
-      .to("#catheter", {
-        opacity: 0,
-        duration: 0.4,
-        ease: "power2.inOut",
-      },
-        "<0.01",)
-      
+      .to(
+        "#catheter",
+        {
+          opacity: 0,
+          duration: 0.4,
+          ease: "power2.inOut",
+        },
+        "<0.01",
+      )
+
       .fromTo(
         "#catheter3",
         { opacity: 0 },
         {
           opacity: 1,
           duration: 0.4,
-        ease: "power2.inOut",
-        }
+          ease: "power2.inOut",
+        },
       )
-      .to("#catheter2", {
-        opacity: 0,
-        duration: 0.4,
-        ease: "power2.inOut",
-      },
-        "<0.01",)
-      
+      .to(
+        "#catheter2",
+        {
+          opacity: 0,
+          duration: 0.4,
+          ease: "power2.inOut",
+        },
+        "<0.01",
+      )
+
       .fromTo(
         "#catheter4",
         { opacity: 0 },
         {
           opacity: 1,
           duration: 0.4,
-        ease: "power2.inOut",
-        }
+          ease: "power2.inOut",
+        },
       )
-      .to("#catheter3", {
-        opacity: 0,
-        duration: 0.4,
-        ease: "power2.inOut",
-      },
-        "<0.01",)
-      
+      .to(
+        "#catheter3",
+        {
+          opacity: 0,
+          duration: 0.4,
+          ease: "power2.inOut",
+        },
+        "<0.01",
+      )
+
       .fromTo(
         "#catheter5",
         { opacity: 0 },
         {
           opacity: 1,
           duration: 0.4,
-        ease: "power2.inOut",
-        }
+          ease: "power2.inOut",
+        },
       )
-      .to("#catheter4", {
-        opacity: 0,
-        duration: 0.4,
-        ease: "power2.inOut",
-      },
-        "<0.01",)
-      
+      .to(
+        "#catheter4",
+        {
+          opacity: 0,
+          duration: 0.4,
+          ease: "power2.inOut",
+        },
+        "<0.01",
+      )
+
       .fromTo(
         "#catheter6",
         { opacity: 0 },
         {
           opacity: 1,
           duration: 0.4,
-        ease: "power2.inOut",
-        }
+          ease: "power2.inOut",
+        },
       )
-      .to("#catheter5", {
-        opacity: 0,
-        duration: 0.4,
-        ease: "power2.inOut",
-      },
-        "<0.01",)
-      
+      .to(
+        "#catheter5",
+        {
+          opacity: 0,
+          duration: 0.4,
+          ease: "power2.inOut",
+        },
+        "<0.01",
+      )
+
       .fromTo(
         "#catheter7",
         { opacity: 0 },
         {
           opacity: 1,
           duration: 0.4,
-        ease: "power2.inOut",
-        }
+          ease: "power2.inOut",
+        },
       )
-      .to("#catheter6", {
-        opacity: 0,
-        duration: 0.4,
-        ease: "power2.inOut",
-      },
-        "<0.01",)
+      .to(
+        "#catheter6",
+        {
+          opacity: 0,
+          duration: 0.4,
+          ease: "power2.inOut",
+        },
+        "<0.01",
+      )
       .to("#mag", {
         rotation: 130,
         x: "60%",
@@ -170,14 +188,17 @@ export function Home() {
         duration: 1,
         ease: "power2.inOut",
       })
-      .to("#catheter7", {
-        opacity: 1,
-        duration: 1,
-        scale: 2.65,
-        ease: "power2.inOut",
-        transformOrigin: "-4% 0%",
-      },
-        "<0.2")
+      .to(
+        "#catheter7",
+        {
+          opacity: 1,
+          duration: 1,
+          scale: 2.65,
+          ease: "power2.inOut",
+          transformOrigin: "-4% 0%",
+        },
+        "<0.2",
+      )
       .fromTo(
         "#catheterZoom",
         { opacity: 0 },
@@ -188,13 +209,16 @@ export function Home() {
         },
         "<0.75",
       )
-      .to("#catheter7", {
-        opacity: 0,
-        duration: 0.5,
-        ease: "power1.inOut",
-        force3D: true,
-      },
-        "<");
+      .to(
+        "#catheter7",
+        {
+          opacity: 0,
+          duration: 0.5,
+          ease: "power1.inOut",
+          force3D: true,
+        },
+        "<",
+      );
     ScrollTrigger.create({
       id: "mag",
       animation: tl_mag,
@@ -262,7 +286,10 @@ export function Home() {
           <div id="catheter6" className="absolute inset-0">
             <Catheter6 className="w-full h-auto rotate-[18deg] scale-155" />
           </div>
-          <div id="catheter7" className="absolute inset-0 will-change-transform will-change-opacity">
+          <div
+            id="catheter7"
+            className="absolute inset-0 will-change-transform will-change-opacity"
+          >
             <Catheter7 className="w-full h-auto rotate-[18deg] scale-155" />
           </div>
 

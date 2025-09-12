@@ -1,13 +1,37 @@
-import CounterAnimation from "../components/CounterAnimation";
-import FloatingTrail from "../components/floatingtrail/FloatingTrail";
-import Typewriter from "../components/typewriter/Typewriter";
-import InteractiveUrinary from "../components/urinary/InteractiveUrinary";
-import bacteriophage from "/resource/bacteriophage.gif";
+import { Canvas } from "@react-three/fiber";
+import { MarsRover } from "../components/MarsRover";
+import {
+  AccumulativeShadows,
+  RandomizedLight,
+  Environment,
+  CameraControls,
+} from "@react-three/drei";
 
 export function Playground() {
   return (
     <>
-      <CounterAnimation max={4354352} durationSeconds={5} intervalMs={10} />
+      <div
+        onWheel={(e) => e.stopPropagation()}
+        onTouchMove={(e) => e.stopPropagation()}
+        style={{ height: "100vh" }}
+      >
+        <Canvas shadows camera={{ position: [5, 0, 5], fov: 35 }}>
+          <ambientLight intensity={Math.PI} />
+          <MarsRover />
+          <AccumulativeShadows
+            position={[0, -0.5, 0]}
+            temporal
+            frames={100}
+            alphaTest={0.75}
+            opacity={0.9}
+          >
+            <RandomizedLight radius={6} position={[5, 5, -10]} bias={0.001} />
+          </AccumulativeShadows>
+          <CameraControls />
+          <Environment preset="city" />
+        </Canvas>
+      </div>
+      {/* <CounterAnimation max={4354352} durationSeconds={5} intervalMs={10} />
       <div className="bg-primary p-3 rounded w-75 text-wrap">
         <Typewriter
           text={`Clearly Define Your Project: Explain your project's goals, methodology, and expected outcomes in a clear and concise manner.
@@ -31,7 +55,7 @@ Have Fun and Learn! iGEM is a unique opportunity to learn, grow, and contribute 
         speed={100}
         size={50}
         gap={15}
-      />
+      /> */}
     </>
   );
 }

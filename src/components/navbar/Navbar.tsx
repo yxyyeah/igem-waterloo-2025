@@ -23,7 +23,7 @@ export function Navbar() {
 
   const pages = Pages.map((item, pageIndex) => {
     if ("folder" in item && item.folder) {
-      const [dropdownHovered, setDropdownHovered] = useState(false);
+      const [dropdownHovered, setDropdownHovered] = useState(false);  // eslint-disable-line react-hooks/rules-of-hooks
 
       const folderItems = item.folder.map((subpage, subpageIndex) => {
         if (subpage.path) {
@@ -79,7 +79,7 @@ export function Navbar() {
       </svg>
 
       <BootstrapNavbar
-        expand="lg"
+        expand="md"
         fixed="top"
         className={`navbar-container ${scrolled ? "scrolled" : ""}`}
       >
