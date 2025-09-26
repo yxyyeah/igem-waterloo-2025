@@ -45,7 +45,7 @@ const App = () => {
       <div
         className="px-0 font-display"
         style={{
-          minHeight: "1000vh",
+          minHeight: "100vh",
           paddingTop: "100px",
           borderRadius: "12px 12px 0 0",
           background: "#112031",
@@ -59,17 +59,24 @@ const App = () => {
         {/* Header and PageContent */}
         <Routes>
           {Object.entries(pathMapping).map(
-            ([path, { component: Component }]) => (
-              <Route
-                key={path}
-                path={path}
-                element={
-                  <div className="container">
-                    <Component />
-                  </div>
-                }
-              />
-            ),
+            ([path, { component: Component }]) => {
+              // if this path is the lab-notebook one, append /*
+              const needsNested =
+                path === "/waterloo/lab-notebook" ||
+                path.endsWith("/lab-notebook");
+
+              return (
+                <Route
+                  key={path}
+                  path={needsNested ? `${path}/*` : path}
+                  element={
+                    <div className="container">
+                      <Component />
+                    </div>
+                  }
+                />
+              );
+            },
           )}
           <Route
             path="*"
