@@ -57,7 +57,7 @@ export const MultiTabViewer: React.FC<MultiTabViewerProps> = ({ tabs }) => {
       <div className="transparent rounded-lg shadow-lg w-full overflow-hidden">
         {/* Tabs */}
         <div className="flex pt-2">
-          {tabs.map((tab, idx) => {
+          {tabs.map((_tab, idx) => {
             const color = interpolateColor(
               gradientStops,
               idx / (tabs.length - 1 || 1),
