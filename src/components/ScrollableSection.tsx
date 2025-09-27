@@ -34,7 +34,7 @@ export const ScrollableSection: React.FC<ScrollableSectionProps> = ({
       {/* Side Navigation */}
       <div
         className="
-          fixed top-[25%] left-[10%]
+          fixed top-[25%] left-[8%]
           flex flex-col
           p-3 z-50
           group

@@ -60,20 +60,6 @@ const Pages: (Page | Folder)[] = [
     name: "Project",
     folder: [
       {
-        name: "Description",
-        title: "Project Description",
-        path: "/description",
-        component: Description,
-        lead: "Describe how and why you chose your iGEM project.",
-      },
-      {
-        name: "Engineering",
-        title: "Engineering Success",
-        path: "/engineering",
-        component: Engineering,
-        lead: "Demonstrate engineering success in a technical aspect of your project by going through at least one iteration of the engineering design cycle.",
-      },
-      {
         name: "Design",
         title: "Project Design",
         path: "/design",
@@ -100,6 +86,20 @@ const Pages: (Page | Folder)[] = [
         path: "/safety",
         component: Safety,
         lead: "Describe how your team identified and addressed potential safety issues associated with your project.",
+      },
+      {
+        name: "Description",
+        title: "Project Description",
+        path: "/description",
+        component: Description,
+        lead: "Describe how and why you chose your iGEM project.",
+      },
+      {
+        name: "Engineering",
+        title: "Engineering Success",
+        path: "/engineering",
+        component: Engineering,
+        lead: "Demonstrate engineering success in a technical aspect of your project by going through at least one iteration of the engineering design cycle.",
       },
     ],
   },
