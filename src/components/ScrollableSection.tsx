@@ -51,7 +51,7 @@ export const ScrollableSection: React.FC<ScrollableSectionProps> = ({
       {/* Side Navigation */}
       <div
         className="
-          fixed top-[20%] left-[8%]
+          fixed top-[20%] left-[2%]
           flex flex-col
           p-3 z-50
           group
@@ -100,7 +100,7 @@ export const ScrollableSection: React.FC<ScrollableSectionProps> = ({
 
       {/* Main content */}
       <div
-        className={`flex-1 ml-16 p-6 space-y-20`}
+        className={`flex-1 ml-[4%] p-6 space-y-20`}
         style={{ paddingTop: `${8 * sections.length}%` }}
       >
         {sections.map((section) => (
