@@ -1,4 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
+import WaterDrop from "../assets/waterdrop.svg?react";
+import WaterDropGrey from "../assets/waterdrop-grey.svg?react";
 
 interface SectionItem {
   id: string; // unique identifier (used for scroll anchors)
@@ -29,12 +31,27 @@ export const ScrollableSection: React.FC<ScrollableSectionProps> = ({
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  const [scrollY, setScrollY] = useState(0);
+  useEffect(() => {
+    const handleScrollY = () => {
+      setScrollY(window.scrollY);
+    };
+    window.addEventListener("scroll", handleScrollY);
+    return () => window.removeEventListener("scroll", handleScrollY);
+  }, []);
+  const isSectionPassed = (id: string) => {
+    const el = document.getElementById(id);
+    if (!el) return false;
+    return scrollY >= el.offsetTop - window.innerHeight * 0.3;
+    // 0.3 factor = activate earlier
+  };
+
   return (
     <div className="relative flex">
       {/* Side Navigation */}
       <div
         className="
-          fixed top-[25%] left-[8%]
+          fixed top-[20%] left-[8%]
           flex flex-col
           p-3 z-50
           group
@@ -45,7 +62,7 @@ export const ScrollableSection: React.FC<ScrollableSectionProps> = ({
             className={`absolute left-[7%] md:left-[6%] lg:left-[5.5%] top-0 bottom-0 border-l-2 border-dashed border-gray-400 my-[11%] z-10 ${scrolled && "left-[50%] md:left-[50%] lg:left-[50%] my-[100%] "} group-hover:left-[7%] md:group-hover:left-[6%] lg:group-hover:left-[5.5%] group-hover:my-[11%]`}
           />
           {sections.map((section) => (
-            <div className="py-3">
+            <div className="py-4">
               <button
                 key={section.id}
                 onClick={() => handleScrollIntoView(section.id)}
@@ -57,7 +74,11 @@ export const ScrollableSection: React.FC<ScrollableSectionProps> = ({
               >
                 <div className="flex flex-row">
                   <div className="basis-4/9 place-self-center p-1 z-11">
-                    {section.icon}
+                    {isSectionPassed(section.id) ? (
+                      <WaterDrop className="w-6 h-6" />
+                    ) : (
+                      <WaterDropGrey className="w-6 h-6" />
+                    )}
                   </div>
                   <div className="basis-5/9">
                     <div
@@ -84,6 +105,7 @@ export const ScrollableSection: React.FC<ScrollableSectionProps> = ({
       >
         {sections.map((section) => (
           <div
+            id={section.id}
             key={section.id}
             ref={(el) => (refs.current[section.id] = el)}
             className="scroll-mt-20"

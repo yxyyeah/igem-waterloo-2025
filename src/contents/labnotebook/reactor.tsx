@@ -2,6 +2,7 @@ import { useNavigate } from "react-router-dom";
 import WaterDropGrey from "../../assets/waterdrop-grey.svg?react";
 import WaterDrop from "../../assets/waterdrop.svg?react";
 import { ScrollableSection } from "../../components/ScrollableSection";
+import { lenisRef } from "../../utils/lenisInstance";
 
 const sections = [
   {
@@ -28,6 +29,7 @@ const sections = [
 
 export function Reactor() {
   const navigate = useNavigate();
+  lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
   return (
     <>
       <div className="relative flex flex-col items-center justify-center">

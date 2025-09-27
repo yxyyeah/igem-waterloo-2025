@@ -2,6 +2,7 @@ import { useNavigate } from "react-router-dom";
 import WaterDropGrey from "../../assets/waterdrop-grey.svg?react";
 import WaterDrop from "../../assets/waterdrop.svg?react";
 import { ScrollableSection } from "../../components/ScrollableSection";
+import { lenisRef } from "../../utils/lenisInstance";
 
 const sections = [
   {
@@ -22,12 +23,87 @@ const sections = [
     id: "assembly",
     title: "Reactor Building & Assembly",
     icon: <WaterDropGrey className="w-6 h-6" />,
-    content: <p>Assembly instructions and notes go here...</p>,
+    content: (
+      <p>
+        Assembly instructions and notes go here...Assembly instructions and
+        notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...Assembly instructions and notes go here...Assembly
+        instructions and notes go here...Assembly instructions and notes go
+        here...Assembly instructions and notes go here...Assembly instructions
+        and notes go here...
+      </p>
+    ),
   },
 ];
 
 export function Hydrogel() {
   const navigate = useNavigate();
+  lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
   return (
     <>
       <div className="relative flex flex-col items-center justify-center">

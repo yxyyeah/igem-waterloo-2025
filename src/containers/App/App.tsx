@@ -2,15 +2,15 @@ import "./App.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { Route, Routes } from "react-router-dom";
 import { getPathMapping, stringToSlug } from "../../utils";
-import { useEffect, useRef } from "react";
+import { useEffect } from "react";
 import { Navbar } from "../../components/navbar/Navbar";
 import { Header } from "../../components/Header";
 import { NotFound } from "../../components/NotFound";
 import { Footer } from "../../components/Footer";
 import { ReactLenis } from "lenis/react";
-import type { LenisRef } from "lenis/react";
 import "lenis/dist/lenis.css";
 import gsap from "gsap";
+import { lenisRef } from "../../utils/lenisInstance";
 
 const App = () => {
   const pathMapping = getPathMapping();
@@ -26,8 +26,6 @@ const App = () => {
   useEffect(() => {
     document.title = `${title || ""} | ${import.meta.env.VITE_TEAM_NAME} - iGEM ${import.meta.env.VITE_TEAM_YEAR}`;
   }, [title]);
-
-  const lenisRef = useRef<LenisRef | null>(null);
 
   useEffect(() => {
     function update(time: number) {
