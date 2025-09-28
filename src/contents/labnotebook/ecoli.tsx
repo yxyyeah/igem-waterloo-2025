@@ -1,4 +1,3 @@
-import { useNavigate } from "react-router-dom";
 import WaterDrop from "../../assets/waterdrop.svg?react";
 import EcoliPetriDish from "../../assets/ecoli-petri-dish-whole.svg?react";
 import "./ecoli.css";
@@ -9,19 +8,14 @@ import PetriDish3 from "../../assets/ecoli_subpage/3.svg?react";
 import PetriDish4 from "../../assets/ecoli_subpage/4.svg?react";
 import PetriDish5 from "../../assets/ecoli_subpage/5.svg?react";
 import { useState } from "react";
+import BackButton from "../../components/BackButton";
+import { lenisRef } from "../../utils/lenisInstance";
 
 function EcoliHome({ onSelectPage }: { onSelectPage: (idx: number) => void }) {
-  const navigate = useNavigate();
   return (
     <>
+      <BackButton path="/lab-notebook" />
       <div className="relative flex flex-col items-center justify-center">
-        <button
-          onClick={() => navigate("/lab-notebook")}
-          className="absolute top-4 left-4 text-xs px-3 py-1 rounded bg-gray-700 text-white hover:bg-gray-600 opacity-50"
-          aria-label="Back to Lab Notebook"
-        >
-          &lt; Back
-        </button>
         <div className="flex items-center justify-center text-sm md:text-2xl lg:text-4xl font-bold gap-4">
           <WaterDrop className="w-15 h-15" />
           <span>E. coli Transformation & Cultivation</span>
@@ -69,26 +63,23 @@ interface EcoliSubPageProps {
 }
 
 function EcoliSubPage({ title, imageSvg, items, onBack }: EcoliSubPageProps) {
+  lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
   return (
-    <div className="relative p-[5%]">
-      <button
-        onClick={onBack}
-        className="absolute top-4 left-4 text-xs px-3 py-1 rounded bg-gray-700 text-white hover:bg-gray-600 opacity-50"
-        aria-label="Back to Lab Notebook"
-      >
-        &lt; Back
-      </button>
-      <div className="flex flex-row">
-        <div className="basis-7/9 place-self-center justify-center text-center">
-          <div className="text-[#8F958F] text-2xl md:text-4xl lg:text-6xl font-bold underline underline-offset-[30%] leading-[130%]">
-            {title}
+    <>
+      <BackButton onBack={onBack} />
+      <div className="relative p-[5%]">
+        <div className="flex flex-row">
+          <div className="basis-7/9 place-self-center justify-center text-center">
+            <div className="text-[#8F958F] text-2xl md:text-4xl lg:text-6xl font-bold underline underline-offset-[30%] leading-[130%]">
+              {title}
+            </div>
           </div>
+          <div className="basis-2/9 place-self-center">{imageSvg}</div>
         </div>
-        <div className="basis-2/9 place-self-center">{imageSvg}</div>
-      </div>
 
-      <MultiTabViewer tabs={items} />
-    </div>
+        <MultiTabViewer tabs={items} />
+      </div>
+    </>
   );
 }
 
