@@ -50,12 +50,13 @@ export const ScrollableSection: React.FC<ScrollableSectionProps> = ({
     <div className="relative flex">
       {/* Side Navigation */}
       <div
-        className="
-          fixed top-[20%] left-[0%]
+        className={`
+          fixed top-[20%] 
           flex flex-col
           p-3 z-50
           group
-        "
+          ${!scrolled ? "left-1/2 -translate-x-1/2" : "left-0"}
+        `}
       >
         <div className="bg-white/10 rounded-lg p-2 backdrop-brightness-20">
           <div
@@ -86,7 +87,7 @@ export const ScrollableSection: React.FC<ScrollableSectionProps> = ({
                     rounded text-sm md:text-lg lg:text-xl
                     px-5 whitespace-nowrap
                     ${!scrolled ? "block" : "hidden group-hover:inline-block"}
-                `}
+                    `}
                     >
                       {section.title}
                     </div>
