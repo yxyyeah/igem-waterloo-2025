@@ -1,13 +1,6 @@
-import { Inspirations, InspirationLink } from "../components/Inspirations";
+
 
 export function Members() {
-  const links: InspirationLink[] = [
-    { year: 2024, teamName: "Waseda-Tokyo", pageName: "members" },
-    { year: 2024, teamName: "Aachen", pageName: "team" },
-    { year: 2024, teamName: "Patras", pageName: "team" },
-    { year: 2024, teamName: "DTU-Denmark", pageName: "team" },
-    { year: 2024, teamName: "Fudan", pageName: "team" },
-  ];
 
   return (
     <>
@@ -41,7 +34,6 @@ export function Members() {
             everyone shown in pictures agree to them being shown.
           </div>
         </div>
-        <Inspirations inspirationLinkList={links} />
       </div>
     </>
   );

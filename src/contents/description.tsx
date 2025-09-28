@@ -1,14 +1,4 @@
-import { Inspirations, InspirationLink } from "../components/Inspirations";
-
 export function Description() {
-  const links: InspirationLink[] = [
-    { year: 2024, teamName: "Heidelberg", pageName: "description" },
-    { year: 2024, teamName: "Marburg", pageName: "description" },
-    { year: 2024, teamName: "EPFL", pageName: "description" },
-    { year: 2024, teamName: "JU-Krakow", pageName: "description" },
-    { year: 2024, teamName: "UToronto", pageName: "description" },
-    { year: 2023, teamName: "Estonia-TUIT", pageName: "description" },
-  ];
 
   return (
     <>
@@ -59,7 +49,6 @@ export function Description() {
             </li>
           </ul>
         </div>
-        <Inspirations inspirationLinkList={links} />
       </div>
 
       <div className="row mt-4">
