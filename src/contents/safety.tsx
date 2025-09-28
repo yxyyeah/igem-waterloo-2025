@@ -2,10 +2,6 @@ import WaterDropGrey from "../assets/waterdrop-grey.svg?react";
 import WaterDrop from "../assets/waterdrop.svg?react";
 import { ScrollableSection } from "../components/ScrollableSection";
 import { lenisRef } from "../utils/lenisInstance";
-import CharlesLab from "../assets/safety_subpage/charles-lab.svg?react";
-import MaxwellLab1 from "../assets/safety_subpage/maxwell-lab-2.svg?react";
-import MaxwellLab2 from "../assets/safety_subpage/maxwell-lab-1.svg?react";
-import VelocityLab from "../assets/safety_subpage/velocity-lab.svg?react";
 
 const Line = () => (
   <div
@@ -18,6 +14,15 @@ const Line = () => (
     }}
   />
 );
+
+const CharlesLab =
+  "https://static.igem.wiki/teams/5572/public/wikiassets/safetysubpage/charles-lab.svg";
+const MaxwellLab1 =
+  "https://static.igem.wiki/teams/5572/public/wikiassets/safetysubpage/maxwell-lab-1.svg";
+const MaxwellLab2 =
+  "https://static.igem.wiki/teams/5572/public/wikiassets/safetysubpage/maxwell-lab-2.svg";
+const VelocityLab =
+  "https://static.igem.wiki/teams/5572/public/wikiassets/safetysubpage/velocity-lab.svg";
 
 const sections = [
   {
@@ -131,12 +136,11 @@ const sections = [
         <h5>Velocity Lab, University of Waterloo</h5>
         <h5>Earth Sciences & Chemistry 1, Room 232</h5>
         <Line />
-        <div>
-          <VelocityLab
-            className="w-full h-auto"
-            style={{ marginBottom: "40px" }}
-          />
-        </div>
+        <img
+          className="w-full h-auto"
+          style={{ marginBottom: "40px" }}
+          src={VelocityLab}
+        />
         <h5>Maxwell Lab, University of Toronto</h5>
         <h5>661 University Avenue, Room 1636</h5>
         <Line />
@@ -144,13 +148,14 @@ const sections = [
           className="grid grid-cols-2 gap-4"
           style={{ marginBottom: "40px" }}
         >
-          <MaxwellLab1 className="w-full h-auto" />
-          <MaxwellLab2 className="w-full h-auto" />
+          <img src={MaxwellLab1} className="w-full h-auto" />
+          <img src={MaxwellLab2} className="w-full h-auto" />
         </div>
         <h5>Charles Lab, University of Waterloo</h5>
         <h5>Biology 1, Room 377C</h5>
         <Line />
-        <CharlesLab
+        <img
+          src={CharlesLab}
           className="w-full h-auto"
           style={{ marginBottom: "40px" }}
         />
