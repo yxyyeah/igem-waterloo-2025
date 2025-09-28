@@ -16,36 +16,6 @@ interface ScrollableSectionProps {
 export const ScrollableSection: React.FC<ScrollableSectionProps> = ({
   sections,
 }) => {
-  const refs = useRef<Record<string, HTMLDivElement | null>>({});
-
-  const handleScrollIntoView = (id: string) => {
-    refs.current[id]?.scrollIntoView({ behavior: "smooth", block: "start" });
-  };
-
-  const [scrolled, setScrolled] = useState(false);
-  useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 50);
-    };
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
-
-  const [scrollY, setScrollY] = useState(0);
-  useEffect(() => {
-    const handleScrollY = () => {
-      setScrollY(window.scrollY);
-    };
-    window.addEventListener("scroll", handleScrollY);
-    return () => window.removeEventListener("scroll", handleScrollY);
-  }, []);
-  const isSectionPassed = (id: string) => {
-    const el = document.getElementById(id);
-    if (!el) return false;
-    return scrollY >= el.offsetTop - window.innerHeight * 0.3;
-    // 0.3 factor = activate earlier
-  };
-
   const sideNavRef = useRef<HTMLDivElement>(null);
   const [sideNavHeight, setSideNavHeight] = useState(0);
 
@@ -62,20 +32,57 @@ export const ScrollableSection: React.FC<ScrollableSectionProps> = ({
     }
   }, []);
 
+  const refs = useRef<Record<string, HTMLDivElement | null>>({});
+
+  const handleScrollIntoView = (id: string) => {
+    refs.current[id]?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const handleScroll = () => {
+      console.log(sideNavHeight);
+      console.log(window.scrollY);
+      setScrolled(window.scrollY > sideNavHeight);
+    };
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, [sideNavHeight]);
+
+  const [scrollY, setScrollY] = useState(0);
+  useEffect(() => {
+    const handleScrollY = () => {
+      setScrollY(window.scrollY);
+    };
+    window.addEventListener("scroll", handleScrollY);
+    return () => window.removeEventListener("scroll", handleScrollY);
+  }, []);
+  const isSectionPassed = (id: string) => {
+    const el = document.getElementById(id);
+    if (!el) return false;
+    return scrollY >= el.offsetTop - window.innerHeight * 0.3;
+    // 0.3 factor = activate earlier
+  };
+
   return (
     <div className="relative flex">
       {/* Side Navigation */}
       <div
         ref={sideNavRef}
         className={`
-          fixed top-[20%] 
+          ${scrolled ? "fixed top-[20%]" : "absolute top-0"}
           flex flex-col
           p-3 z-50
           group
           ${!scrolled ? "left-1/2 -translate-x-1/2" : "left-0"}
         `}
       >
-        <div className="bg-white/10 rounded-lg p-2 backdrop-brightness-20">
+        <div
+          className={`
+          ${scrolled ? "bg-white/10 backdrop-brightness-20" : "bg-white/1 backdrop-brightness-100"}
+          rounded-lg p-2
+          `}
+        >
           <div
             className={`absolute left-[7%] md:left-[6%] lg:left-[5.5%] top-0 bottom-0 border-l-2 border-dashed border-gray-400 my-[11%] z-10 ${scrolled && "left-[50%] md:left-[50%] lg:left-[50%] my-[100%] "} group-hover:left-[7%] md:group-hover:left-[6%] lg:group-hover:left-[5.5%] group-hover:my-[11%]`}
           />
@@ -138,7 +145,9 @@ export const ScrollableSection: React.FC<ScrollableSectionProps> = ({
             </div>
 
             {/* Content */}
-            <div className="text-gray-200">{section.content}</div>
+            <div className="text-gray-200" style={{ lineHeight: 2 }}>
+              {section.content}
+            </div>
           </div>
         ))}
       </div>

@@ -1,4 +1,4 @@
-export function Outreach() {
+export function Education() {
   return (
     <>
       <div className="row mt-4">

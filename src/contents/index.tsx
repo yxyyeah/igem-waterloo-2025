@@ -11,4 +11,4 @@ export * from "./design.tsx";
 export * from "./safety.tsx";
 // Engagement
 export * from "./integratedhumanpractices.tsx";
-export * from "./outreach.tsx";
+export * from "./education.tsx";
