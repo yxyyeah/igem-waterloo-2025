@@ -6,6 +6,7 @@ import WaterDrop from "../../assets/waterdrop.svg?react";
 import EcoliBig from "../../assets/ecoli-big.svg?react";
 import ReactorBig from "../../assets/reactor-big.svg?react";
 import HydrogelBig from "../../assets/hydrogel-big.svg?react";
+import { NextSteps } from "./nextsteps";
 
 function LabNotebookMain() {
   const navigate = useNavigate();
@@ -49,6 +50,7 @@ export function LabNotebook() {
         <Route path="reactor" element={<Reactor />} />
         <Route path="hydrogel" element={<Hydrogel />} />
       </Routes>
+      <NextSteps />
     </div>
   );
 }
