@@ -69,7 +69,7 @@ function AtomicNavigator({ data }: Props) {
     <div className="flex flex-col items-center space-y-8 pt-[3%]">
       {/* Top droplets grouped by AtomicGroup */}
       <div className="flex flex-wrap justify-center gap-12">
-        {data.map(group => {
+        {data.map((group) => {
           const [groupName, atomics] = Object.entries(group)[0];
           return (
             <div
@@ -140,7 +140,7 @@ function AtomicNavigator({ data }: Props) {
             onClick={handleNextPhase}
             className="absolute right-[20%] top-[30%] w-[8%] h-auto cursor-pointer text-[#34629A] hover:scale-130 hover:text-[#4887D3] active:text-[#1A3A5A] transition-all duration-200"
           />
-          <div className="absolute left-1/2 -top-[30%] flex flex-col items-center justify-center -translate-x-1/2 text-sm md:text-xl lg:text-2xl text-[#5B859E] font-bold">
+          <div className="absolute left-1/2 -top-[20%] flex flex-col items-center justify-center -translate-x-1/2 text-sm md:text-xl lg:text-2xl text-[#5B859E] font-bold">
             {currentPhase}
           </div>
           {/* Switch SVG based on phase */}
