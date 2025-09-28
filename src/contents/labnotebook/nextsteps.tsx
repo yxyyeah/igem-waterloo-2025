@@ -96,7 +96,7 @@ const table2 = (
       <div style={{ flex: 3, padding: "0 10px" }}>
         <p>Volume of Previous Dilution (µL)</p>
         <ul style={{ margin: 0, paddingLeft: 0 }}>
-          {[...Array(5)].map((_, i) => (
+          {[...Array(5)].map(() => (
             <li>100</li>
           ))}
         </ul>
@@ -104,7 +104,7 @@ const table2 = (
       <div style={{ flex: 2, padding: "0 10px" }}>
         <p>Volume of Diluent (µL)</p>
         <ul style={{ margin: 0, paddingLeft: 0 }}>
-          {[...Array(5)].map((_, i) => (
+          {[...Array(5)].map(() => (
             <li>900</li>
           ))}
         </ul>
@@ -462,8 +462,8 @@ function References() {
         <li id="ref5">
           Patpatia, S., Schaedig, E., Dirks, A., Paasonen, L., Skurnik, M., &
           Kiljunen, S. (2022). Rapid hydrogel-based phage susceptibility test
-          for pathogenic bacteria. Frontiers in cellular and infection
-          microbiology, 12, 1032052.{" "}
+          for pathogenic bacteria. Frontiers in cellular and infection
+          microbiology, 12, 1032052.{" "}
           <a
             href="https://doi.org/10.3389/fcimb.2022.1032052"
             target="_blank"
