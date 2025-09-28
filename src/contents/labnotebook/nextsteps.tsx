@@ -1,4 +1,6 @@
-const gap = <div style={{ marginTop: "40px" }} />;
+function gap(x?: string) {
+  return <div style={{ marginTop: x ?? "40px" }} />;
+}
 
 export function NextSteps() {
   return (
@@ -10,11 +12,12 @@ export function NextSteps() {
         }
       `}</style>
       <div className="text-white nextsteps-container">
+        {gap("80px")}
         <h1>Next Steps</h1>
         <p>Biofilm Growth with E. faecalis strain OG1RF</p>
-        {gap}
+        {gap()}
         {initiation}
-        {gap}
+        {gap()}
         {table1}
         <References />
       </div>

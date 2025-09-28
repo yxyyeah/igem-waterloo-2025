@@ -34,6 +34,7 @@ function LabNotebookMain() {
       >
         <HydrogelBig />
       </div>
+      <NextSteps />
     </>
   );
 }
@@ -50,7 +51,6 @@ export function LabNotebook() {
         <Route path="reactor" element={<Reactor />} />
         <Route path="hydrogel" element={<Hydrogel />} />
       </Routes>
-      <NextSteps />
     </div>
   );
 }
