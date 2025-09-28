@@ -46,10 +46,27 @@ export const ScrollableSection: React.FC<ScrollableSectionProps> = ({
     // 0.3 factor = activate earlier
   };
 
+  const sideNavRef = useRef<HTMLDivElement>(null);
+  const [sideNavHeight, setSideNavHeight] = useState(0);
+
+  useEffect(() => {
+    if (sideNavRef.current) {
+      const updateHeight = () => {
+        setSideNavHeight(sideNavRef.current?.offsetHeight || 0);
+      };
+
+      updateHeight(); // initial
+      window.addEventListener("resize", updateHeight);
+
+      return () => window.removeEventListener("resize", updateHeight);
+    }
+  }, []);
+
   return (
     <div className="relative flex">
       {/* Side Navigation */}
       <div
+        ref={sideNavRef}
         className={`
           fixed top-[20%] 
           flex flex-col
@@ -102,7 +119,7 @@ export const ScrollableSection: React.FC<ScrollableSectionProps> = ({
       {/* Main content */}
       <div
         className={`flex-1 ml-[4%] p-6 space-y-20`}
-        style={{ paddingTop: `${8 * sections.length}%` }}
+        style={{ paddingTop: `${sideNavHeight * 1.1}px` }}
       >
         {sections.map((section) => (
           <div
