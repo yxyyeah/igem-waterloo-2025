@@ -15,6 +15,7 @@ import Catheter4 from "../assets/Catheter4.svg?react";
 import Catheter5 from "../assets/Catheter5.svg?react";
 import Catheter6 from "../assets/Catheter6.svg?react";
 import Catheter7 from "../assets/Catheter7.svg?react";
+import { lenisRef } from "../utils/lenisInstance";
 
 gsap.registerPlugin(ScrollTrigger);
 

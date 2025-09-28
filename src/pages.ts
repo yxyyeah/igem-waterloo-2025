@@ -9,7 +9,7 @@ import {
 import { Design } from "./contents/design";
 import { IntegratedHumanPractices } from "./contents/integratedhumanpractices";
 import { LabNotebook } from "./contents/labnotebook/labnotebook";
-import { Outreach } from "./contents/outreach";
+import { Education } from "./contents/education";
 import { Safety } from "./contents/safety";
 
 interface Base {
@@ -81,7 +81,7 @@ const Pages: (Page | Folder)[] = [
         lead: "This serves as a chronological record of your team's progress throughout the season. It documents your daily activities, experiments, discussions, and decisions.",
       },
       {
-        name: "Saftey",
+        name: "Safety",
         title: "Safety",
         path: "/safety",
         component: Safety,
@@ -114,10 +114,10 @@ const Pages: (Page | Folder)[] = [
         lead: "Describe how your team identified and addressed potential safety issues associated with your project.",
       },
       {
-        name: "Outreach",
-        title: "Outreach",
-        path: "/outreach",
-        component: Outreach,
+        name: "Education",
+        title: "Education",
+        path: "/education",
+        component: Education,
         lead: "Describe how your team identified and addressed potential safety issues associated with your project.",
       },
     ],

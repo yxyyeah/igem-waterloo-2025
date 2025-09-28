@@ -9,6 +9,7 @@ import RightSecondary from "../assets/engineering/right-secondary.svg?react";
 import WaterDropDesign from "../assets/engineering/waterdrop-design.svg?react";
 import WaterDropBuild from "../assets/engineering/waterdrop-build.svg?react";
 import WaterDropTest from "../assets/engineering/waterdrop-test.svg?react";
+import PageTitle from "../components/PageTitle";
 
 type Atomic = {
   title: string;
@@ -354,12 +355,7 @@ export function Engineering() {
 
   return (
     <div className="text-white">
-      <div className="relative flex flex-col items-center justify-center">
-        <div className="flex items-center justify-center text-sm md:text-2xl lg:text-4xl font-bold gap-4">
-          <WaterDrop className="w-15 h-15" />
-          <span>Engineering</span>
-        </div>
-      </div>
+      <PageTitle title="Engineering" />
       <AtomicNavigator data={sampleData} />
     </div>
   );

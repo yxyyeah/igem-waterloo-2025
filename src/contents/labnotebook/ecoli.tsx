@@ -85,6 +85,7 @@ function EcoliSubPage({ title, imageSvg, items, onBack }: EcoliSubPageProps) {
 
 export function Ecoli() {
   const [pageIndex, setPageIndex] = useState(0);
+  lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
 
   // 👇 Put all 6 pages in an array
   const pages = [

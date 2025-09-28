@@ -1,5 +1,5 @@
-import WaterDropGrey from "../assets/waterdrop-grey.svg?react";
 import WaterDrop from "../assets/waterdrop.svg?react";
+import PageTitle from "../components/PageTitle";
 import { ScrollableSection } from "../components/ScrollableSection";
 import { lenisRef } from "../utils/lenisInstance";
 
@@ -28,7 +28,7 @@ const sections = [
   {
     id: "safety-importance",
     title: "The Importance of Safety",
-    icon: <WaterDropGrey className="w-6 h-6" />,
+    icon: <WaterDrop className="w-10 h-auto" />,
     content: (
       <p>
         Our team views safety as a top priority when it comes to executing our
@@ -41,7 +41,7 @@ const sections = [
   {
     id: "safety-considerations",
     title: "Project Safety Considerations",
-    icon: <WaterDropGrey className="w-6 h-6" />,
+    icon: <WaterDrop className="w-10 h-auto" />,
     content: (
       <>
         <h5>Working with Phages</h5>
@@ -115,7 +115,7 @@ const sections = [
   {
     id: "about-lab",
     title: "About Our Lab",
-    icon: <WaterDropGrey className="w-6 h-6" />,
+    icon: <WaterDrop className="w-10 h-auto" />,
     content: (
       <>
         <p>
@@ -165,7 +165,7 @@ const sections = [
   {
     id: "team-guidelines",
     title: "Team Guidelines",
-    icon: <WaterDropGrey className="w-6 h-6" />,
+    icon: <WaterDrop className="w-10 h-auto" />,
     content: (
       <p>
         <li>
@@ -208,12 +208,7 @@ export function Safety() {
   lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
   return (
     <>
-      <div className="relative flex flex-col items-center justify-center">
-        <div className="flex items-center justify-center text-sm md:text-2xl lg:text-4xl font-bold gap-4 text-white">
-          <WaterDrop className="w-15 h-15" />
-          <span>Safety</span>
-        </div>
-      </div>
+      <PageTitle title="Safety" />
       <ScrollableSection sections={sections} />
       <div className="text-gray-200">
         <h2>References</h2>
