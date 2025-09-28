@@ -1,7 +1,4 @@
-
-
 export function Members() {
-
   return (
     <>
       <div className="row">
