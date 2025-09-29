@@ -3,6 +3,8 @@ import WaterDrop from "../../assets/waterdrop.svg?react";
 import { ScrollableSection } from "../../components/ScrollableSection";
 import { lenisRef } from "../../utils/lenisInstance";
 import BackButton from "../../components/BackButton";
+import { useEffect } from "react";
+import { useBackgroundColor } from "../../context/BackgroundColorContext";
 
 const sections = [
   {
@@ -28,6 +30,10 @@ const sections = [
 ];
 
 export function Reactor() {
+  const { setColor } = useBackgroundColor();
+  useEffect(() => {
+    setColor("#596659ff");
+  }, [setColor]);
   lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
   return (
     <>

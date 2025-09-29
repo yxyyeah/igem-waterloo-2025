@@ -1,7 +1,9 @@
+import { useEffect } from "react";
 import WaterDrop from "../assets/waterdrop.svg?react";
 import PageTitle from "../components/PageTitle";
 import { ScrollableSection } from "../components/ScrollableSection";
 import { lenisRef } from "../utils/lenisInstance";
+import { useBackgroundColor } from "../context/BackgroundColorContext";
 
 const Line = () => (
   <div
@@ -206,11 +208,15 @@ const sections = [
 
 export function Safety() {
   lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
+  const { setColor } = useBackgroundColor();
+  useEffect(() => {
+    setColor("#F0F0F0");
+  }, [setColor]);
   return (
-    <>
+    <div className="text-gray-800">
       <PageTitle title="Safety" />
       <ScrollableSection sections={sections} />
-      <div className="text-gray-200">
+      <div>
         <h2>References</h2>
         <p>
           Laboratory Safety: Safety office. Safety Office | University of
@@ -235,6 +241,6 @@ export function Safety() {
           </a>
         </p>
       </div>
-    </>
+    </div>
   );
 }

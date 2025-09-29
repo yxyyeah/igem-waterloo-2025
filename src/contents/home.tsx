@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -15,10 +15,15 @@ import Catheter4 from "../assets/Catheter4.svg?react";
 import Catheter5 from "../assets/Catheter5.svg?react";
 import Catheter6 from "../assets/Catheter6.svg?react";
 import Catheter7 from "../assets/Catheter7.svg?react";
+import { useBackgroundColor } from "../context/BackgroundColorContext";
 
 gsap.registerPlugin(ScrollTrigger);
 
 export function Home() {
+  const { setColor } = useBackgroundColor();
+  useEffect(() => {
+    setColor("#112031");
+  }, [setColor]);
   const dev = false;
   const [showCard1, setShowCard1] = useState(false);
   const [showCard2, setShowCard2] = useState(false);

@@ -1,7 +1,7 @@
 import "./App.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { Route, Routes } from "react-router-dom";
-import { getPathMapping, stringToSlug } from "../../utils";
+import { getPathMapping } from "../../utils";
 import { useEffect } from "react";
 import { Navbar } from "../../components/navbar/Navbar";
 import { Header } from "../../components/Header";
@@ -12,20 +12,22 @@ import "lenis/dist/lenis.css";
 import gsap from "gsap";
 import { lenisRef } from "../../utils/lenisInstance";
 
+import {
+  BackgroundColorProvider,
+  useBackgroundColor,
+} from "../../context/BackgroundColorContext";
+
 const App = () => {
+  return (
+    <BackgroundColorProvider>
+      <AppContent />
+    </BackgroundColorProvider>
+  );
+};
+
+const AppContent = () => {
+  const { color } = useBackgroundColor(); // get color from context
   const pathMapping = getPathMapping();
-  const currentPath =
-    location.pathname
-      .split(`${stringToSlug(import.meta.env.VITE_TEAM_NAME)}`)
-      .pop() || "/";
-
-  // Set Page Title
-  const title =
-    currentPath in pathMapping ? pathMapping[currentPath].title : "Not Found";
-
-  useEffect(() => {
-    document.title = `${title || ""} | ${import.meta.env.VITE_TEAM_NAME} - iGEM ${import.meta.env.VITE_TEAM_YEAR}`;
-  }, [title]);
 
   useEffect(() => {
     function update(time: number) {
@@ -46,7 +48,8 @@ const App = () => {
           minHeight: "100vh",
           paddingTop: "100px",
           borderRadius: "12px 12px 0 0",
-          background: "#112031",
+          background: color,
+          // background: "#112031",
           backgroundRepeat: "no-repeat",
           backgroundSize: "cover",
         }}

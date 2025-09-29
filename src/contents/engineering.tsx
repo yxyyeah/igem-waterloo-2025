@@ -1,4 +1,4 @@
-import { useState, ReactNode, useMemo } from "react";
+import { useState, ReactNode, useMemo, useEffect } from "react";
 import { lenisRef } from "../utils/lenisInstance";
 import WaterDrop from "../assets/waterdrop.svg?react";
 import WaterDropGrey from "../assets/waterdrop-grey.svg?react";
@@ -10,6 +10,7 @@ import WaterDropDesign from "../assets/engineering/waterdrop-design.svg?react";
 import WaterDropBuild from "../assets/engineering/waterdrop-build.svg?react";
 import WaterDropTest from "../assets/engineering/waterdrop-test.svg?react";
 import PageTitle from "../components/PageTitle";
+import { useBackgroundColor } from "../context/BackgroundColorContext";
 
 type Atomic = {
   title: string;
@@ -183,6 +184,10 @@ function AtomicNavigator({ data }: Props) {
 }
 
 export function Engineering() {
+  const { setColor } = useBackgroundColor();
+  useEffect(() => {
+    setColor("#F0F0F0");
+  }, [setColor]);
   const sampleData = [
     {
       Modelling: [
@@ -354,7 +359,7 @@ export function Engineering() {
   lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
 
   return (
-    <div className="text-white">
+    <div className="text-gray-800">
       <PageTitle title="Engineering" />
       <AtomicNavigator data={sampleData} />
     </div>

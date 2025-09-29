@@ -1,7 +1,9 @@
+import { useEffect } from "react";
 import WaterDropGrey from "../assets/waterdrop-grey.svg?react";
 import PageTitle from "../components/PageTitle";
 import { ScrollableSection } from "../components/ScrollableSection";
 import { lenisRef } from "../utils/lenisInstance";
+import { useBackgroundColor } from "../context/BackgroundColorContext";
 
 const sections = [
   {
@@ -28,10 +30,14 @@ const sections = [
 
 export function Model() {
   lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
+  const { setColor } = useBackgroundColor();
+  useEffect(() => {
+    setColor("#112031");
+  }, [setColor]);
   return (
-    <>
+    <div className="text-white">
       <PageTitle title="Modelling" />
       <ScrollableSection sections={sections} />
-    </>
+    </div>
   );
 }

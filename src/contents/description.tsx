@@ -1,4 +1,13 @@
+import { useEffect } from "react";
+import { useBackgroundColor } from "../context/BackgroundColorContext";
+import { lenisRef } from "../utils/lenisInstance";
+
 export function Description() {
+  lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
+  const { setColor } = useBackgroundColor();
+  useEffect(() => {
+    setColor("#F0F0F0");
+  }, [setColor]);
   return (
     <>
       <div className="row mt-4">

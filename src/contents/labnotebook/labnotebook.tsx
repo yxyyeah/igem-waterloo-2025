@@ -8,8 +8,14 @@ import HydrogelBig from "../../assets/hydrogel-big.svg?react";
 import { NextSteps } from "./nextsteps";
 import PageTitle from "../../components/PageTitle";
 import { lenisRef } from "../../utils/lenisInstance";
+import { useBackgroundColor } from "../../context/BackgroundColorContext";
+import { useEffect } from "react";
 
 function LabNotebookMain() {
+  const { setColor } = useBackgroundColor();
+  useEffect(() => {
+    setColor("#112031");
+  }, [setColor]);
   const navigate = useNavigate();
   lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
   return (

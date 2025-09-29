@@ -93,7 +93,7 @@ export const ScrollableSection: React.FC<ScrollableSectionProps> = ({
                 onClick={() => handleScrollIntoView(section.id)}
                 className="
               flex items-center gap-2 
-              text-[#DADBC7] hover:text-sky-400 
+              text-[#979974] hover:text-sky-400 
               transition-all duration-300
             "
               >
@@ -138,14 +138,14 @@ export const ScrollableSection: React.FC<ScrollableSectionProps> = ({
             {/* Title row */}
             <div className="flex items-center justify-between mb-4">
               {/* Title element (e.g. svg, figure, etc.) */}
-              <span className="text-4xl font-bold text-white underline underline-offset-[30%] leading-[130%]">
+              <span className="text-4xl font-bold underline underline-offset-[30%] leading-[130%]">
                 {section.title}
               </span>
               <div className="flex-shrink-0">{section.icon}</div>
             </div>
 
             {/* Content */}
-            <div className="text-gray-200" style={{ lineHeight: 2, fontWeight: 500 }}>
+            <div style={{ lineHeight: 2, fontWeight: 600 }}>
               {section.content}
             </div>
           </div>

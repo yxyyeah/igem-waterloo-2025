@@ -7,9 +7,10 @@ import PetriDish2 from "../../assets/ecoli_subpage/2.svg?react";
 import PetriDish3 from "../../assets/ecoli_subpage/3.svg?react";
 import PetriDish4 from "../../assets/ecoli_subpage/4.svg?react";
 import PetriDish5 from "../../assets/ecoli_subpage/5.svg?react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import BackButton from "../../components/BackButton";
 import { lenisRef } from "../../utils/lenisInstance";
+import { useBackgroundColor } from "../../context/BackgroundColorContext";
 
 function EcoliHome({ onSelectPage }: { onSelectPage: (idx: number) => void }) {
   return (
@@ -86,6 +87,10 @@ function EcoliSubPage({ title, imageSvg, items, onBack }: EcoliSubPageProps) {
 export function Ecoli() {
   const [pageIndex, setPageIndex] = useState(0);
   lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
+  const { setColor } = useBackgroundColor();
+  useEffect(() => {
+    setColor("#112031");
+  }, [setColor]);
 
   // 👇 Put all 6 pages in an array
   const pages = [
