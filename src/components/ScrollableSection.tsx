@@ -145,7 +145,7 @@ export const ScrollableSection: React.FC<ScrollableSectionProps> = ({
             </div>
 
             {/* Content */}
-            <div style={{ lineHeight: 2, fontWeight: 600 }}>
+            <div style={{ lineHeight: 2, fontWeight: 500, fontSize: 18 }}>
               {section.content}
             </div>
           </div>

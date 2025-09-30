@@ -4,11 +4,15 @@ function gap(x?: string) {
 
 export function NextSteps() {
   return (
-    <>
+    <div>
       <style>{`
         .nextsteps-container h1 {
           font-weight: bold;
           text-decoration: underline;
+        }
+        .nextsteps-container {
+          font-weight: 500;
+          font-size: 18px;
         }
       `}</style>
       <div className="nextsteps-container">
@@ -34,7 +38,7 @@ export function NextSteps() {
         {gap("80px")}
         <References />
       </div>
-    </>
+    </div>
   );
 }
 
