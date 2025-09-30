@@ -35,7 +35,7 @@ export function Model() {
     setColor("#112031");
   }, [setColor]);
   return (
-    <div className="text-white">
+    <div className="text-gray-200">
       <PageTitle title="Modelling" />
       <ScrollableSection sections={sections} />
     </div>

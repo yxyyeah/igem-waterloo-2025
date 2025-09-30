@@ -10,9 +10,11 @@ export function PersonCard({ name, photo }: Person) {
       <img
         src={photo}
         alt={name}
-        className="w-[80%] aspect-square object-cover rounded-2xl border-2 border-white/30 mb-3"
+        className="w-[80%] aspect-square object-cover rounded-2xl border-4 border-white/30 mb-3"
       />
-      <div className="text-lg font-semibold text-white text-center">{name}</div>
+      <div className="text-lg font-semibold text-[#000080] text-center">
+        {name}
+      </div>
     </div>
   );
 }

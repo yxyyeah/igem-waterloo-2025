@@ -19,7 +19,7 @@ function LabNotebookMain() {
   const navigate = useNavigate();
   lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
   return (
-    <>
+    <div className="text-gray-200">
       <PageTitle title="Lab Notebook" />
       <div
         className="flex flex-col px-[10%] py-[5%] cursor-pointer border-5 rounded-full border-transparent hover:border-blue-400 hover:shadow-[0_0_20px_5px_rgba(59,130,246,0.5)] transition-all"
@@ -40,7 +40,7 @@ function LabNotebookMain() {
         <HydrogelBig />
       </div>
       <NextSteps />
-    </>
+    </div>
   );
 }
 

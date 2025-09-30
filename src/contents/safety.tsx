@@ -210,10 +210,10 @@ export function Safety() {
   lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
   const { setColor } = useBackgroundColor();
   useEffect(() => {
-    setColor("#F0F0F0");
+    setColor("#112031");
   }, [setColor]);
   return (
-    <div className="text-gray-800">
+    <div className="text-gray-200">
       <PageTitle title="Safety" />
       <ScrollableSection sections={sections} />
       <div>

@@ -186,7 +186,7 @@ function AtomicNavigator({ data }: Props) {
 export function Engineering() {
   const { setColor } = useBackgroundColor();
   useEffect(() => {
-    setColor("#F0F0F0");
+    setColor("#112031");
   }, [setColor]);
   const sampleData = [
     {
@@ -359,7 +359,7 @@ export function Engineering() {
   lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
 
   return (
-    <div className="text-gray-800">
+    <div className="text-gray-200">
       <PageTitle title="Engineering" />
       <AtomicNavigator data={sampleData} />
     </div>

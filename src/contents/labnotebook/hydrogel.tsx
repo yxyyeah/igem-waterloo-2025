@@ -106,11 +106,11 @@ const sections = [
 export function Hydrogel() {
   const { setColor } = useBackgroundColor();
   useEffect(() => {
-    setColor("#F0F0F0");
+    setColor("#2b3b2bff");
   }, [setColor]);
   lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
   return (
-    <div className="text-gray-800">
+    <div className="text-[#D9D9D9]">
       <BackButton path="/lab-notebook" />
       <div className="relative flex flex-col items-center justify-center">
         <div className="flex items-center justify-center text-sm md:text-2xl lg:text-4xl font-bold gap-4">

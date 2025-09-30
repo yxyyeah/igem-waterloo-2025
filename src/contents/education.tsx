@@ -31,7 +31,7 @@ const sections = [
 export function Education() {
   const { setColor } = useBackgroundColor();
   useEffect(() => {
-    setColor("#F0F0F0");
+    setColor("#f0fdf4");
   }, [setColor]);
   lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
 

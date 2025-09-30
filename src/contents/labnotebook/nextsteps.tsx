@@ -11,7 +11,7 @@ export function NextSteps() {
           text-decoration: underline;
         }
       `}</style>
-      <div className="text-white nextsteps-container">
+      <div className="nextsteps-container">
         {gap("80px")}
         <h1>Next Steps</h1>
         <p>Biofilm Growth with E. faecalis strain OG1RF</p>

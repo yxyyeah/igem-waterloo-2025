@@ -14,7 +14,7 @@ import { useBackgroundColor } from "../../context/BackgroundColorContext";
 
 function EcoliHome({ onSelectPage }: { onSelectPage: (idx: number) => void }) {
   return (
-    <>
+    <div className="text-[#E5E7EB]">
       <BackButton path="/lab-notebook" />
       <div className="relative flex flex-col items-center justify-center">
         <div className="flex items-center justify-center text-sm md:text-2xl lg:text-4xl font-bold gap-4">
@@ -45,7 +45,7 @@ function EcoliHome({ onSelectPage }: { onSelectPage: (idx: number) => void }) {
           onClick={() => onSelectPage(5)}
         />
       </div>
-    </>
+    </div>
   );
 }
 
@@ -66,7 +66,7 @@ interface EcoliSubPageProps {
 function EcoliSubPage({ title, imageSvg, items, onBack }: EcoliSubPageProps) {
   lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
   return (
-    <>
+    <div>
       <BackButton onBack={onBack} />
       <div className="relative p-[5%]">
         <div className="flex flex-row">
@@ -80,7 +80,7 @@ function EcoliSubPage({ title, imageSvg, items, onBack }: EcoliSubPageProps) {
 
         <MultiTabViewer tabs={items} />
       </div>
-    </>
+    </div>
   );
 }
 

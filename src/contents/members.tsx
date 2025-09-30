@@ -50,7 +50,7 @@ function MembersPage({
             className={`px-5 py-2 rounded font-semibold transition-colors duration-200 ${
               activeCategory === cat.key
                 ? "bg-blue-600 text-white"
-                : "bg-white/20 text-gray-200 hover:bg-white/30"
+                : "bg-white/50 text-[#000080] hover:bg-white/70"
             }`}
           >
             {cat.label}
@@ -92,10 +92,10 @@ export function Members() {
   lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
   const { setColor } = useBackgroundColor();
   useEffect(() => {
-    setColor("#112031");
+    setColor("#BFDBFE");
   }, [setColor]);
   return (
-    <div className="text-gray-200">
+    <div className="text-[#000080]">
       <PageTitle title="Members" />
       <div>
         <MembersPage
