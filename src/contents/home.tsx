@@ -204,7 +204,7 @@ export function Home() {
         scale: 2,
         duration: 1,
         ease: "power2.inOut",
-          force3D: true,
+        force3D: true,
       })
       .to(
         "#catheter7",
