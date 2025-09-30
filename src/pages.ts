@@ -84,7 +84,7 @@ const Pages: (Page | Folder)[] = [
       {
         name: "Safety",
         title: "Safety",
-        path: "/safety",
+        path: "/safety-and-security",
         component: Safety,
         lead: "Describe how your team identified and addressed potential safety issues associated with your project.",
       },
@@ -117,7 +117,7 @@ const Pages: (Page | Folder)[] = [
       {
         name: "Integrated Human Practices",
         title: "Integrated Human Practices",
-        path: "/integrated-human-practices",
+        path: "/human-practices",
         component: IntegratedHumanPractices,
         lead: "Describe how your team identified and addressed potential safety issues associated with your project.",
       },

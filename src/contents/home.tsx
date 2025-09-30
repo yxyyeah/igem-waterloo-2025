@@ -77,6 +77,7 @@ export function Home() {
           opacity: 1,
           duration: 0.4,
           ease: "power2.inOut",
+          force3D: true,
         },
       )
       .to(
@@ -85,6 +86,7 @@ export function Home() {
           opacity: 0,
           duration: 0.4,
           ease: "power2.inOut",
+          force3D: true,
         },
         "<0.01",
       )
@@ -96,6 +98,7 @@ export function Home() {
           opacity: 1,
           duration: 0.4,
           ease: "power2.inOut",
+          force3D: true,
         },
       )
       .to(
@@ -104,6 +107,7 @@ export function Home() {
           opacity: 0,
           duration: 0.4,
           ease: "power2.inOut",
+          force3D: true,
         },
         "<0.01",
       )
@@ -115,6 +119,7 @@ export function Home() {
           opacity: 1,
           duration: 0.4,
           ease: "power2.inOut",
+          force3D: true,
         },
       )
       .to(
@@ -123,6 +128,7 @@ export function Home() {
           opacity: 0,
           duration: 0.4,
           ease: "power2.inOut",
+          force3D: true,
         },
         "<0.01",
       )
@@ -134,6 +140,7 @@ export function Home() {
           opacity: 1,
           duration: 0.4,
           ease: "power2.inOut",
+          force3D: true,
         },
       )
       .to(
@@ -142,6 +149,7 @@ export function Home() {
           opacity: 0,
           duration: 0.4,
           ease: "power2.inOut",
+          force3D: true,
         },
         "<0.01",
       )
@@ -153,6 +161,7 @@ export function Home() {
           opacity: 1,
           duration: 0.4,
           ease: "power2.inOut",
+          force3D: true,
         },
       )
       .to(
@@ -161,6 +170,7 @@ export function Home() {
           opacity: 0,
           duration: 0.4,
           ease: "power2.inOut",
+          force3D: true,
         },
         "<0.01",
       )
@@ -172,6 +182,7 @@ export function Home() {
           opacity: 1,
           duration: 0.4,
           ease: "power2.inOut",
+          force3D: true,
         },
       )
       .to(
@@ -180,6 +191,7 @@ export function Home() {
           opacity: 0,
           duration: 0.4,
           ease: "power2.inOut",
+          force3D: true,
         },
         "<0.01",
       )
@@ -192,6 +204,7 @@ export function Home() {
         scale: 2,
         duration: 1,
         ease: "power2.inOut",
+          force3D: true,
       })
       .to(
         "#catheter7",
@@ -200,6 +213,7 @@ export function Home() {
           duration: 1,
           scale: 2.65,
           ease: "power2.inOut",
+          force3D: true,
           transformOrigin: "-4% 0%",
         },
         "<0.2",
@@ -211,6 +225,7 @@ export function Home() {
           opacity: 1,
           duration: 0.5,
           ease: "power1.inOut",
+          force3D: true,
         },
         "<0.75",
       )
