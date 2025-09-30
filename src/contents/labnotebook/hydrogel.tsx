@@ -43,7 +43,6 @@ const solutionPrepContent = (
     <table
       style={{
         width: "min(600px, 100%)",
-        borderCollapse: "collapse",
         border: "1px solid #ccc",
       }}
     >
