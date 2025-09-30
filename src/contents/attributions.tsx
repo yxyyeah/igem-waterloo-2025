@@ -1,7 +1,9 @@
 import { useEffect, useState } from "react";
 import { useBackgroundColor } from "../context/BackgroundColorContext";
+import { lenisRef } from "../utils/lenisInstance";
 
 export function Attributions() {
+  lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
   const { setColor } = useBackgroundColor();
   const [loading, setLoading] = useState(true);
   const teamID = import.meta.env.VITE_TEAM_ID;

@@ -44,7 +44,12 @@ export function Navbar() {
       return (
         <NavDropdown
           key={`page-${pageIndex}`}
-          title={item.name}
+          title={
+            <span className="flex items-center gap-1">
+              {item.name}
+              <span className="ml-1 text-[0.6rem]">▼</span>
+            </span>
+          }
           id={`page-${pageIndex}`}
           show={dropdownHovered}
           onMouseEnter={() => setDropdownHovered(true)}
