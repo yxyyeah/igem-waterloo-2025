@@ -67,13 +67,14 @@ export const MultiTabViewer: React.FC<MultiTabViewerProps> = ({ tabs }) => {
                 key={idx}
                 onClick={() => setActiveIndex(idx)}
                 style={{
-                  backgroundColor:
-                    idx === activeIndex ? "#e5e7eb" /* gray-200 */ : color,
+                  backgroundColor: idx === activeIndex ? "#e5e7eb" : color,
                   clipPath: "polygon(10% 0%, 90% 0%, 100% 100%, 0% 100%)",
                   zIndex: idx === activeIndex ? 100 : idx + 1,
-                  transform: "scale(1.1)",
+                  transform: idx === activeIndex ? "scale(1.2)" : "scale(1.1)",
+                  paddingTop: `${1 + 2 / tabs.length}%`,
+                  paddingBottom: `${1 + 2 / tabs.length}%`,
                 }}
-                className={`py-[2%] transition-colors w-full text-xs ${
+                className={`transition-colors w-full text-xs ${
                   idx === activeIndex ? "text-black" : "text-white"
                 }`}
               >
