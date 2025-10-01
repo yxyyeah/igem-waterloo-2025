@@ -41,8 +41,6 @@ export const ScrollableSection: React.FC<ScrollableSectionProps> = ({
   const [scrolled, setScrolled] = useState(false);
   useEffect(() => {
     const handleScroll = () => {
-      console.log(sideNavHeight);
-      console.log(window.scrollY);
       setScrolled(window.scrollY > sideNavHeight);
     };
     window.addEventListener("scroll", handleScroll);
