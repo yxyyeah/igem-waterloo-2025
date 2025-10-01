@@ -5,7 +5,7 @@ export * from "./attributions.tsx";
 // Project
 export * from "./description.tsx";
 export * from "./engineering.tsx";
-export * from "./model.tsx";
+export * from "./modelling/model.tsx";
 export * from "./labnotebook/labnotebook.tsx";
 export * from "./design.tsx";
 export * from "./safety.tsx";
