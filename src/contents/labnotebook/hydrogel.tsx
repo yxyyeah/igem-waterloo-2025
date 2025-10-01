@@ -202,56 +202,51 @@ const july12ExperimentalSteps = (
   <>
     {formatList([
       makeListObject(
-        "Remade double the amount of GelMA solution following the protocol from July 12",
+        "Centrifuged 15 mL of the GelMA solution made on July 12 in a MWCO 10 kDa Ultra Centrifugal Filter (”centricon”) at a speed of 4000rpm for 15 minutes to remove unreacted methacrylic anhydride and excess PBS salts",
         [
           makeListObject(
-            "Temperatures were strictly adhered to (only the amount of GelMA was doubled)"
+            "Clear, thick jelly-like substance was recovered and moved to storage in the freezer (-80 degrees Celsius)"
           ),
+          makeListObject("There was a lot of flow-through"),
         ]
       ),
       makeListObject(
-        "Soaked a 25 cm strip of dialysis tubing (33 mm x 22 mm) in deionized water for 40 minutes"
-      ),
-      makeListObject(
-        "Poured ~50 mL of GelMA solution into dialysis tubing (which will be used to buffer exchange the PBS salts out)"
-      ),
-      makeListObject(
-        "Tubing was placed in deionized water and gently stirred at 40 degrees Celsius"
-      ),
-      makeListObject(
-        "40 degree deionized water was replaced every 24 hours for 48 hours",
-        [makeListObject("The tubing was dialyzed for a total of 2 days")]
+        "Added another 15 mL of the GelMA solution to the centricon and spun at 4000rpm for 25 minutes",
+        [
+          makeListObject(
+            "Very little flow-through was seen and no gel could be recovered"
+          ),
+          makeListObject(
+            "Suspected the centrifugal filter was clogged with the gel"
+          ),
+        ]
       ),
     ])}
-    <div className="mx-auto py-6">
+    <div className="grid grid-cols-2 gap-4">
       <img
-        src="https://static.igem.wiki/teams/5572/public/wikiassets/labnotebookhydrogel/hydrogel1.webp"
-        className="block mx-auto h-[80vh] w-auto object-contain rotate-90 [transform-origin:center]"
+        src="https://static.igem.wiki/teams/5572/public/wikiassets/labnotebookhydrogel/july12filtergel1.webp"
+        alt="Photo 1"
+        className="max-w-full h-auto"
+      />
+      <img
+        src="https://static.igem.wiki/teams/5572/public/wikiassets/labnotebookhydrogel/july12filtergel2.webp"
+        alt="Photo 2"
+        className="max-w-full h-auto"
       />
     </div>
-    {formatList([
-      makeListObject(
-        "After 2 days in dialysis, the concentration of GelMA solution was measured at 280 nm using a UV-Vis Spectrophotometer with the application Simple Reads",
-        [makeListObject("Absorbance = 0.2527")]
-      ),
-    ])}
-    <img
-      src="https://static.igem.wiki/teams/5572/public/wikiassets/labnotebookhydrogel/hydrogel2.webp"
-      className="max-w-[80%] mx-auto"
-    />
   </>
 );
 
 const july12 = (
   <>
     {notebookEntry({
-      researchers: "Aadila Zakir Hussain",
-      objective: "Remake GelMA solution and dialyze using dialysis tubing.",
-      protocol:
-        "https://cect.umd.edu/sites/cect.umd.edu/files/Gelatin%20Methacrylate%20Synthesis.pdf",
+      researchers: "Aadila Zakir Hussain, Moby Hall, and Rhyan McLean",
+      objective:
+        "Do a small-scale test of hydrogel reagents to ensure a gel will form. ",
+      protocol: undefined,
       experimentalSteps: july12ExperimentalSteps,
       outcomes:
-        "Preparation seems successful, dialyze the rest of the GelMA solution using this technique.",
+        "Very little gel was recovered. For next time, try using dialysis tubing to filter large volumes of sample more economically and avoid damaging the centricon further. ",
     })}
   </>
 );
@@ -306,6 +301,7 @@ const july17 = (
     })}
   </>
 );
+
 const troubleshootingContent = (
   <>
     <div className="flex justify-between">
@@ -324,14 +320,241 @@ const troubleshootingContent = (
     {july17}
   </>
 );
-const gelMAPrepContent = (
+
+const july25ExperimentalSteps = (
   <>
-    <p>asdkjfhs</p>
+    {formatList([
+      makeListObject(
+        "Remade double the amount of GelMA solution following the protocol from July 12",
+        [
+          makeListObject(
+            "Temperatures were strictly adhered to (only the amount of GelMA was doubled)"
+          ),
+        ]
+      ),
+      makeListObject(
+        "Soaked a 25 cm strip of dialysis tubing (33 mm x 22 mm) in deionized water for 40 minutes"
+      ),
+      makeListObject(
+        "Poured ~50 mL of GelMA solution into dialysis tubing (which will be used to buffer exchange the PBS salts out)"
+      ),
+      makeListObject(
+        "Tubing was placed in deionized water and gently stirred at 40 degrees Celsius"
+      ),
+      makeListObject(
+        "40 degree deionized water was replaced every 24 hours for 48 hours",
+        [makeListObject("The tubing was dialyzed for a total of 2 days")]
+      ),
+    ])}
+    <div className="mx-auto py-6">
+      <img
+        src="https://static.igem.wiki/teams/5572/public/wikiassets/labnotebookhydrogel/hydrogel1.webp"
+        className="block mx-auto h-[80vh] w-auto object-contain rotate-90 [transform-origin:center]"
+      />
+    </div>
+    {formatList([
+      makeListObject(
+        "After 2 days in dialysis, the concentration of GelMA solution was measured at 280 nm using a UV-Vis Spectrophotometer with the application Simple Reads",
+        [makeListObject("Absorbance = 0.2527")]
+      ),
+    ])}
+    <img
+      src="https://static.igem.wiki/teams/5572/public/wikiassets/labnotebookhydrogel/hydrogel2.webp"
+      className="max-w-[80%] mx-auto"
+    />
   </>
 );
+
+const july25 = (
+  <>
+    {notebookEntry({
+      researchers: "Aadila Zakir Hussain",
+      objective: "Remake GelMA solution and dialyze using dialysis tubing.",
+      protocol:
+        "https://cect.umd.edu/sites/cect.umd.edu/files/Gelatin%20Methacrylate%20Synthesis.pdf",
+      experimentalSteps: july25ExperimentalSteps,
+      outcomes:
+        "Preparation seems successful, dialyze the rest of the GelMA solution using this technique.",
+    })}
+  </>
+);
+
+const july29ExperimentalSteps = (
+  <>
+    <strong>GelMA solution</strong>
+    {formatList([
+      makeListObject(
+        "50.04 g of gelatin was dissolved in 500 mL of 1x PBS solution at 50 degrees Celsius while stirring"
+      ),
+      makeListObject(
+        "After dissolution, 40.00 mL of methacrylic anhydride was added to the gelatin solution dropwise "
+      ),
+      makeListObject(
+        "Solution continued to be stirred at 50 degrees Celsius for 1 hour to ensure proper reaction conditions can occur "
+      ),
+    ])}
+    <div className="grid grid-cols-2 gap-0 w-full">
+      <div className="relative w-full aspect-[4/5]">
+        <img
+          src="https://static.igem.wiki/teams/5572/public/wikiassets/labnotebookhydrogel/july29-1.webp"
+          alt="Photo 1"
+          className="absolute inset-0 h-full w-full object-contain rotate-90 [transform-origin:center]"
+        />
+      </div>
+      <div className="relative w-full aspect-[4/5]">
+        <img
+          src="https://static.igem.wiki/teams/5572/public/wikiassets/labnotebookhydrogel/july29-2.webp"
+          alt="Photo 2"
+          className="absolute inset-0 h-full w-full object-contain rotate-90 [transform-origin:center]"
+        />
+      </div>
+    </div>
+    {formatList([
+      makeListObject(
+        "After 1 hour, reaction was quenched with 250 mL of 1x PBS and immediately cooled to room temperature in a water bath "
+      ),
+      makeListObject(
+        "Cooled solution was centrifuged at 1000 xg for 2 minutes to pellet out excess methacrylic anhydride  "
+      ),
+      makeListObject("The supernatant was collected"),
+    ])}
+    <img
+      src="https://static.igem.wiki/teams/5572/public/wikiassets/labnotebookhydrogel/july29-3.webp"
+      alt="Photo 3"
+      className="max-w-[80%] mx-auto"
+    />
+    {gap()}
+    <strong>Dialysis</strong>
+    {formatList([
+      makeListObject("Soaked dialysis tubing in deionized water for 30minutes"),
+      makeListObject(
+        "Poured GelMA supernatant into dialysis tubing (which will be used to buffer exchange the PBS salts out) "
+      ),
+      makeListObject(
+        "Tubing was placed in deionized water and gently stirred at 40 degrees Celsius "
+      ),
+      makeListObject(
+        "40 degree deionized water was replaced every 24 hours for 72 hours",
+        [makeListObject("The tubing was dialyzed for a total of 3 days")]
+      ),
+    ])}
+    <div className="grid grid-cols-2 gap-0 w-full">
+      <div className="relative w-full aspect-[4/5]">
+        <img
+          src="https://static.igem.wiki/teams/5572/public/wikiassets/labnotebookhydrogel/july29-4.webp"
+          alt="Photo 4"
+          className="absolute inset-0 h-full w-full object-contain rotate-90 [transform-origin:center]"
+        />
+      </div>
+      <div className="relative w-full aspect-[4/5]">
+        <img
+          src="https://static.igem.wiki/teams/5572/public/wikiassets/labnotebookhydrogel/july29-5.webp"
+          alt="Photo 5"
+          className="absolute inset-0 h-full w-full object-contain rotate-90 [transform-origin:center]"
+        />
+      </div>
+    </div>
+    <strong>Lyophilization (freeze dry preparation)</strong>
+    {formatList([
+      makeListObject(
+        "After 3 days in dialysis, samples were aliquoted into 50 mL falcon tubes to freeze in the -80 degree Celsius freezer overnight"
+      ),
+      makeListObject(
+        "The next morning, samples were taken out of the freezer, the falcon tube caps were removed, and Parafilm was placed over the tubes"
+      ),
+      makeListObject("A pipette tip was used to poke holes in the Parafilm"),
+      makeListObject(
+        "Samples were placed in a lyophilizer for 6 days to ensure proper freeze drying"
+      ),
+    ])}
+  </>
+);
+
+const july29 = (
+  <>
+    {notebookEntry({
+      researchers: "Aadila Zakir Hussain and Rhyan McLean",
+      objective:
+        "Do a large-scale preparation of GelMA using finalized dialysis protocol and lyophilize to get the GelMA into a fine powder. Objective is to make a large stock that is aliquoted, so it can be taken to polymerize when needed",
+      protocol:
+        "https://cect.umd.edu/sites/cect.umd.edu/files/Gelatin%20Methacrylate%20Synthesis.pdf",
+      experimentalSteps: july29ExperimentalSteps,
+      outcomes:
+        "Dialysis worked successfully to prepare the samples. Was able to detect excess reagent leaving the sample due to changes in scent of the dialysis water decreasing in strength over time. Use lyophilized GelMA to test varying concentrations of % w/v GelMA solution for hydrogel curing.",
+    })}
+  </>
+);
+
+const gelMAPrepContent = (
+  <>
+    <div className="flex justify-between">
+      <h5 className="text-base font-semibold">Preparing GelMA and Dialysis</h5>
+      <h5 className="text-base font-semibold">July 25-27, 2025</h5>
+    </div>
+    {july25}
+
+    <div className="flex justify-between">
+      <h5 className="text-base font-semibold">
+        Large-scale Preparation of GelMA, Dialysis, and Lyophilization
+      </h5>
+      <h5 className="text-base font-semibold">July 29 - August 1, 2025</h5>
+    </div>
+    {july29}
+  </>
+);
+
+const aug15 = (
+  <>
+    <p></p>
+  </>
+);
+const aug25 = (
+  <>
+    <p></p>
+  </>
+);
+const sep13 = (
+  <>
+    <p></p>
+  </>
+);
+const sep28 = (
+  <>
+    <p></p>
+  </>
+);
+
 const hydrogelCuringContent = (
   <>
-    <p>asdkjfhs</p>
+    <div className="flex justify-between">
+      <h5 className="text-base font-semibold">
+        Testing Varying Hydrogel Concentrations
+      </h5>
+      <h5 className="text-base font-semibold">August 15, 2025</h5>
+    </div>
+    {aug15}
+
+    <div className="flex justify-between">
+      <h5 className="text-base font-semibold">Hydrogel Curing (UV)</h5>
+      <h5 className="text-base font-semibold">August 25, 2025</h5>
+    </div>
+    {aug25}
+
+    <div className="flex justify-between">
+      <h5 className="text-base font-semibold">
+        Preparation of a Fresh Hydrogel
+      </h5>
+      <h5 className="text-base font-semibold">September 13, 2025</h5>
+    </div>
+    {sep13}
+
+    <div className="flex justify-between">
+      <h5 className="text-base font-semibold">
+        Preparation of Another Hydrogel
+      </h5>
+      <h5 className="text-base font-semibold">September 28, 2025</h5>
+    </div>
+    {sep28}
   </>
 );
 
