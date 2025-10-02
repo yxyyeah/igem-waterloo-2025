@@ -125,29 +125,11 @@ export const c = (
       </span>
     </p>
     <p className="c16 text-center">
-      <span
-        style={{
-          overflow: "hidden",
-          display: "inline-block",
-          margin: "0.00px 0.00px",
-          border: "0.00px solid #e5e7eb",
-          transform: "rotate(0.00rad) translateZ(0px)",
-          WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          width: "157.50px",
-          height: "71.83px",
-        }}
-      >
+      <span>
         <img
           alt=""
           src="images/image24.png"
-          style={{
-            width: "157.50px",
-            height: "71.83px",
-            marginLeft: "0.00px",
-            marginTop: "0.00px",
-            transform: "rotate(0.00rad) translateZ(0px)",
-            WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          }}
+          style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />
       </span>
@@ -170,29 +152,11 @@ export const c = (
       </span>
     </p>
     <p className="c25">
-      <span
-        style={{
-          overflow: "hidden",
-          display: "inline-block",
-          margin: "0.00px 0.00px",
-          border: "0.00px solid #e5e7eb",
-          transform: "rotate(0.00rad) translateZ(0px)",
-          WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          width: "575.00px",
-          height: "159.00px",
-        }}
-      >
+      <span>
         <img
           alt=""
           src="images/image20.png"
-          style={{
-            width: "575.00px",
-            height: "159.00px",
-            marginLeft: "0.00px",
-            marginTop: "0.00px",
-            transform: "rotate(0.00rad) translateZ(0px)",
-            WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          }}
+          style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />
       </span>
@@ -209,29 +173,11 @@ export const c = (
       <span className="c1">Results </span>
     </p>
     <p className="c16 text-center">
-      <span
-        style={{
-          overflow: "hidden",
-          display: "inline-block",
-          margin: "0.00px 0.00px",
-          border: "0.00px solid #e5e7eb",
-          transform: "rotate(0.00rad) translateZ(0px)",
-          WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          width: "531.00px",
-          height: "351.68px",
-        }}
-      >
+      <span>
         <img
           alt=""
           src="images/image14.png"
-          style={{
-            width: "531.00px",
-            height: "363.67px",
-            marginLeft: "0.00px",
-            marginTop: "-4.67px",
-            transform: "rotate(0.00rad) translateZ(0px)",
-            WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          }}
+          style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />
       </span>

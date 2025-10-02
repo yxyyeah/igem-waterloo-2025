@@ -1,13 +1,12 @@
 import {
   Attributions,
   Contribution,
-  Description,
   Engineering,
   Home,
   Members,
   Model,
 } from "./contents";
-import { Design } from "./contents/design";
+import { Design } from "./contents/design/design";
 import { IntegratedHumanPractices } from "./contents/integratedhumanpractices";
 import { LabNotebook } from "./contents/labnotebook/labnotebook";
 import { Education } from "./contents/education";
@@ -68,6 +67,13 @@ const Pages: (Page | Folder)[] = [
         lead: "Describe your contributions to the iGEM Registry of Standard Biological Parts.",
       },
       {
+        name: "Engineering",
+        title: "Engineering Success",
+        path: "/engineering",
+        component: Engineering,
+        lead: "Demonstrate engineering success in a technical aspect of your project by going through at least one iteration of the engineering design cycle.",
+      },
+      {
         name: "Lab Notebook",
         title: "Lab Notebook",
         path: "/lab-notebook",
@@ -87,20 +93,6 @@ const Pages: (Page | Folder)[] = [
         path: "/safety-and-security",
         component: Safety,
         lead: "Describe how your team identified and addressed potential safety issues associated with your project.",
-      },
-      {
-        name: "Description",
-        title: "Project Description",
-        path: "/description",
-        component: Description,
-        lead: "Describe how and why you chose your iGEM project.",
-      },
-      {
-        name: "Engineering",
-        title: "Engineering Success",
-        path: "/engineering",
-        component: Engineering,
-        lead: "Demonstrate engineering success in a technical aspect of your project by going through at least one iteration of the engineering design cycle.",
       },
       {
         name: "Contribution",

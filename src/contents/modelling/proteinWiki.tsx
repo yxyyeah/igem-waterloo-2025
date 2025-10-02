@@ -350,29 +350,11 @@ export const d = (
       </span>
     </p>
     <p className="c58">
-      <span
-        style={{
-          overflow: "hidden",
-          display: "inline-block",
-          margin: "0.00px 0.00px",
-          border: "0.00px solid #e5e7eb",
-          transform: "rotate(0.00rad) translateZ(0px)",
-          WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          width: "371.71px",
-          height: "378.50px",
-        }}
-      >
+      <span>
         <img
           alt=""
           src="images/image23.png"
-          style={{
-            width: "371.71px",
-            height: "378.50px",
-            marginLeft: "0.00px",
-            marginTop: "0.00px",
-            transform: "rotate(0.00rad) translateZ(0px)",
-            WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          }}
+          style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />
       </span>
@@ -408,29 +390,11 @@ export const d = (
       <span className="c1" />
     </p>
     <p className="c58 c64">
-      <span
-        style={{
-          overflow: "hidden",
-          display: "inline-block",
-          margin: "0.00px 0.00px",
-          border: "0.00px solid #e5e7eb",
-          transform: "rotate(0.00rad) translateZ(0px)",
-          WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          width: "414.00px",
-          height: "246.03px",
-        }}
-      >
+      <span>
         <img
           alt=""
           src="images/image19.png"
-          style={{
-            width: "414.00px",
-            height: "246.03px",
-            marginLeft: "0.00px",
-            marginTop: "0.00px",
-            transform: "rotate(0.00rad) translateZ(0px)",
-            WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          }}
+          style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />
       </span>
@@ -460,30 +424,12 @@ export const d = (
         alignment error (PAE).{" "}
       </span>
     </p>
-    <p className="c26">
-      <span
-        style={{
-          overflow: "hidden",
-          display: "inline-block",
-          margin: "0.00px 0.00px",
-          border: "0.00px solid #e5e7eb",
-          transform: "rotate(0.00rad) translateZ(0px)",
-          WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          width: "624.00px",
-          height: "486.67px",
-        }}
-      >
+    <p className="c26 text-center">
+      <span>
         <img
           alt=""
           src="images/image22.png"
-          style={{
-            width: "624.00px",
-            height: "486.67px",
-            marginLeft: "0.00px",
-            marginTop: "0.00px",
-            transform: "rotate(0.00rad) translateZ(0px)",
-            WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          }}
+          style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />
       </span>
@@ -503,29 +449,11 @@ export const d = (
       </span>
     </p>
     <p className="c58">
-      <span
-        style={{
-          overflow: "hidden",
-          display: "inline-block",
-          margin: "0.00px 0.00px",
-          border: "0.00px solid #e5e7eb",
-          transform: "rotate(0.00rad) translateZ(0px)",
-          WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          width: "336.43px",
-          height: "352.56px",
-        }}
-      >
+      <span>
         <img
           alt=""
           src="images/image16.png"
-          style={{
-            width: "336.43px",
-            height: "352.56px",
-            marginLeft: "0.00px",
-            marginTop: "0.00px",
-            transform: "rotate(0.00rad) translateZ(0px)",
-            WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          }}
+          style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />
       </span>
@@ -558,29 +486,11 @@ export const d = (
       </span>
     </p>
     <p className="c58">
-      <span
-        style={{
-          overflow: "hidden",
-          display: "inline-block",
-          margin: "0.00px 0.00px",
-          border: "0.00px solid #e5e7eb",
-          transform: "rotate(0.00rad) translateZ(0px)",
-          WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          width: "330.50px",
-          height: "343.46px",
-        }}
-      >
+      <span>
         <img
           alt=""
           src="images/image17.png"
-          style={{
-            width: "330.50px",
-            height: "343.46px",
-            marginLeft: "0.00px",
-            marginTop: "0.00px",
-            transform: "rotate(0.00rad) translateZ(0px)",
-            WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          }}
+          style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />
       </span>
@@ -603,30 +513,12 @@ export const d = (
     <p className="c26 c12">
       <span className="c1" />
     </p>
-    <p className="c26">
-      <span
-        style={{
-          overflow: "hidden",
-          display: "inline-block",
-          margin: "0.00px 0.00px",
-          border: "0.00px solid #e5e7eb",
-          transform: "rotate(0.00rad) translateZ(0px)",
-          WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          width: "624.00px",
-          height: "205.33px",
-        }}
-      >
+    <p className="c26 text-center">
+      <span>
         <img
           alt=""
           src="images/image13.png"
-          style={{
-            width: "624.00px",
-            height: "205.33px",
-            marginLeft: "0.00px",
-            marginTop: "0.00px",
-            transform: "rotate(0.00rad) translateZ(0px)",
-            WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          }}
+          style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />
       </span>
@@ -656,158 +548,160 @@ export const d = (
         Residues)
       </span>
     </p>
-    <table className="c37">
-      <tbody>
-        <tr className="c34">
-          <td className="c52" colSpan={1} rowSpan={1}>
-            <p className="c56">
-              <span className="c39 c21">Proposed Scenario</span>
-            </p>
-          </td>
-          <td className="c41" colSpan={1} rowSpan={1}>
-            <p className="c56">
-              <span className="c39 c21">GXY Repeats</span>
-            </p>
-          </td>
-          <td className="c51" colSpan={1} rowSpan={1}>
-            <p className="c56">
-              <span className="c39 c21">Sequence</span>
-            </p>
-          </td>
-          <td className="c67" colSpan={1} rowSpan={1}>
-            <p className="c56">
-              <span className="c39 c21">DOM/100</span>
-            </p>
-          </td>
-          <td className="c45" colSpan={1} rowSpan={1}>
-            <p className="c56">
-              <span className="c39 c21">CLS/100</span>
-            </p>
-          </td>
-          <td className="c59" colSpan={1} rowSpan={1}>
-            <p className="c56">
-              <span className="c39 c21">DP/100</span>
-            </p>
-          </td>
-          <td className="c33" colSpan={1} rowSpan={1}>
-            <p className="c56">
-              <span className="c39 c21">Composite</span>
-            </p>
-          </td>
-        </tr>
-        <tr className="c34">
-          <td className="c52" colSpan={1} rowSpan={1}>
-            <p className="c10">
-              <span className="c39 c21">Rigid</span>
-            </p>
-          </td>
-          <td className="c41" colSpan={1} rowSpan={1}>
-            <p className="c10">
-              <span className="c39 c6">9</span>
-            </p>
-          </td>
-          <td className="c51" colSpan={1} rowSpan={1}>
-            <p className="c10">
-              <span className="c39 c6">GAKGPGPPGPKGPPGPGPKGAPGPGPK</span>
-            </p>
-          </td>
-          <td className="c67" colSpan={1} rowSpan={1}>
-            <p className="c10">
-              <span className="c39 c6">16.05</span>
-            </p>
-          </td>
-          <td className="c45" colSpan={1} rowSpan={1}>
-            <p className="c10">
-              <span className="c39 c6">13.58</span>
-            </p>
-          </td>
-          <td className="c59" colSpan={1} rowSpan={1}>
-            <p className="c10">
-              <span className="c39 c6">1.24</span>
-            </p>
-          </td>
-          <td className="c33" colSpan={1} rowSpan={1}>
-            <p className="c10">
-              <span className="c39 c6">28.39</span>
-            </p>
-          </td>
-        </tr>
-        <tr className="c34">
-          <td className="c52" colSpan={1} rowSpan={1}>
-            <p className="c10">
-              <span className="c39 c21">Degradable</span>
-            </p>
-          </td>
-          <td className="c41" colSpan={1} rowSpan={1}>
-            <p className="c10">
-              <span className="c39 c6">8</span>
-            </p>
-          </td>
-          <td className="c51" colSpan={1} rowSpan={1}>
-            <p className="c10">
-              <span className="c39 c6">GAKGPGPPGPKGPPGPGPKGPPGPGAA</span>
-            </p>
-          </td>
-          <td className="c67" colSpan={1} rowSpan={1}>
-            <p className="c10">
-              <span className="c39 c6">5.56</span>
-            </p>
-          </td>
-          <td className="c45" colSpan={1} rowSpan={1}>
-            <p className="c10">
-              <span className="c39 c6">2.78</span>
-            </p>
-          </td>
-          <td className="c59" colSpan={1} rowSpan={1}>
-            <p className="c10">
-              <span className="c39 c6">4.17</span>
-            </p>
-          </td>
-          <td className="c33" colSpan={1} rowSpan={1}>
-            <p className="c10">
-              <span className="c39 c6">4.17</span>
-            </p>
-          </td>
-        </tr>
-        <tr className="c34">
-          <td className="c52" colSpan={1} rowSpan={1}>
-            <p className="c10">
-              <span className="c39 c21">Balanced</span>
-            </p>
-          </td>
-          <td className="c41" colSpan={1} rowSpan={1}>
-            <p className="c10">
-              <span className="c6 c39">9</span>
-            </p>
-          </td>
-          <td className="c51" colSpan={1} rowSpan={1}>
-            <p className="c10">
-              <span className="c39 c6">GPKGPGPGPPGPGAKGPPGAPGPGPK</span>
-            </p>
-          </td>
-          <td className="c67" colSpan={1} rowSpan={1}>
-            <p className="c10">
-              <span className="c39 c6">8.64</span>
-            </p>
-          </td>
-          <td className="c45" colSpan={1} rowSpan={1}>
-            <p className="c10">
-              <span className="c39 c6">6.17</span>
-            </p>
-          </td>
-          <td className="c59" colSpan={1} rowSpan={1}>
-            <p className="c10">
-              <span className="c39 c6">0.00</span>
-            </p>
-          </td>
-          <td className="c33" colSpan={1} rowSpan={1}>
-            <p className="c10">
-              <span className="c39 c6">14.82</span>
-            </p>
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div className="text-center">
+      <table className="c37 inline-table">
+        <tbody>
+          <tr className="c34">
+            <td className="c52" colSpan={1} rowSpan={1}>
+              <p className="c56">
+                <span className="c39 c21">Proposed Scenario</span>
+              </p>
+            </td>
+            <td className="c41" colSpan={1} rowSpan={1}>
+              <p className="c56">
+                <span className="c39 c21">GXY Repeats</span>
+              </p>
+            </td>
+            <td className="c51" colSpan={1} rowSpan={1}>
+              <p className="c56">
+                <span className="c39 c21">Sequence</span>
+              </p>
+            </td>
+            <td className="c67" colSpan={1} rowSpan={1}>
+              <p className="c56">
+                <span className="c39 c21">DOM/100</span>
+              </p>
+            </td>
+            <td className="c45" colSpan={1} rowSpan={1}>
+              <p className="c56">
+                <span className="c39 c21">CLS/100</span>
+              </p>
+            </td>
+            <td className="c59" colSpan={1} rowSpan={1}>
+              <p className="c56">
+                <span className="c39 c21">DP/100</span>
+              </p>
+            </td>
+            <td className="c33" colSpan={1} rowSpan={1}>
+              <p className="c56">
+                <span className="c39 c21">Composite</span>
+              </p>
+            </td>
+          </tr>
+          <tr className="c34">
+            <td className="c52" colSpan={1} rowSpan={1}>
+              <p className="c10">
+                <span className="c39 c21">Rigid</span>
+              </p>
+            </td>
+            <td className="c41" colSpan={1} rowSpan={1}>
+              <p className="c10">
+                <span className="c39 c6">9</span>
+              </p>
+            </td>
+            <td className="c51" colSpan={1} rowSpan={1}>
+              <p className="c10">
+                <span className="c39 c6">GAKGPGPPGPKGPPGPGPKGAPGPGPK</span>
+              </p>
+            </td>
+            <td className="c67" colSpan={1} rowSpan={1}>
+              <p className="c10">
+                <span className="c39 c6">16.05</span>
+              </p>
+            </td>
+            <td className="c45" colSpan={1} rowSpan={1}>
+              <p className="c10">
+                <span className="c39 c6">13.58</span>
+              </p>
+            </td>
+            <td className="c59" colSpan={1} rowSpan={1}>
+              <p className="c10">
+                <span className="c39 c6">1.24</span>
+              </p>
+            </td>
+            <td className="c33" colSpan={1} rowSpan={1}>
+              <p className="c10">
+                <span className="c39 c6">28.39</span>
+              </p>
+            </td>
+          </tr>
+          <tr className="c34">
+            <td className="c52" colSpan={1} rowSpan={1}>
+              <p className="c10">
+                <span className="c39 c21">Degradable</span>
+              </p>
+            </td>
+            <td className="c41" colSpan={1} rowSpan={1}>
+              <p className="c10">
+                <span className="c39 c6">8</span>
+              </p>
+            </td>
+            <td className="c51" colSpan={1} rowSpan={1}>
+              <p className="c10">
+                <span className="c39 c6">GAKGPGPPGPKGPPGPGPKGPPGPGAA</span>
+              </p>
+            </td>
+            <td className="c67" colSpan={1} rowSpan={1}>
+              <p className="c10">
+                <span className="c39 c6">5.56</span>
+              </p>
+            </td>
+            <td className="c45" colSpan={1} rowSpan={1}>
+              <p className="c10">
+                <span className="c39 c6">2.78</span>
+              </p>
+            </td>
+            <td className="c59" colSpan={1} rowSpan={1}>
+              <p className="c10">
+                <span className="c39 c6">4.17</span>
+              </p>
+            </td>
+            <td className="c33" colSpan={1} rowSpan={1}>
+              <p className="c10">
+                <span className="c39 c6">4.17</span>
+              </p>
+            </td>
+          </tr>
+          <tr className="c34">
+            <td className="c52" colSpan={1} rowSpan={1}>
+              <p className="c10">
+                <span className="c39 c21">Balanced</span>
+              </p>
+            </td>
+            <td className="c41" colSpan={1} rowSpan={1}>
+              <p className="c10">
+                <span className="c6 c39">9</span>
+              </p>
+            </td>
+            <td className="c51" colSpan={1} rowSpan={1}>
+              <p className="c10">
+                <span className="c39 c6">GPKGPGPGPPGPGAKGPPGAPGPGPK</span>
+              </p>
+            </td>
+            <td className="c67" colSpan={1} rowSpan={1}>
+              <p className="c10">
+                <span className="c39 c6">8.64</span>
+              </p>
+            </td>
+            <td className="c45" colSpan={1} rowSpan={1}>
+              <p className="c10">
+                <span className="c39 c6">6.17</span>
+              </p>
+            </td>
+            <td className="c59" colSpan={1} rowSpan={1}>
+              <p className="c10">
+                <span className="c39 c6">0.00</span>
+              </p>
+            </td>
+            <td className="c33" colSpan={1} rowSpan={1}>
+              <p className="c10">
+                <span className="c39 c6">14.82</span>
+              </p>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
     <p className="c26 c12">
       <span className="c1" />
     </p>

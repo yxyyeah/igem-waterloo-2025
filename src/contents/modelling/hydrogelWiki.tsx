@@ -240,29 +240,11 @@ export const b = (
       </span>
     </p>
     <p className="c66 c63">
-      <span
-        style={{
-          overflow: "hidden",
-          display: "inline-block",
-          margin: "0.00px 0.00px",
-          border: "0.00px solid #e5e7eb",
-          transform: "rotate(0.00rad) translateZ(0px)",
-          WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          width: "385.46px",
-          height: "228.50px",
-        }}
-      >
+      <span>
         <img
           alt=""
           src="images/image18.png"
-          style={{
-            width: "437.10px",
-            height: "502.70px",
-            marginLeft: "0.00px",
-            marginTop: "0.00px",
-            transform: "rotate(0.00rad) translateZ(0px)",
-            WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          }}
+          style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />
       </span>
@@ -274,29 +256,11 @@ export const b = (
       </span>
     </p>
     <p className="c66 c63">
-      <span
-        style={{
-          overflow: "hidden",
-          display: "inline-block",
-          margin: "0.00px 0.00px",
-          border: "0.00px solid #e5e7eb",
-          transform: "rotate(0.00rad) translateZ(0px)",
-          WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          width: "428.50px",
-          height: "275.46px",
-        }}
-      >
+      <span>
         <img
           alt=""
           src="images/image18.png"
-          style={{
-            width: "428.50px",
-            height: "492.15px",
-            marginLeft: "0.00px",
-            marginTop: "-216.69px",
-            transform: "rotate(0.00rad) translateZ(0px)",
-            WebkitTransform: "rotate(0.00rad) translateZ(0px)",
-          }}
+          style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />
       </span>

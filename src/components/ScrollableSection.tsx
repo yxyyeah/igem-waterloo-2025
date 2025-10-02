@@ -82,7 +82,7 @@ export const ScrollableSection: React.FC<ScrollableSectionProps> = ({
           `}
         >
           <div
-            className={`absolute left-[7%] md:left-[6%] lg:left-[5.5%] top-0 bottom-0 border-l-2 border-dashed border-gray-400 my-[11%] z-10 ${scrolled && "left-[50%] md:left-[50%] lg:left-[50%] my-[100%] "} group-hover:left-[7%] md:group-hover:left-[6%] lg:group-hover:left-[5.5%] group-hover:my-[11%]`}
+            className={`absolute left-6 top-0 bottom-0 border-l-2 border-dashed border-gray-400 my-13 z-10 ${scrolled && "left-[50%] md:left-[50%] lg:left-[50%] my-[100%] "} group-hover:left-6 group-hover:my-13`}
           />
           {sections.map((section) => (
             <div className="py-4">
