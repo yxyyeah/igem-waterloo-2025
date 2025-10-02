@@ -70,6 +70,26 @@ function MembersPage({
 
 const advisors = [
   {
+    name: "Brian Ingalls",
+    photo:
+      "images/brian-ingalls.avif",
+  },
+  {
+    name: "Marc Aucoin",
+    photo:
+      "images/marc-aucoin.png",
+  },
+  {
+    name: "Trevor Charles",
+    photo:
+      "images/trevor-charles.png",
+  },
+  {
+    name: "Valerie Ward",
+    photo:
+      "images/valerie-ward.png",
+  },
+  {
     name: "Madison Thomas",
     photo:
       "https://static.igem.wiki/teams/5572/public/photo/madison-thomas.webp",

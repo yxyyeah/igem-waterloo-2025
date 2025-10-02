@@ -128,7 +128,7 @@ export const c = (
       <span>
         <img
           alt=""
-          src="images/image24.png"
+          src="https://static.igem.wiki/teams/5572/public/image/image24.webp"
           style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />
@@ -155,7 +155,7 @@ export const c = (
       <span>
         <img
           alt=""
-          src="images/image20.png"
+          src="https://static.igem.wiki/teams/5572/public/image/image20.webp"
           style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />
@@ -176,7 +176,7 @@ export const c = (
       <span>
         <img
           alt=""
-          src="images/image14.png"
+          src="https://static.igem.wiki/teams/5572/public/image/image14.webp"
           style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />

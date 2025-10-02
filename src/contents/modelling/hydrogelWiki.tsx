@@ -243,7 +243,7 @@ export const b = (
       <span>
         <img
           alt=""
-          src="images/image18.png"
+          src="https://static.igem.wiki/teams/5572/public/image/image18.webp"
           style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />
@@ -259,7 +259,7 @@ export const b = (
       <span>
         <img
           alt=""
-          src="images/image18.png"
+          src="https://static.igem.wiki/teams/5572/public/image/image18.webp"
           style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />

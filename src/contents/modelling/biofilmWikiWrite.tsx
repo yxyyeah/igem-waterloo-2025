@@ -858,7 +858,7 @@ export const a = (
             <td className="c46" colSpan={1} rowSpan={1}>
               <p className="c25">
                 <img
-                  src="images/image1.png"
+                  src="https://static.igem.wiki/teams/5572/public/image/image1.webp"
                   style={{ filter: "invert(1) contrast(1.9)" }}
                 />
               </p>
@@ -878,7 +878,7 @@ export const a = (
             <td className="c46" colSpan={1} rowSpan={1}>
               <p className="c25">
                 <img
-                  src="images/image2.png"
+                  src="https://static.igem.wiki/teams/5572/public/image/image2.webp"
                   style={{ filter: "invert(1) contrast(1.9)" }}
                 />
               </p>
@@ -898,7 +898,7 @@ export const a = (
             <td className="c46" colSpan={1} rowSpan={1}>
               <p className="c25">
                 <img
-                  src="images/image3.png"
+                  src="https://static.igem.wiki/teams/5572/public/image/image3.webp"
                   style={{ filter: "invert(1) contrast(1.9)" }}
                 />
               </p>
@@ -920,7 +920,7 @@ export const a = (
             <td className="c46" colSpan={1} rowSpan={1}>
               <p className="c14">
                 <img
-                  src="images/image4.png"
+                  src="https://static.igem.wiki/teams/5572/public/image/image4.webp"
                   style={{ filter: "invert(1) contrast(1.9)" }}
                 />
               </p>
@@ -942,7 +942,7 @@ export const a = (
             <td className="c46" colSpan={1} rowSpan={1}>
               <p className="c14">
                 <img
-                  src="images/image5.png"
+                  src="https://static.igem.wiki/teams/5572/public/image/image5.webp"
                   style={{ filter: "invert(1) contrast(1.9)" }}
                 />
               </p>
@@ -962,7 +962,7 @@ export const a = (
             <td className="c46" colSpan={1} rowSpan={1}>
               <p className="c14">
                 <img
-                  src="images/image6.png"
+                  src="https://static.igem.wiki/teams/5572/public/image/image6.webp"
                   style={{ filter: "invert(1) contrast(1.9)" }}
                 />
               </p>
@@ -982,7 +982,7 @@ export const a = (
             <td className="c46" colSpan={1} rowSpan={1}>
               <p className="c14">
                 <img
-                  src="images/image7.png"
+                  src="https://static.igem.wiki/teams/5572/public/image/image7.webp"
                   style={{ filter: "invert(1) contrast(1.9)" }}
                 />
               </p>
@@ -1002,7 +1002,7 @@ export const a = (
             <td className="c46" colSpan={1} rowSpan={1}>
               <p className="c14">
                 <img
-                  src="images/image8.png"
+                  src="https://static.igem.wiki/teams/5572/public/image/image8.webp"
                   style={{ filter: "invert(1) contrast(1.9)" }}
                 />
               </p>
@@ -1022,7 +1022,7 @@ export const a = (
             <td className="c46" colSpan={1} rowSpan={1}>
               <p className="c14">
                 <img
-                  src="images/image9.png"
+                  src="https://static.igem.wiki/teams/5572/public/image/image9.webp"
                   style={{ filter: "invert(1) contrast(1.9)" }}
                 />
               </p>
@@ -1168,7 +1168,7 @@ export const a = (
       <span>
         <img
           alt=""
-          src="images/image21.png"
+          src="https://static.igem.wiki/teams/5572/public/image/image21.webp"
           style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />
