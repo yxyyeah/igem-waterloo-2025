@@ -56,6 +56,7 @@ interface Item {
   // add more fields if needed
 }
 
+
 interface EcoliSubPageProps {
   title: string;
   imageSvg: React.ReactNode;
@@ -92,6 +93,8 @@ export function Ecoli() {
     setColor("#112031");
   }, [setColor]);
 
+
+
   // 👇 Put all 6 pages in an array
   const pages = [
     // Home page
@@ -103,9 +106,9 @@ export function Ecoli() {
       imageSvg={<PetriDish1 />}
       items={[
         {
-          title: "Sample Item 2",
-          date: "9.2",
-          content: "This is a sample item 2",
+          title: "New Phage Stocks for iGEM UTI Project",
+          date: "May 22, 2025",
+          content: "test",
         },
         {
           title: "Sample Item 3",

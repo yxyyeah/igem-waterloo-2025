@@ -78,7 +78,7 @@ export const MultiTabViewer: React.FC<MultiTabViewerProps> = ({ tabs }) => {
                   idx === activeIndex ? "text-black" : "text-white"
                 }`}
               >
-                {/* {tab.title} */}
+                {_tab.title}
               </button>
             );
           })}
@@ -101,7 +101,8 @@ export const MultiTabViewer: React.FC<MultiTabViewerProps> = ({ tabs }) => {
           </button>
 
           <div className="text-black mb-4">
-            <div className="font-bold mb-2">{tabs[activeIndex].date}</div>
+            <div className="font-bold text-lg mb-2">{tabs[activeIndex].title}</div>
+            <div className="text-sm text-gray-600 mb-2">{tabs[activeIndex].date}</div>
             <div>{tabs[activeIndex].content}</div>
           </div>
         </div>
