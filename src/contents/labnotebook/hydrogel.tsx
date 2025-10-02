@@ -1004,12 +1004,6 @@ export function Hydrogel() {
   lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
   return (
     <>
-      <style>{`
-        .hydrogel-container p {
-          lineHeight: 2;
-          fontWeight: 500;
-        }
-      `}</style>
       <div className="text-[#D9D9D9] hydrogel-container">
         <BackButton path="/lab-notebook" />
         <div className="relative flex flex-col items-center justify-center">
