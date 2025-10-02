@@ -71,23 +71,19 @@ function MembersPage({
 const advisors = [
   {
     name: "Brian Ingalls",
-    photo:
-      "images/brian-ingalls.avif",
+    photo: "images/brian-ingalls.avif",
   },
   {
     name: "Marc Aucoin",
-    photo:
-      "images/marc-aucoin.png",
+    photo: "images/marc-aucoin.png",
   },
   {
     name: "Trevor Charles",
-    photo:
-      "images/trevor-charles.png",
+    photo: "images/trevor-charles.png",
   },
   {
     name: "Valerie Ward",
-    photo:
-      "images/valerie-ward.png",
+    photo: "images/valerie-ward.png",
   },
   {
     name: "Madison Thomas",
