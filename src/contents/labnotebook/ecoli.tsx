@@ -52,7 +52,7 @@ function EcoliHome({ onSelectPage }: { onSelectPage: (idx: number) => void }) {
 interface Item {
   title: string;
   date: string;
-  content: string;
+  content: JSX.Element;
   // add more fields if needed
 }
 
@@ -93,6 +93,72 @@ export function Ecoli() {
     setColor("#112031");
   }, [setColor]);
 
+  interface NotebookEntryProps {
+    researchers: string;
+    objective: string;
+    protocol?: string;
+    protocolNotes?: string;
+    experimentalSteps: JSX.Element | string;
+    outcomes?: string;
+  }
+  
+  function notebookEntry({
+    researchers,
+    objective,
+    protocol,
+    protocolNotes,
+    experimentalSteps,
+    outcomes,
+  }: NotebookEntryProps) {
+    return (
+      <>
+        <p>
+          <strong>Researchers: </strong>
+          {researchers}
+          <br />
+          <strong>Objective: </strong>
+          {objective}
+          <br />
+          {protocol ? (
+            <strong>
+              <a
+                href={protocol}
+                target="_blank"
+                style={{ color: "inherit", fontWeight: "bold" }}
+              >
+                Protocol
+              </a>
+            </strong>
+          ) : (
+            <>
+              <strong>Protocol: </strong>N/A
+            </>
+          )}
+          {protocolNotes && (
+            <>
+              <br />
+              {protocolNotes}
+            </>
+          )}
+        </p>
+        <h5>Experimental steps:</h5>
+        {experimentalSteps}
+        {outcomes && <p>Outcomes: {outcomes}</p>}
+      </>
+    );
+  }
+  
+const phagePrepMay22 = (
+  <>
+  {notebookEntry({
+      researchers: "Mahnoor Butt",
+      objective: "The objective is phage propagation and preparation. Whitelisted E.coli phages were donated to the team from the Maxwell Lab in Toronto. Propagation was done to increase concentration, as well as genomic extractions and digestions to ensure the correct phages were obtained. ",
+      protocol: "https://cpt.tamu.edu/wordpress/wp-content/uploads/2018/09/Phage-DNA-Extraction-by-PhenolChloroform-Protocol.pdf",
+      protocolNotes: "Steps 2&3 of this protocol were used with slight modifications.",
+      experimentalSteps: "figure out formatting",
+    })}
+  </>
+);
 
 
   // 👇 Put all 6 pages in an array
@@ -108,17 +174,17 @@ export function Ecoli() {
         {
           title: "New Phage Stocks for iGEM UTI Project",
           date: "May 22, 2025",
-          content: "test",
+          content: phagePrepMay22,
         },
         {
           title: "Sample Item 3",
           date: "9.3",
-          content: "This is a sample item 3",
+          content: phagePrepMay22,
         },
         {
           title: "Sample Item 7",
           date: "9.3",
-          content: "This is a sample item 7",
+          content: phagePrepMay22,
         },
       ]}
       onBack={() => setPageIndex(0)}
@@ -131,22 +197,22 @@ export function Ecoli() {
         {
           title: "Sample Item 2",
           date: "9.2",
-          content: "This is a sample item 2",
+          content: phagePrepMay22,
         },
         {
           title: "Sample Item 3",
           date: "9.3",
-          content: "This is a sample item 3",
+          content: phagePrepMay22,
         },
         {
           title: "Sample Item 4",
           date: "9.3",
-          content: "This is a sample item 4",
+          content: phagePrepMay22,
         },
         {
           title: "Sample Item 7",
           date: "9.3",
-          content: "This is a sample item 7",
+          content: phagePrepMay22,
         },
       ]}
       onBack={() => setPageIndex(0)}
@@ -159,17 +225,17 @@ export function Ecoli() {
         {
           title: "Sample Item 2",
           date: "9.2",
-          content: "This is a sample item 2",
+          content: phagePrepMay22,
         },
         {
           title: "Sample Item 3",
           date: "9.3",
-          content: "This is a sample item 3",
+          content: phagePrepMay22,
         },
         {
           title: "Sample Item 7",
           date: "9.3",
-          content: "This is a sample item 7",
+          content: phagePrepMay22,
         },
       ]}
       onBack={() => setPageIndex(0)}
@@ -182,17 +248,17 @@ export function Ecoli() {
         {
           title: "Sample Item 2",
           date: "9.2",
-          content: "This is a sample item 2",
+          content: phagePrepMay22,
         },
         {
           title: "Sample Item 3",
           date: "9.3",
-          content: "This is a sample item 3",
+          content: phagePrepMay22,
         },
         {
           title: "Sample Item 4",
           date: "9.3",
-          content: "This is a sample item 4",
+          content: phagePrepMay22,
         },
       ]}
       onBack={() => setPageIndex(0)}
@@ -205,17 +271,17 @@ export function Ecoli() {
         {
           title: "Sample Item 2",
           date: "9.2",
-          content: "This is a sample item 2",
+          content: phagePrepMay22,
         },
         {
           title: "Sample Item 3",
           date: "9.3",
-          content: "This is a sample item 3",
+          content: phagePrepMay22,
         },
         {
           title: "Sample Item 4",
           date: "9.3",
-          content: "This is a sample item 4",
+          content: phagePrepMay22,
         },
       ]}
       onBack={() => setPageIndex(0)}
