@@ -136,11 +136,11 @@ function AtomicNavigator({ data }: Props) {
         <div className="basis-3/9 place-self-center relative px-[10%]">
           <LeftSecondary
             onClick={handlePrevPhase}
-            className="absolute left-[20%] top-[30%] w-[8%] h-auto cursor-pointer text-[#34629A] hover:scale-130 hover:text-[#4887D3] active:text-[#1A3A5A] transition-all duration-200 drop-shadow-[0_0_4px_yellow]"
+            className="absolute left-[10%] top-[30%] w-[8%] h-auto cursor-pointer text-[#34629A] hover:scale-130 hover:text-[#4887D3] active:text-[#1A3A5A] transition-all duration-200 drop-shadow-[0_0_7px_gray]"
           />
           <RightSecondary
             onClick={handleNextPhase}
-            className="absolute right-[20%] top-[30%] w-[8%] h-auto cursor-pointer text-[#34629A] hover:scale-130 hover:text-[#4887D3] active:text-[#1A3A5A] transition-all duration-200 drop-shadow-[0_0_4px_yellow]"
+            className="absolute right-[10%] top-[30%] w-[8%] h-auto cursor-pointer text-[#34629A] hover:scale-130 hover:text-[#4887D3] active:text-[#1A3A5A] transition-all duration-200 drop-shadow-[0_0_7px_gray]"
           />
           <div className="absolute left-1/2 -top-[30%] flex flex-col items-center justify-center -translate-x-1/2 text-sm md:text-xl lg:text-2xl text-[#5B859E] font-bold">
             {currentPhase}
@@ -156,7 +156,7 @@ function AtomicNavigator({ data }: Props) {
 
         {/* Right side: render phase content */}
         <div
-          className="basis-6/9 h-72 border p-6 rounded-lg overflow-auto my-scroll"
+          className="basis-6/9 h-72 p-6 rounded-lg overflow-auto my-scroll bg-gray-900"
           onWheel={(e) => e.stopPropagation()}
           style={{ lineHeight: 2, fontWeight: 500, fontSize: 18 }}
         >

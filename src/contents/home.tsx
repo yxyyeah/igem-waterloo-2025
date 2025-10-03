@@ -28,10 +28,13 @@ import PlusPlus from "../assets/plusplus.svg?react";
 import LongText from "../assets/longtext.svg?react";
 import Shield from "../assets/shield.svg?react";
 import Phage from "../assets/phage.svg?react";
+import FinalWord from "../assets/finalword.svg?react";
+import { useNavigate } from "react-router-dom";
 
 gsap.registerPlugin(ScrollTrigger);
 
 export function Home() {
+  const navigate = useNavigate();
   const { setColor } = useBackgroundColor();
   useEffect(() => {
     setColor("#112031");
@@ -471,7 +474,7 @@ export function Home() {
         />
         <Shield className="absolute top-[64%] w-full h-auto" id="shield2" />
         <Phage
-          className="absolute top-[63%] w-full h-auto will-change-opacity"
+          className="absolute top-[63%] w-full h-auto will-change-opacity scale-70"
           id="phage"
         />
       </div>
@@ -489,6 +492,24 @@ export function Home() {
           id="plusplus"
         />
       </div>
+      <style>
+        {`
+  @keyframes bounceScale {
+    0% { transform: scale(1); }
+    20% { transform: scale(1.05); }
+    80% { transform: scale(0.95); }
+    100% { transform: scale(1); }
+  }
+  .hover-bounce:hover {
+    animation: bounceScale 3s ease-out infinite;
+  }
+`}
+      </style>
+
+      <FinalWord
+        className="w-full h-auto mb-[20%] cursor-pointer rounded hover-bounce will-change-transform"
+        onClick={() => navigate("/design")}
+      />
     </>
   );
 }
