@@ -1,3 +1,5 @@
+import image15 from "./image15.gif";
+
 export const a = (
   <div className="force-style">
     <meta content="text/html; charset=UTF-8" httpEquiv="content-type" />
@@ -1210,7 +1212,7 @@ export const a = (
       <span>
         <img
           alt=""
-          src="./image15.gif"
+          src={image15}
           style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />

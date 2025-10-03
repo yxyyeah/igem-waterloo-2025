@@ -5,7 +5,7 @@ export type Person = {
   lead?: boolean; // Optional: indicates if the person is a lead
 };
 
-import React, { useRef, useEffect } from "react";
+import { useRef, useEffect } from "react";
 
 export function PersonCard({ name, photo, lead = false }: Person) {
   const cardRef = useRef<HTMLDivElement>(null); // outer card tilt
