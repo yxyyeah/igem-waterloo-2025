@@ -465,9 +465,15 @@ export function Home() {
         <OurSolution className="w-full h-full mt-[20%] p-[10%]" />
         <LongText className="absolute w-full h-full -mt-[40%]" />
         <WhiteBg className="-mx-[27%] w-[140vw] h-full z-0 -mt-[10%]" />
-        <Shield className="absolute top-[40%] w-full h-auto" id="shield1 will-change-transform will-change-opacity" />
+        <Shield
+          className="absolute top-[40%] w-full h-auto will-change-transform will-change-opacity"
+          id="shield1"
+        />
         <Shield className="absolute top-[64%] w-full h-auto" id="shield2" />
-        <Phage className="absolute top-[63%] w-full h-auto" id="phage will-change-opacity" />
+        <Phage
+          className="absolute top-[63%] w-full h-auto will-change-opacity"
+          id="phage"
+        />
       </div>
       <div className="relative mt-[20%] mb-[60%]" id="catheternew">
         <CatheterNew
