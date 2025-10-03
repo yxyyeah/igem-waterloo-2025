@@ -6,6 +6,8 @@ import Card from "../components/card";
 import CautisText from "../assets/CautisText.svg?react";
 import UrinarySystem from "../assets/urinarysystem.svg?react";
 import textSvg from "../assets/sampletext.svg?react";
+import leftTextSvg from "../assets/risingtext.svg?react";
+import rightTextSvg from "../assets/righttext.svg?react";
 import MagnifyingGlass from "../assets/magnifyingGlass.svg?react";
 import CatheterSmall from "../assets/catheterSmall.svg?react";
 import CatheterZoom from "../assets/catheterZoom.svg?react";
@@ -15,7 +17,17 @@ import Catheter4 from "../assets/Catheter4.svg?react";
 import Catheter5 from "../assets/Catheter5.svg?react";
 import Catheter6 from "../assets/Catheter6.svg?react";
 import Catheter7 from "../assets/Catheter7.svg?react";
+import Plaque from "../assets/plaque.svg?react";
+import { SvgCarousel } from "../components/SvgCarousel";
+import OurSolution from "../assets/oursolution.svg?react";
+import WhiteBg from "../assets/whitebg.svg?react";
 import { useBackgroundColor } from "../context/BackgroundColorContext";
+import CatheterNew from "../assets/catheternew.svg?react";
+import FinalText from "../assets/finaltext.svg?react";
+import PlusPlus from "../assets/plusplus.svg?react";
+import LongText from "../assets/longtext.svg?react";
+import Shield from "../assets/shield.svg?react";
+import Phage from "../assets/phage.svg?react";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -69,7 +81,6 @@ export function Home() {
 
     const tl_mag = gsap.timeline();
     tl_mag
-
       .fromTo(
         "#catheter2",
         { opacity: 0 },
@@ -238,12 +249,114 @@ export function Home() {
           force3D: true,
         },
         "<",
+      )
+      .fromTo(
+        "#plaque",
+        { opacity: 0 },
+        {
+          opacity: 1,
+          scale: 0.7,
+          duration: 3,
+          ease: "power1.inOut",
+          force3D: true,
+        },
+        "<0.25",
       );
     ScrollTrigger.create({
       id: "mag",
       animation: tl_mag,
       trigger: "#scroll-container",
       start: () => cardAnimationST.end - window.innerHeight * 0.1,
+      toggleActions: "play none none reset",
+      markers: dev,
+    });
+
+    const tl_3 = gsap.timeline();
+    tl_3
+      .to("#catheternew1", {
+        opacity: 1,
+        duration: 1,
+        scale: 3,
+        x: "-25%",
+        ease: "power2.inOut",
+        force3D: true,
+      })
+      .fromTo(
+        "#finaltext",
+        { opacity: 0 },
+        {
+          opacity: 1,
+          duration: 1,
+          ease: "power2.inOut",
+          force3D: true,
+        },
+        "<1",
+      )
+      .fromTo(
+        "#plusplus",
+        { opacity: 0 },
+        {
+          opacity: 1,
+          duration: 1,
+          ease: "power2.inOut",
+          force3D: true,
+        },
+        "<1",
+      );
+    ScrollTrigger.create({
+      id: "catheternew",
+      animation: tl_3,
+      trigger: "#catheternew",
+      start: "top 15%",
+      end: "+=200%",
+      pin: true,
+      scrub: 1,
+      anticipatePin: 1,
+      toggleActions: "play none none reset",
+      markers: dev,
+    });
+
+    const tl_4 = gsap.timeline();
+    tl_4.fromTo(
+      "#shield1",
+      { opacity: 1, scale: 1.3 },
+      {
+        opacity: 0.3,
+        duration: 1,
+        scale: 0.5,
+        ease: "power2.inOut",
+        force3D: true,
+      },
+    );
+    ScrollTrigger.create({
+      id: "shield1111",
+      animation: tl_4,
+      trigger: "#shield1",
+      start: "top 150%",
+      scrub: 1,
+      anticipatePin: 1,
+      toggleActions: "play none none reset",
+      markers: dev,
+    });
+
+    const tl_5 = gsap.timeline();
+    tl_5.fromTo(
+      "#phage",
+      { opacity: 0 },
+      {
+        opacity: 1,
+        duration: 1,
+        ease: "power2.inOut",
+        force3D: true,
+      },
+    );
+    ScrollTrigger.create({
+      id: "phage111",
+      animation: tl_5,
+      trigger: "#phage",
+      start: "top 160%",
+      scrub: 1,
+      anticipatePin: 1,
       toggleActions: "play none none reset",
       markers: dev,
     });
@@ -265,7 +378,7 @@ export function Home() {
           <Card
             id="card1"
             className="rotate-[-15deg] translate-x-[25%] scale-120"
-            textSvg={textSvg}
+            textSvg={leftTextSvg}
             showText={showCard1}
           />
           <Card
@@ -277,7 +390,7 @@ export function Home() {
           <Card
             id="card3"
             className="rotate-[15deg] -translate-x-[25%] scale-120"
-            textSvg={textSvg}
+            textSvg={rightTextSvg}
             showText={showCard3}
           />
         </div>
@@ -288,22 +401,40 @@ export function Home() {
           <MagnifyingGlass />
         </div>
         <div className="relative z-5 -mt-[10%]">
-          <div id="catheter" className="absolute inset-0">
+          <div
+            id="catheter"
+            className="absolute inset-0 will-change-transform will-change-opacity"
+          >
             <CatheterSmall className="w-full h-auto rotate-[18deg] scale-155" />
           </div>
-          <div id="catheter2" className="absolute inset-0">
+          <div
+            id="catheter2"
+            className="absolute inset-0 will-change-transform will-change-opacity"
+          >
             <Catheter2 className="w-full h-auto rotate-[18deg] scale-155" />
           </div>
-          <div id="catheter3" className="absolute inset-0">
+          <div
+            id="catheter3"
+            className="absolute inset-0 will-change-transform will-change-opacity"
+          >
             <Catheter3 className="w-full h-auto rotate-[18deg] scale-155" />
           </div>
-          <div id="catheter4" className="absolute inset-0">
+          <div
+            id="catheter4"
+            className="absolute inset-0 will-change-transform will-change-opacity"
+          >
             <Catheter4 className="w-full h-auto rotate-[18deg] scale-155" />
           </div>
-          <div id="catheter5" className="absolute inset-0">
+          <div
+            id="catheter5"
+            className="absolute inset-0 will-change-transform will-change-opacity"
+          >
             <Catheter5 className="w-full h-auto rotate-[18deg] scale-155" />
           </div>
-          <div id="catheter6" className="absolute inset-0">
+          <div
+            id="catheter6"
+            className="absolute inset-0 will-change-transform will-change-opacity"
+          >
             <Catheter6 className="w-full h-auto rotate-[18deg] scale-155" />
           </div>
           <div
@@ -313,11 +444,44 @@ export function Home() {
             <Catheter7 className="w-full h-auto rotate-[18deg] scale-155" />
           </div>
 
-          <div id="catheterZoom" className="absolute inset-0">
+          <div
+            id="catheterZoom"
+            className="absolute inset-0 will-change-transform will-change-opacity"
+          >
             <CatheterZoom className="w-full h-auto rotate-[18deg] -translate-y-[10%] scale-140" />
+          </div>
+          <div
+            id="plaque"
+            className="absolute inset-0 will-change-transform will-change-opacity"
+          >
+            <Plaque className="w-full h-auto rotate-[25deg] translate-y-[10%]" />
           </div>
         </div>
         <div className="pt-[80%]"></div>
+      </div>
+
+      <SvgCarousel />
+      <div className="relative" id="longtextscroll">
+        <OurSolution className="w-full h-full mt-[20%] p-[10%]" />
+        <LongText className="absolute w-full h-full -mt-[40%]" />
+        <WhiteBg className="-mx-[27%] w-[140vw] h-full z-0 -mt-[10%]" />
+        <Shield className="absolute top-[40%] w-full h-auto" id="shield1 will-change-transform will-change-opacity" />
+        <Shield className="absolute top-[64%] w-full h-auto" id="shield2" />
+        <Phage className="absolute top-[63%] w-full h-auto" id="phage will-change-opacity" />
+      </div>
+      <div className="relative mt-[20%] mb-[60%]" id="catheternew">
+        <CatheterNew
+          className="w-full h-auto scale-190 will-change-transform will-change-opacity"
+          id="catheternew1"
+        />
+        <FinalText
+          className="absolute top-[10%] w-full h-auto scale-60 will-change-transform will-change-opacity"
+          id="finaltext"
+        />
+        <PlusPlus
+          className="absolute -top-[30%] w-auto h-auto will-change-opacity"
+          id="plusplus"
+        />
       </div>
     </>
   );

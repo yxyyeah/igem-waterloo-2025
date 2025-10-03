@@ -694,7 +694,7 @@ export function Engineering() {
       ],
     } as AtomicGroup,
     {
-      "Phage Release": [
+      Modelling: [
         {
           title: "Modelling Phage Release",
           Design: (
@@ -756,10 +756,6 @@ export function Engineering() {
             </p>
           ),
         },
-      ],
-    } as AtomicGroup,
-    {
-      "Hydrogel Degredation": [
         {
           title: "Modelling Hydrogel Degradation",
           Design: (

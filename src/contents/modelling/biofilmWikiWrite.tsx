@@ -1210,7 +1210,7 @@ export const a = (
       <span>
         <img
           alt=""
-          src="images/image15.gif"
+          src="./image15.gif"
           style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />
