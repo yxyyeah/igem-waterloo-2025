@@ -114,9 +114,9 @@ export const b = (
         <strong>Simulating this Microbial Environment: </strong>
       </p>
       <p id="276a162d-0296-8083-bef3-cfda56d59968" className="">
-        E. <em>faecalis</em> biofilm occurs in four stages: attachment,
+        <em>E. faecalis</em> biofilm occurs in four stages: attachment,
         microcolony formation, biofilm formation, and dispersal. The attachment
-        of E. <em>faecalis</em> is mediated through adhesins, proteases, and
+        of <em>E. faecalis</em> is mediated through adhesins, proteases, and
         glycolipids. Adhesins are enterococcal surface proteins that allow for
         interaction with host cell surface receptors, membranes, or ECM
         <span />
@@ -185,8 +185,8 @@ export const b = (
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
           4
         </sup>
-        . Therefore, during a urinary tract infection, when a buildup of
-        E.faecalis occurs, gelE is automatically produced and released
+        . Therefore, during a urinary tract infection, when a buildup of{" "}
+        <em>E. faecalis</em>occurs, gelE is automatically produced and released
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
           1
@@ -199,21 +199,23 @@ export const b = (
       </p>
       <p id="21da162d-0296-8011-a5a3-e10297f81392" className="">
         To imitate this system in our lab, we are carrying out two phases of
-        gelE expression, first in engineered E.<em>coli</em>, and then in E.
-        <em>faecalis.</em> As E.<em>faecalis </em>is a level two organism and
-        requires special permission and facilities, we will be mimicking GelE
-        expression in E.<em>coli</em> first. The E.<em>coli</em> expression
+        gelE expression, first in engineered<em>E. coli</em>, and then in{" "}
+        <em>E. faecalis.</em> As <em>E. faecalis </em>is a level two organism
+        and requires special permission and facilities, we will be mimicking
+        GelE expression in<em>E. coli</em> first. The<em>E. coli</em> expression
         system genetically engineers the GelE gene into BL21 to express the
         protein.
       </p>
       <p id="276a162d-0296-8086-a297-ce47171f5639" className=""></p>
       <p id="21da162d-0296-80b1-9e1e-deb5c7ae85f0" className="">
-        <strong>Escherichia coli Proof of Concept: </strong>
+        <strong>
+          <em>Escherichia coli</em> Proof of Concept:{" "}
+        </strong>
       </p>
       <p id="21da162d-0296-80bb-b3cd-eba6c872a4f8" className="">
-        To perform our solution at a BSL level 1 scale, the DH5α strain of
-        E.coli was genetically engineered to include gelE. This is tested in
-        three plasmids, pATEXP2, pATEXP4, and pUC19.
+        To perform our solution at a BSL level 1 scale, the DH5α strain of E.
+        coli was genetically engineered to include gelE. This is tested in three
+        plasmids, pATEXP2, pATEXP4, and pUC19.
       </p>
       <p id="21da162d-0296-80a6-9232-d811789ed542" className="">
         pUC19 is a commonly used cloning vector designed for protein expression
@@ -236,7 +238,7 @@ export const b = (
           1
         </sup>
         . The constitutive promoter was incorporated to mimic how gelE is
-        automatically released in E.<em>faecalis </em>when there is a high
+        automatically released in <em>E. faecalis</em> when there is a high
         microbial population
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
@@ -353,7 +355,7 @@ export const b = (
       <p />
       <p id="21da162d-0296-80e2-a69f-e9f3705a99f0" className="">
         The GelE fragment was introduced into these systems through Gibson
-        Assembly, and transformed into the DH5α strain of E.coli, which is
+        Assembly, and transformed into the DH5α strain of E. coli, which is
         optimal for cloning. To ensure that protein will be expressed
         adequately, once the plasmids have been cloned they will be transformed
         into BL21. BL21 is ideal for protein expression.

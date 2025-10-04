@@ -243,13 +243,13 @@ export function Engineering() {
           title: "Design of Molecular Fragments and PCR Testing",
           Design: (
             <p>
-              We aimed to express the gelE gene in E.coli using three different
-              plasmid systems: PUC19, pATEXP2, and pATEXP4. Our design includes
-              three different plasmids because we wanted to test both stronger
-              and weaker promoters for constitutive expression of gelE. This is
-              important to optimize the concentration of gelE produced. PUC19
-              features a lac promoter, and the pATEXP plasmids feature a pTac
-              promoter, which is a varient of the lac promoter but 10 times
+              We aimed to express the gelE gene in <em>E. coli</em> using three
+              different plasmid systems: PUC19, pATEXP2, and pATEXP4. Our design
+              includes three different plasmids because we wanted to test both
+              stronger and weaker promoters for constitutive expression of gelE.
+              This is important to optimize the concentration of gelE produced.
+              PUC19 features a lac promoter, and the pATEXP plasmids feature a
+              pTac promoter, which is a varient of the lac promoter but 10 times
               stronger.
             </p>
           ),
