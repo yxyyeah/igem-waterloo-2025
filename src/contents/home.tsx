@@ -401,7 +401,7 @@ export function Home() {
           id="mag"
           className="absolute top-[15%] right-[75%] w-[50%] h-auto flex items-center justify-center rotate-[50deg] z-10"
         >
-          <MagnifyingGlass />
+          <MagnifyingGlass className="w-full h-auto"/>
         </div>
         <div className="relative z-5 -mt-[10%]">
           <div
