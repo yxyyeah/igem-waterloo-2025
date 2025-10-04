@@ -29,7 +29,7 @@ export default function Card({
             ${showText ? "opacity-100" : "opacity-0"}
         `}
       >
-        {TextSvg && <TextSvg />}
+        {TextSvg && <TextSvg className="w-full h-auto"/>}
       </div>
     </div>
   );

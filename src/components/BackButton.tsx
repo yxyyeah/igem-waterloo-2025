@@ -17,7 +17,7 @@ export default function BackButton({ path, onBack }: BackButtonProps) {
   };
 
   return (
-    <div className="absolute top-[10%] left-0 p-3 flex flex-col items-center justify-center">
+    <div className="fixed top-[10%] left-0 p-3 flex flex-col items-center justify-center">
       <button
         onClick={handleClick}
         className="text-xs px-3 py-1 rounded bg-gray-700 text-white hover:bg-gray-600 opacity-50"

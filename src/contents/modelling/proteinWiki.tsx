@@ -353,7 +353,7 @@ export const d = (
       <span>
         <img
           alt=""
-          src="images/image23.png"
+          src="https://static.igem.wiki/teams/5572/public/image/image23.webp"
           style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />
@@ -393,7 +393,7 @@ export const d = (
       <span>
         <img
           alt=""
-          src="images/image19.png"
+          src="https://static.igem.wiki/teams/5572/public/image/image19.webp"
           style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />
@@ -428,7 +428,7 @@ export const d = (
       <span>
         <img
           alt=""
-          src="images/image22.png"
+          src="https://static.igem.wiki/teams/5572/public/image/image22.webp"
           style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />
@@ -452,7 +452,7 @@ export const d = (
       <span>
         <img
           alt=""
-          src="images/image16.png"
+          src="https://static.igem.wiki/teams/5572/public/image/image16.webp"
           style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />
@@ -489,7 +489,7 @@ export const d = (
       <span>
         <img
           alt=""
-          src="images/image17.png"
+          src="https://static.igem.wiki/teams/5572/public/image/image17.webp"
           style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />
@@ -517,7 +517,7 @@ export const d = (
       <span>
         <img
           alt=""
-          src="images/image13.png"
+          src="https://static.igem.wiki/teams/5572/public/image/image13.webp"
           style={{ width: "70%", height: "auto", display: "inline-block" }}
           title=""
         />

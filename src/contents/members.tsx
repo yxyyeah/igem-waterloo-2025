@@ -69,24 +69,227 @@ function MembersPage({
 }
 
 const advisors = [
-  { name: "Alice", photo: "/photos/alice.jpg" },
-  { name: "Alice", photo: "/photos/alice.jpg" },
-  { name: "Alice", photo: "/photos/alice.jpg" },
-  { name: "Alice", photo: "/photos/alice.jpg" },
-  { name: "Alice", photo: "/photos/alice.jpg" },
-  { name: "Alice", photo: "/photos/alice.jpg" },
-  { name: "Alice", photo: "/photos/alice.jpg" },
-  { name: "Alice", photo: "/photos/alice.jpg" },
-  { name: "Alice", photo: "/photos/alice.jpg" },
-  { name: "Alice", photo: "/photos/alice.jpg" },
-  { name: "Alice", photo: "/photos/alice.jpg" },
-  { name: "Alice", photo: "/photos/alice.jpg" },
-  { name: "Alice", photo: "/photos/alice.jpg" },
+  {
+    name: "Brian Ingalls",
+    photo:
+      "https://static.igem.wiki/teams/5572/public/photo/brian-ingalls.webp",
+  },
+  {
+    name: "Marc Aucoin",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/marc-aucoin.webp",
+  },
+  {
+    name: "Trevor Charles",
+    photo:
+      "https://static.igem.wiki/teams/5572/public/photo/trevor-charles.webp",
+  },
+  {
+    name: "Valerie Ward",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/valerie-ward.webp",
+  },
+  {
+    name: "Madison Thomas",
+    photo:
+      "https://static.igem.wiki/teams/5572/public/photo/madison-thomas.webp",
+  },
 ];
-const labDesign = [{ name: "Bob", photo: "/photos/bob.jpg" }];
-const humanPractices = [{ name: "Carol", photo: "/photos/carol.jpg" }];
-const mathModeling = [{ name: "Dave", photo: "/photos/dave.jpg" }];
-const wiki = [{ name: "Eve", photo: "/photos/eve.jpg" }];
+const labDesign = [
+  {
+    name: "Aadila Zakir Hussain",
+    photo:
+      "https://static.igem.wiki/teams/5572/public/photo/aadila-zakir-hussain.webp",
+    lead: true,
+  },
+  {
+    name: "Ayana Pak",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/ayana-pak.webp",
+    lead: true,
+  },
+  {
+    name: "Rhyan McLean",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/rhyan-mclean.webp",
+    lead: true,
+  },
+  {
+    name: "Alexandra D'Souza",
+    photo:
+      "https://static.igem.wiki/teams/5572/public/photo/alexandra-d-souza.webp",
+  },
+  {
+    name: "Ashley Caron",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/ashley-caron.webp",
+  },
+  {
+    name: "Douglas Moulton",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/douglas-m.webp",
+  },
+  {
+    name: "Emily Leung",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/emily-leung.webp",
+  },
+  {
+    name: "Grace DelMistro",
+    photo:
+      "https://static.igem.wiki/teams/5572/public/photo/grace-delmistro.webp",
+  },
+  {
+    name: "Jeremy Siu",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/jeremy-siu.webp",
+  },
+  {
+    name: "Lauren Bryant",
+    photo:
+      "https://static.igem.wiki/teams/5572/public/photo/lauren-bryant.webp",
+  },
+  {
+    name: "Lauren Robinson",
+    photo:
+      "https://static.igem.wiki/teams/5572/public/photo/lauren-robinson.webp",
+  },
+  {
+    name: "Mahnoor Butt",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/mahnoor-butt.webp",
+  },
+  {
+    name: "Moby",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/mhall.webp",
+  },
+  {
+    name: "Noura Abdelrazec",
+    photo:
+      "https://static.igem.wiki/teams/5572/public/photo/noura-abdelrazec.webp",
+  },
+  {
+    name: "Olivera Gojsevic",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/olivera-g.webp",
+  },
+  {
+    name: "Sharujan Satheeswaran",
+    photo:
+      "https://static.igem.wiki/teams/5572/public/photo/s3sathee-waterloo.webp",
+  },
+  {
+    name: "Thomas Cho",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/thomas-cho.webp",
+  },
+  {
+    name: "Timea Siket",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/timea-siket.webp",
+  },
+];
+const humanPractices = [
+  {
+    name: "Isabella D'Costa",
+    photo:
+      "https://static.igem.wiki/teams/5572/public/photo/isabella-d-costa.webp",
+    lead: true,
+  },
+  {
+    name: "Trisha Shankara Subramanian",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/trisha-s.webp",
+    lead: true,
+  },
+  {
+    name: "Jashan Grewal",
+    photo:
+      "https://static.igem.wiki/teams/5572/public/photo/jashan-grewal.webp",
+  },
+  {
+    name: "Jayden Samarasekera",
+    photo:
+      "https://static.igem.wiki/teams/5572/public/photo/jayden-samarasekera.webp",
+  },
+  {
+    name: "Julien Côté",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/julien-cote.webp",
+  },
+  {
+    name: "Kaviya Gopalakrishnan",
+    photo:
+      "https://static.igem.wiki/teams/5572/public/photo/kaviya-gopalakrishnan.webp",
+  },
+];
+const mathModeling = [
+  {
+    name: "Shilpa Rao",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/shilpa-rao.webp",
+    lead: true,
+  },
+  {
+    name: "Wallace Lee",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/wallace-lee.webp",
+    lead: true,
+  },
+  {
+    name: "Ahyan Kabir",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/ahyan-kabir.webp",
+  },
+  {
+    name: "Angie Chen",
+    photo:
+      "https://static.igem.wiki/teams/5572/public/photo/angelina-chen.webp",
+  },
+  {
+    name: "Bhavneet Bola",
+    photo:
+      "https://static.igem.wiki/teams/5572/public/photo/bhavneet-bola.webp",
+  },
+  {
+    name: "Catherine Jin",
+    photo:
+      "https://static.igem.wiki/teams/5572/public/photo/catherine-jin.webp",
+  },
+  {
+    name: "Elakshi Jain",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/elakshi.webp",
+  },
+  {
+    name: "Elysia Wang",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/elysia-wang.webp",
+  },
+  {
+    name: "Emily Wang",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/emily-wang.webp",
+  },
+  {
+    name: "Iman Umair-Qaiser",
+    photo:
+      "https://static.igem.wiki/teams/5572/public/photo/iman-umair-qaiser.webp",
+  },
+  {
+    name: "Naomi Eshetu",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/naomi-eshetu.webp",
+  },
+  {
+    name: "Sydney Sherwood",
+    photo:
+      "https://static.igem.wiki/teams/5572/public/photo/sydney-sherwood.webp",
+  },
+  {
+    name: "Yusra Pervez",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/yusra-pervez.webp",
+  },
+];
+const wiki = [
+  {
+    name: "Aadila Zakir Hussain",
+    photo:
+      "https://static.igem.wiki/teams/5572/public/photo/aadila-zakir-hussain.webp",
+    lead: true,
+  },
+  {
+    name: "Eddy Yang",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/eddy-yang.webp",
+  },
+  {
+    name: "Elysia Wang",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/elysia-wang.webp",
+  },
+  {
+    name: "Gloria Li",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/gloria-li.webp",
+  },
+];
 
 export function Members() {
   lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
