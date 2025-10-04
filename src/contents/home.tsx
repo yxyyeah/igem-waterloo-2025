@@ -377,32 +377,7 @@ export function Home() {
       </div>
 
       <div id="scroll-container">
-        <div className="flex flex-row relative pt-[10%] pb-[50%]">
-          <Card
-            id="card1"
-            className="rotate-[-15deg] translate-x-[25%] scale-120"
-            textSvg={leftTextSvg}
-            showText={showCard1}
-          />
-          <Card
-            id="card2"
-            className="-translate-y-[12%] scale-120"
-            textSvg={textSvg}
-            showText={showCard2}
-          />
-          <Card
-            id="card3"
-            className="rotate-[15deg] -translate-x-[25%] scale-120"
-            textSvg={rightTextSvg}
-            showText={showCard3}
-          />
-        </div>
-        <div
-          id="mag"
-          className="absolute top-[15%] right-[75%] w-[50%] h-auto flex items-center justify-center rotate-[50deg] z-10"
-        >
-          <MagnifyingGlass />
-        </div>
+
         <div className="relative z-5 -mt-[10%]">
           <div
             id="catheter"
@@ -488,7 +463,7 @@ export function Home() {
           id="finaltext"
         />
         <PlusPlus
-          className="absolute -top-[30%] w-auto h-auto will-change-opacity"
+          className="absolute -top-[30%] w-full h-auto will-change-opacity"
           id="plusplus"
         />
       </div>
