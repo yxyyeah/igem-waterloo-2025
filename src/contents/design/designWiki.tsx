@@ -111,6 +111,7 @@ export const b = (
         .
       </p>
       <p id="216a162d-0296-80a6-9b78-d8cce8496d37" className="">
+        <br />
         <strong>Simulating this Microbial Environment: </strong>
       </p>
       <p id="276a162d-0296-8083-bef3-cfda56d59968" className="">
@@ -163,6 +164,7 @@ export const b = (
       </p>
       <p id="216a162d-0296-8028-9fd4-c7d7d9cd1b08" className=""></p>
       <p id="216a162d-0296-801a-9c90-fe2ece5eed53" className="">
+        <br />
         <strong>GelE Expression Test Systems:</strong>
       </p>
       <p id="276a162d-0296-80c7-9623-dfb2e2476c0d" className="">
@@ -204,6 +206,7 @@ export const b = (
       </p>
       <p id="276a162d-0296-8086-a297-ce47171f5639" className=""></p>
       <p id="21da162d-0296-80b1-9e1e-deb5c7ae85f0" className="">
+        <br />
         <strong>
           <em>Escherichia coli</em> Proof of Concept:{" "}
         </strong>
@@ -387,7 +390,8 @@ export const c = (
         . Further, semi-synthetic hydrogels have many tunable properties which
         allow us to optimize the hydrogel characteristics for our applications.
       </p>
-      <p id="216a162d-0296-8039-a7b8-fbbf6b318118" className="">
+      <p id="216a162d-0296-8039-a7b8-fbbf6b318118">
+        <br />
         <strong>Design Considerations:</strong>
       </p>
       <p id="24da162d-0296-80c2-a1ee-cae6734b7cc2" className="">
