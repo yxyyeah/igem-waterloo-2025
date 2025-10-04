@@ -957,17 +957,17 @@ const sections = [
 export function Hydrogel() {
   const { setColor } = useBackgroundColor();
   useEffect(() => {
-    setColor("#2b3b2bff");
+    setColor("#F0F0F0");
   }, [setColor]);
   lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
   return (
     <>
-      <div className="text-[#D9D9D9] hydrogel-container">
+      <div className="text-[#24567E] hydrogel-container">
         <BackButton path="/lab-notebook" />
         <div className="relative flex flex-col items-center justify-center">
           <div className="flex items-center justify-center text-sm md:text-2xl lg:text-4xl font-bold gap-4">
             <WaterDrop className="w-15 h-15" />
-            <span>Hydrogel Construction</span>
+            <span className="text-[#507480]">Hydrogel Construction</span>
           </div>
         </div>
         <ScrollableSection sections={sections} />

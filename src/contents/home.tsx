@@ -369,10 +369,10 @@ export function Home() {
     <>
       <div className="flex flex-row">
         <div className="basis-4/9 place-self-center">
-          <CautisText className="w-full h-auto"/>
+          <CautisText className="w-full h-auto" />
         </div>
         <div className="basis-5/9">
-          <UrinarySystem className="w-full h-auto"/>
+          <UrinarySystem className="w-full h-auto" />
         </div>
       </div>
 
@@ -401,7 +401,7 @@ export function Home() {
           id="mag"
           className="absolute top-[15%] right-[75%] w-[50%] h-auto flex items-center justify-center rotate-[50deg] z-10"
         >
-          <MagnifyingGlass className="w-full h-auto"/>
+          <MagnifyingGlass className="w-full h-auto" />
         </div>
         <div className="relative z-5 -mt-[10%]">
           <div
