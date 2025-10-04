@@ -35,11 +35,11 @@ const sections = [
 export function Design() {
   const { setColor } = useBackgroundColor();
   useEffect(() => {
-    setColor("#112031");
+    setColor("#F0F0F0");
   }, [setColor]);
   lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
   return (
-    <div className="text-gray-200">
+    <div className="text-[#24567E]">
       <PageTitle title="Design" />
       <ScrollableSection sections={sections} />
       {e}

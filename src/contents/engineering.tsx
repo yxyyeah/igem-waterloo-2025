@@ -156,9 +156,14 @@ function AtomicNavigator({ data }: Props) {
 
         {/* Right side: render phase content */}
         <div
-          className="basis-6/9 h-72 p-6 rounded-lg overflow-auto my-scroll bg-gray-900"
+          className="basis-6/9 h-72 p-6 overflow-auto my-scroll"
           onWheel={(e) => e.stopPropagation()}
-          style={{ lineHeight: 2, fontWeight: 500, fontSize: 18 }}
+          style={{
+            lineHeight: 2,
+            fontWeight: 500,
+            fontSize: 18,
+            borderTop: "2px solid #34629A",
+          }}
         >
           <style>
             {`
@@ -187,7 +192,7 @@ function AtomicNavigator({ data }: Props) {
 export function Engineering() {
   const { setColor } = useBackgroundColor();
   useEffect(() => {
-    setColor("#112031");
+    setColor("#F0F0F0");
   }, [setColor]);
   const sampleData = [
     {
@@ -822,7 +827,7 @@ export function Engineering() {
   lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
 
   return (
-    <div className="text-gray-200">
+    <div className="text-[#34629A]">
       <PageTitle title="Engineering" />
       <AtomicNavigator data={sampleData} />
     </div>
