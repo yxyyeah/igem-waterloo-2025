@@ -58,19 +58,17 @@ export function Home() {
             id="card1"
             className="rotate-[-15deg] translate-x-[25%] scale-120"
             textSvg={leftTextSvg}
-            showText={showCard1}
+
           />
           <Card
             id="card2"
             className="-translate-y-[12%] scale-120"
             textSvg={textSvg}
-            showText={showCard2}
           />
           <Card
             id="card3"
             className="rotate-[15deg] -translate-x-[25%] scale-120"
             textSvg={rightTextSvg}
-            showText={showCard3}
           />
         </div>
         <div
