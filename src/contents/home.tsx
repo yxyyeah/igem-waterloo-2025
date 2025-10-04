@@ -56,13 +56,7 @@ export function Home() {
         x: "-=120%",
         y: "+=8%",
       })
-      .to(
-        {},
-        {
-          // dummy tween for pause
-          duration: 0.5,
-        },
-      );
+;
 
     const cardAnimationST = ScrollTrigger.create({
       animation: tl,
@@ -90,6 +84,7 @@ export function Home() {
         {
           opacity: 1,
           duration: 0.4,
+          rotation: 0.01,
           ease: "power2.inOut",
           force3D: true,
         },
@@ -99,6 +94,7 @@ export function Home() {
         {
           opacity: 0,
           duration: 0.4,
+          rotation: 0.01,
           ease: "power2.inOut",
           force3D: true,
         },
@@ -111,6 +107,7 @@ export function Home() {
         {
           opacity: 1,
           duration: 0.4,
+          rotation: 0.01,
           ease: "power2.inOut",
           force3D: true,
         },
@@ -120,6 +117,7 @@ export function Home() {
         {
           opacity: 0,
           duration: 0.4,
+          rotation: 0.01,
           ease: "power2.inOut",
           force3D: true,
         },
@@ -132,6 +130,7 @@ export function Home() {
         {
           opacity: 1,
           duration: 0.4,
+          rotation: 0.01,
           ease: "power2.inOut",
           force3D: true,
         },
@@ -141,6 +140,7 @@ export function Home() {
         {
           opacity: 0,
           duration: 0.4,
+          rotation: 0.01,
           ease: "power2.inOut",
           force3D: true,
         },
@@ -153,6 +153,7 @@ export function Home() {
         {
           opacity: 1,
           duration: 0.4,
+          rotation: 0.01,
           ease: "power2.inOut",
           force3D: true,
         },
@@ -162,6 +163,7 @@ export function Home() {
         {
           opacity: 0,
           duration: 0.4,
+          rotation: 0.01,
           ease: "power2.inOut",
           force3D: true,
         },
@@ -174,6 +176,7 @@ export function Home() {
         {
           opacity: 1,
           duration: 0.4,
+          rotation: 0.01,
           ease: "power2.inOut",
           force3D: true,
         },
@@ -183,6 +186,7 @@ export function Home() {
         {
           opacity: 0,
           duration: 0.4,
+          rotation: 0.01,
           ease: "power2.inOut",
           force3D: true,
         },
@@ -195,6 +199,7 @@ export function Home() {
         {
           opacity: 1,
           duration: 0.4,
+          rotation: 0.01,
           ease: "power2.inOut",
           force3D: true,
         },
@@ -204,6 +209,7 @@ export function Home() {
         {
           opacity: 0,
           duration: 0.4,
+          rotation: 0.01,
           ease: "power2.inOut",
           force3D: true,
         },
@@ -226,6 +232,7 @@ export function Home() {
           opacity: 1,
           duration: 1,
           scale: 2.65,
+          rotation: 0.01,
           ease: "power2.inOut",
           force3D: true,
           transformOrigin: "-4% 0%",
@@ -238,6 +245,7 @@ export function Home() {
         {
           opacity: 1,
           duration: 0.5,
+          rotation: 0.01,
           ease: "power1.inOut",
           force3D: true,
         },
@@ -248,6 +256,7 @@ export function Home() {
         {
           opacity: 0,
           duration: 0.5,
+          rotation: 0.01,
           ease: "power1.inOut",
           force3D: true,
         },
@@ -260,6 +269,7 @@ export function Home() {
           opacity: 1,
           scale: 0.7,
           duration: 3,
+          rotation: 0.01,
           ease: "power1.inOut",
           force3D: true,
         },
@@ -280,6 +290,7 @@ export function Home() {
         opacity: 1,
         duration: 1,
         scale: 3,
+          rotation: 0.01,
         x: "-25%",
         ease: "power2.inOut",
         force3D: true,
@@ -290,6 +301,7 @@ export function Home() {
         {
           opacity: 1,
           duration: 1,
+          rotation: 0.01,
           ease: "power2.inOut",
           force3D: true,
         },
@@ -300,6 +312,7 @@ export function Home() {
         { opacity: 0 },
         {
           opacity: 1,
+          rotation: 0.01,
           duration: 1,
           ease: "power2.inOut",
           force3D: true,
@@ -327,6 +340,7 @@ export function Home() {
         opacity: 0.3,
         duration: 1,
         scale: 0.5,
+          rotation: 0.01,
         ease: "power2.inOut",
         force3D: true,
       },
@@ -349,6 +363,7 @@ export function Home() {
       {
         opacity: 1,
         duration: 1,
+          rotation: 0.01,
         ease: "power2.inOut",
         force3D: true,
       },
