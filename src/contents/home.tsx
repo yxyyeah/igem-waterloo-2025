@@ -1,6 +1,6 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import gsap from "gsap";
-
+import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Card from "../components/card";
 import CautisText from "../assets/CautisText.svg?react";
@@ -39,7 +39,331 @@ export function Home() {
   useEffect(() => {
     setColor("#112031");
   }, [setColor]);
+  const dev = false;
+  const [showCard1, setShowCard1] = useState(false);
+  const [showCard2, setShowCard2] = useState(false);
+  const [showCard3, setShowCard3] = useState(false);
 
+  useGSAP(() => {
+    const tl = gsap.timeline();
+    tl.to("#card2", {
+      rotation: 10,
+      x: "60%",
+      y: "-10%",
+    })
+      .to("#card2", {
+        rotation: "-=20",
+        x: "-=120%",
+        y: "+=8%",
+      })
+      .to(
+        {},
+        {
+          // dummy tween for pause
+          duration: 0.5,
+        },
+      );
+
+    const cardAnimationST = ScrollTrigger.create({
+      animation: tl,
+      id: "cards",
+      trigger: "#scroll-container",
+      start: "top 10%",
+      end: "+=200%",
+      pin: true,
+      scrub: 1,
+      markers: dev,
+      anticipatePin: 1,
+      onUpdate: (self) => {
+        const progress = self.progress;
+        setShowCard1(progress >= 0.08);
+        setShowCard2(progress >= 0.37);
+        setShowCard3(progress >= 0.48);
+      },
+    });
+
+    const tl_mag = gsap.timeline();
+    tl_mag
+      .fromTo(
+        "#catheter2",
+        { opacity: 0 },
+        {
+          opacity: 1,
+          duration: 0.4,
+          ease: "power2.inOut",
+          force3D: true,
+        },
+      )
+      .to(
+        "#catheter",
+        {
+          opacity: 0,
+          duration: 0.4,
+          ease: "power2.inOut",
+          force3D: true,
+        },
+        "<0.01",
+      )
+
+      .fromTo(
+        "#catheter3",
+        { opacity: 0 },
+        {
+          opacity: 1,
+          duration: 0.4,
+          ease: "power2.inOut",
+          force3D: true,
+        },
+      )
+      .to(
+        "#catheter2",
+        {
+          opacity: 0,
+          duration: 0.4,
+          ease: "power2.inOut",
+          force3D: true,
+        },
+        "<0.01",
+      )
+
+      .fromTo(
+        "#catheter4",
+        { opacity: 0 },
+        {
+          opacity: 1,
+          duration: 0.4,
+          ease: "power2.inOut",
+          force3D: true,
+        },
+      )
+      .to(
+        "#catheter3",
+        {
+          opacity: 0,
+          duration: 0.4,
+          ease: "power2.inOut",
+          force3D: true,
+        },
+        "<0.01",
+      )
+
+      .fromTo(
+        "#catheter5",
+        { opacity: 0 },
+        {
+          opacity: 1,
+          duration: 0.4,
+          ease: "power2.inOut",
+          force3D: true,
+        },
+      )
+      .to(
+        "#catheter4",
+        {
+          opacity: 0,
+          duration: 0.4,
+          ease: "power2.inOut",
+          force3D: true,
+        },
+        "<0.01",
+      )
+
+      .fromTo(
+        "#catheter6",
+        { opacity: 0 },
+        {
+          opacity: 1,
+          duration: 0.4,
+          ease: "power2.inOut",
+          force3D: true,
+        },
+      )
+      .to(
+        "#catheter5",
+        {
+          opacity: 0,
+          duration: 0.4,
+          ease: "power2.inOut",
+          force3D: true,
+        },
+        "<0.01",
+      )
+
+      .fromTo(
+        "#catheter7",
+        { opacity: 0 },
+        {
+          opacity: 1,
+          duration: 0.4,
+          ease: "power2.inOut",
+          force3D: true,
+        },
+      )
+      .to(
+        "#catheter6",
+        {
+          opacity: 0,
+          duration: 0.4,
+          ease: "power2.inOut",
+          force3D: true,
+        },
+        "<0.01",
+      )
+      .to("#mag", {
+        rotation: 130,
+        x: "60%",
+        y: "170%",
+      })
+      .to("#mag", {
+        scale: 2,
+        duration: 1,
+        ease: "power2.inOut",
+        force3D: true,
+      })
+      .to(
+        "#catheter7",
+        {
+          opacity: 1,
+          duration: 1,
+          scale: 2.65,
+          ease: "power2.inOut",
+          force3D: true,
+          transformOrigin: "-4% 0%",
+        },
+        "<0.2",
+      )
+      .fromTo(
+        "#catheterZoom",
+        { opacity: 0 },
+        {
+          opacity: 1,
+          duration: 0.5,
+          ease: "power1.inOut",
+          force3D: true,
+        },
+        "<0.75",
+      )
+      .to(
+        "#catheter7",
+        {
+          opacity: 0,
+          duration: 0.5,
+          ease: "power1.inOut",
+          force3D: true,
+        },
+        "<",
+      )
+      .fromTo(
+        "#plaque",
+        { opacity: 0 },
+        {
+          opacity: 1,
+          scale: 0.7,
+          duration: 3,
+          ease: "power1.inOut",
+          force3D: true,
+        },
+        "<0.25",
+      );
+    ScrollTrigger.create({
+      id: "mag",
+      animation: tl_mag,
+      trigger: "#scroll-container",
+      start: () => cardAnimationST.end - window.innerHeight * 0.1,
+      toggleActions: "play none none reset",
+      markers: dev,
+    });
+
+    const tl_3 = gsap.timeline();
+    tl_3
+      .to("#catheternew1", {
+        opacity: 1,
+        duration: 1,
+        scale: 3,
+        x: "-25%",
+        ease: "power2.inOut",
+        force3D: true,
+      })
+      .fromTo(
+        "#finaltext",
+        { opacity: 0 },
+        {
+          opacity: 1,
+          duration: 1,
+          ease: "power2.inOut",
+          force3D: true,
+        },
+        "<1",
+      )
+      .fromTo(
+        "#plusplus",
+        { opacity: 0 },
+        {
+          opacity: 1,
+          duration: 1,
+          ease: "power2.inOut",
+          force3D: true,
+        },
+        "<1",
+      );
+    ScrollTrigger.create({
+      id: "catheternew",
+      animation: tl_3,
+      trigger: "#catheternew",
+      start: "top 15%",
+      end: "+=200%",
+      pin: true,
+      scrub: 1,
+      anticipatePin: 1,
+      toggleActions: "play none none reset",
+      markers: dev,
+    });
+
+    const tl_4 = gsap.timeline();
+    tl_4.fromTo(
+      "#shield1",
+      { opacity: 1, scale: 1.3 },
+      {
+        opacity: 0.3,
+        duration: 1,
+        scale: 0.5,
+        ease: "power2.inOut",
+        force3D: true,
+      },
+    );
+    ScrollTrigger.create({
+      id: "shield1111",
+      animation: tl_4,
+      trigger: "#shield1",
+      start: "top 150%",
+      scrub: 1,
+      anticipatePin: 1,
+      toggleActions: "play none none reset",
+      markers: dev,
+    });
+
+    const tl_5 = gsap.timeline();
+    tl_5.fromTo(
+      "#phage",
+      { opacity: 0 },
+      {
+        opacity: 1,
+        duration: 1,
+        ease: "power2.inOut",
+        force3D: true,
+      },
+    );
+    ScrollTrigger.create({
+      id: "phage111",
+      animation: tl_5,
+      trigger: "#phage",
+      start: "top 160%",
+      scrub: 1,
+      anticipatePin: 1,
+      toggleActions: "play none none reset",
+      markers: dev,
+    });
+  });
 
   return (
     <>
@@ -58,17 +382,19 @@ export function Home() {
             id="card1"
             className="rotate-[-15deg] translate-x-[25%] scale-120"
             textSvg={leftTextSvg}
-
+            showText={showCard1}
           />
           <Card
             id="card2"
             className="-translate-y-[12%] scale-120"
             textSvg={textSvg}
+            showText={showCard2}
           />
           <Card
             id="card3"
             className="rotate-[15deg] -translate-x-[25%] scale-120"
             textSvg={rightTextSvg}
+            showText={showCard3}
           />
         </div>
         <div
