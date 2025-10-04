@@ -2,13 +2,10 @@ import { useEffect, useState } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import Card from "../components/card";
+
 import CautisText from "../assets/CautisText.svg?react";
 import UrinarySystem from "../assets/urinarysystem.svg?react";
-import textSvg from "../assets/sampletext.svg?react";
-import leftTextSvg from "../assets/risingtext.svg?react";
-import rightTextSvg from "../assets/righttext.svg?react";
-import MagnifyingGlass from "../assets/magnifyingGlass.svg?react";
+
 import CatheterSmall from "../assets/catheterSmall.svg?react";
 import CatheterZoom from "../assets/catheterZoom.svg?react";
 import Catheter2 from "../assets/Catheter2.svg?react";
