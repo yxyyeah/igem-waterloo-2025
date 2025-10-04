@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -37,9 +37,7 @@ export function Home() {
     setColor("#112031");
   }, [setColor]);
   const dev = false;
-  const [showCard1, setShowCard1] = useState(false);
-  const [showCard2, setShowCard2] = useState(false);
-  const [showCard3, setShowCard3] = useState(false);
+
 
   useGSAP(() => {
     const tl = gsap.timeline();
@@ -71,12 +69,7 @@ export function Home() {
       scrub: 1,
       markers: dev,
       anticipatePin: 1,
-      onUpdate: (self) => {
-        const progress = self.progress;
-        setShowCard1(progress >= 0.08);
-        setShowCard2(progress >= 0.37);
-        setShowCard3(progress >= 0.48);
-      },
+
     });
 
     const tl_mag = gsap.timeline();
