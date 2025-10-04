@@ -48,7 +48,7 @@ export const a = (
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
           2
         </sup>
-        . Prescence of a UTI can shift pH above 7, but can also decrease pH
+        . Presence of a UTI can shift pH above 7, but can also decrease pH
         depending on the type of bacteria. This brought up the concern that
         insignificant changes in pH may not activate our hydrogel’s
         phage-release system, and that a more specific target would need to be
