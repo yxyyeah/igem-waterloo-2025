@@ -162,21 +162,21 @@ const july12ExperimentalSteps = (
         "Centrifuged 15 mL of the GelMA solution made on July 12 in a MWCO 10 kDa Ultra Centrifugal Filter (”centricon”) at a speed of 4000rpm for 15 minutes to remove unreacted methacrylic anhydride and excess PBS salts",
         [
           makeListObject(
-            "Clear, thick jelly-like substance was recovered and moved to storage in the freezer (-80 degrees Celsius)"
+            "Clear, thick jelly-like substance was recovered and moved to storage in the freezer (-80 degrees Celsius)",
           ),
           makeListObject("There was a lot of flow-through"),
-        ]
+        ],
       ),
       makeListObject(
         "Added another 15 mL of the GelMA solution to the centricon and spun at 4000rpm for 25 minutes",
         [
           makeListObject(
-            "Very little flow-through was seen and no gel could be recovered"
+            "Very little flow-through was seen and no gel could be recovered",
           ),
           makeListObject(
-            "Suspected the centrifugal filter was clogged with the gel"
+            "Suspected the centrifugal filter was clogged with the gel",
           ),
-        ]
+        ],
       ),
     ])}
     <div className="grid grid-cols-2 gap-4">
@@ -215,26 +215,26 @@ const july17ExperimentalSteps = (
         "Crushed the hydrogel in the -80 degrees Celsius freezer with a spatula",
         [
           makeListObject(
-            "It had a more slush-like texture than expected (more liquid) which lead to its inability to be weighed"
+            "It had a more slush-like texture than expected (more liquid) which lead to its inability to be weighed",
           ),
-        ]
+        ],
       ),
       makeListObject(
-        "Added majority of crushed hydrogel to 100 mL of 1X PBS at 40 degrees Celsius to dissolve it "
+        "Added majority of crushed hydrogel to 100 mL of 1X PBS at 40 degrees Celsius to dissolve it ",
       ),
       makeListObject(
-        "After dissolution, added 0.24 g of Irgacure (a photoinitiator)"
+        "After dissolution, added 0.24 g of Irgacure (a photoinitiator)",
       ),
       makeListObject(
-        "Thinly coated the bottom of a recrystallization dish with the solution"
+        "Thinly coated the bottom of a recrystallization dish with the solution",
       ),
       makeListObject(
         "Put the recrystallization dish in an Airclean PCR Workstation 600 and turned on the UV setting to cure the gel for a minute",
         [
           makeListObject(
-            "Gel did not cure and was deemed unusable due to the wavelength of light not being compatible"
+            "Gel did not cure and was deemed unusable due to the wavelength of light not being compatible",
           ),
-        ]
+        ],
       ),
     ])}
     <img
@@ -285,22 +285,22 @@ const july25ExperimentalSteps = (
         "Remade double the amount of GelMA solution following the protocol from July 12",
         [
           makeListObject(
-            "Temperatures were strictly adhered to (only the amount of GelMA was doubled)"
+            "Temperatures were strictly adhered to (only the amount of GelMA was doubled)",
           ),
-        ]
+        ],
       ),
       makeListObject(
-        "Soaked a 25 cm strip of dialysis tubing (33 mm x 22 mm) in deionized water for 40 minutes"
+        "Soaked a 25 cm strip of dialysis tubing (33 mm x 22 mm) in deionized water for 40 minutes",
       ),
       makeListObject(
-        "Poured ~50 mL of GelMA solution into dialysis tubing (which will be used to buffer exchange the PBS salts out)"
+        "Poured ~50 mL of GelMA solution into dialysis tubing (which will be used to buffer exchange the PBS salts out)",
       ),
       makeListObject(
-        "Tubing was placed in deionized water and gently stirred at 40 degrees Celsius"
+        "Tubing was placed in deionized water and gently stirred at 40 degrees Celsius",
       ),
       makeListObject(
         "40 degree deionized water was replaced every 24 hours for 48 hours",
-        [makeListObject("The tubing was dialyzed for a total of 2 days")]
+        [makeListObject("The tubing was dialyzed for a total of 2 days")],
       ),
     ])}
     <div className="mx-auto py-6">
@@ -312,7 +312,7 @@ const july25ExperimentalSteps = (
     {formatList([
       makeListObject(
         "After 2 days in dialysis, the concentration of GelMA solution was measured at 280 nm using a UV-Vis Spectrophotometer with the application Simple Reads",
-        [makeListObject("Absorbance = 0.2527")]
+        [makeListObject("Absorbance = 0.2527")],
       ),
     ])}
     <img
@@ -341,13 +341,13 @@ const july29ExperimentalSteps = (
     <strong>GelMA solution</strong>
     {formatList([
       makeListObject(
-        "50.04 g of gelatin was dissolved in 500 mL of 1x PBS solution at 50 degrees Celsius while stirring"
+        "50.04 g of gelatin was dissolved in 500 mL of 1x PBS solution at 50 degrees Celsius while stirring",
       ),
       makeListObject(
-        "After dissolution, 40.00 mL of methacrylic anhydride was added to the gelatin solution dropwise "
+        "After dissolution, 40.00 mL of methacrylic anhydride was added to the gelatin solution dropwise ",
       ),
       makeListObject(
-        "Solution continued to be stirred at 50 degrees Celsius for 1 hour to ensure proper reaction conditions can occur "
+        "Solution continued to be stirred at 50 degrees Celsius for 1 hour to ensure proper reaction conditions can occur ",
       ),
     ])}
     <div className="grid grid-cols-2 gap-0 w-full">
@@ -368,10 +368,10 @@ const july29ExperimentalSteps = (
     </div>
     {formatList([
       makeListObject(
-        "After 1 hour, reaction was quenched with 250 mL of 1x PBS and immediately cooled to room temperature in a water bath "
+        "After 1 hour, reaction was quenched with 250 mL of 1x PBS and immediately cooled to room temperature in a water bath ",
       ),
       makeListObject(
-        "Cooled solution was centrifuged at 1000 xg for 2 minutes to pellet out excess methacrylic anhydride  "
+        "Cooled solution was centrifuged at 1000 xg for 2 minutes to pellet out excess methacrylic anhydride  ",
       ),
       makeListObject("The supernatant was collected"),
     ])}
@@ -388,14 +388,14 @@ const july29ExperimentalSteps = (
     {formatList([
       makeListObject("Soaked dialysis tubing in deionized water for 30minutes"),
       makeListObject(
-        "Poured GelMA supernatant into dialysis tubing (which will be used to buffer exchange the PBS salts out) "
+        "Poured GelMA supernatant into dialysis tubing (which will be used to buffer exchange the PBS salts out) ",
       ),
       makeListObject(
-        "Tubing was placed in deionized water and gently stirred at 40 degrees Celsius "
+        "Tubing was placed in deionized water and gently stirred at 40 degrees Celsius ",
       ),
       makeListObject(
         "40 degree deionized water was replaced every 24 hours for 72 hours",
-        [makeListObject("The tubing was dialyzed for a total of 3 days")]
+        [makeListObject("The tubing was dialyzed for a total of 3 days")],
       ),
     ])}
     <div className="grid grid-cols-2 gap-0 w-full">
@@ -417,14 +417,14 @@ const july29ExperimentalSteps = (
     <strong>Lyophilization (freeze dry preparation)</strong>
     {formatList([
       makeListObject(
-        "After 3 days in dialysis, samples were aliquoted into 50 mL falcon tubes to freeze in the -80 degree Celsius freezer overnight"
+        "After 3 days in dialysis, samples were aliquoted into 50 mL falcon tubes to freeze in the -80 degree Celsius freezer overnight",
       ),
       makeListObject(
-        "The next morning, samples were taken out of the freezer, the falcon tube caps were removed, and Parafilm was placed over the tubes"
+        "The next morning, samples were taken out of the freezer, the falcon tube caps were removed, and Parafilm was placed over the tubes",
       ),
       makeListObject("A pipette tip was used to poke holes in the Parafilm"),
       makeListObject(
-        "Samples were placed in a lyophilizer for 6 days to ensure proper freeze drying"
+        "Samples were placed in a lyophilizer for 6 days to ensure proper freeze drying",
       ),
     ])}
   </>
@@ -472,9 +472,9 @@ const aug15ExperimentalSteps = (
         "Made 20 mL of 5%, 10%, 15%, and 20% w/v GelMA solution using lyophilized GelMA",
         [
           makeListObject(
-            "Lyophilized GelMA has a similar texture to styrofoam and is easy to break with gloved hands, a tweezer, or a spatula"
+            "Lyophilized GelMA has a similar texture to styrofoam and is easy to break with gloved hands, a tweezer, or a spatula",
           ),
-        ]
+        ],
       ),
     ])}
     <div className="grid grid-cols-2 gap-0 w-full">
@@ -552,7 +552,7 @@ const aug15ExperimentalSteps = (
     </table>
     {formatList([
       makeListObject(
-        "GelMA dissolves in PBS in ~30 minutes at 40 degrees Celsius if using a glass rod to disperse large clumps and a stir bar to increase stirring "
+        "GelMA dissolves in PBS in ~30 minutes at 40 degrees Celsius if using a glass rod to disperse large clumps and a stir bar to increase stirring ",
       ),
     ])}
     <div className="relative w-full aspect-[11/12]">
@@ -564,21 +564,21 @@ const aug15ExperimentalSteps = (
     </div>
     {formatList([
       makeListObject(
-        "Prepared a 10 mL 2.5% w/v photoinitiator stock solution and covered with aluminum foil due to photosensitivity"
+        "Prepared a 10 mL 2.5% w/v photoinitiator stock solution and covered with aluminum foil due to photosensitivity",
       ),
       makeListObject(
-        "Sample calculation for a 15mL gel with a desired photoinitiator conc of 0.5%: (2.5%)X=(0.5%)(15mL) X=3mL of photoinitiator solution into the hydrogel"
+        "Sample calculation for a 15mL gel with a desired photoinitiator conc of 0.5%: (2.5%)X=(0.5%)(15mL) X=3mL of photoinitiator solution into the hydrogel",
       ),
       makeListObject(
         "Added 3mL of photoinitiator to each of the GelMA solutions and cured for 30-60 minutes at 365 nm using a UV lamp",
         [
           makeListObject(
-            "Ideal GelMA concentration is 15% w/v with a photoinitiator concentration of 0.5% (any larger photoinitiator concentration takes too long to cure)"
+            "Ideal GelMA concentration is 15% w/v with a photoinitiator concentration of 0.5% (any larger photoinitiator concentration takes too long to cure)",
           ),
           makeListObject(
-            "Used small glass vessels and Petri dishes as a mold to keep hydrogel in during curing"
+            "Used small glass vessels and Petri dishes as a mold to keep hydrogel in during curing",
           ),
-        ]
+        ],
       ),
     ])}
     <div className="grid grid-cols-2 gap-0 w-full">
@@ -643,16 +643,16 @@ const aug25ExperimentalSteps = (
     <strong>Preparation of Hydrogel Solution</strong>
     {formatList([
       makeListObject(
-        "In two separate containers, 30mL hydrogels were prepared"
+        "In two separate containers, 30mL hydrogels were prepared",
       ),
       makeListObject(
-        "30mLs of 1X PBS was prepared from 5X PBS stock for each hydrogel"
+        "30mLs of 1X PBS was prepared from 5X PBS stock for each hydrogel",
       ),
       makeListObject(
-        "4.5 of lyophilized GelMA solution was weighed out and dissolved in the PBS at 40C to make a 15% solution"
+        "4.5 of lyophilized GelMA solution was weighed out and dissolved in the PBS at 40C to make a 15% solution",
       ),
       makeListObject(
-        "6mL of 2.5% photoinitiator solution was added to the hydrogel for a final concentration of 0.5% "
+        "6mL of 2.5% photoinitiator solution was added to the hydrogel for a final concentration of 0.5% ",
       ),
     ])}
     {gap()}
@@ -766,51 +766,51 @@ const sep13ExperimentalSteps = (
     <strong>Stock Solution of Igracure</strong>
     {formatList([
       makeListObject(
-        "The old solution of Igracure was clumpy and white, most likely due to light exposure. Preferably this solution should be made fresh each time"
+        "The old solution of Igracure was clumpy and white, most likely due to light exposure. Preferably this solution should be made fresh each time",
       ),
       makeListObject(
-        "10mL of a 2.5% stock solution was made like previous trials"
+        "10mL of a 2.5% stock solution was made like previous trials",
       ),
       makeListObject(
-        "0.25g of Igracure was weighed out and dissolved in 10mL of 1X PBS"
+        "0.25g of Igracure was weighed out and dissolved in 10mL of 1X PBS",
       ),
       makeListObject("The stock solution was wrapped in tinfoil"),
     ])}
     <strong>Preparation of the Hydrogel</strong>
     {formatList([
       makeListObject(
-        "Decided to make 20mLs of the 15% gel because 30mLs took a while previously and was also quite thick"
+        "Decided to make 20mLs of the 15% gel because 30mLs took a while previously and was also quite thick",
       ),
       makeListObject(
-        "Weighted out 3g of lyophilized GelMA solution, and dissolved in 20mLs of 1X PBS"
+        "Weighted out 3g of lyophilized GelMA solution, and dissolved in 20mLs of 1X PBS",
       ),
       makeListObject(
-        "1X PBS was prepared from the 5X stock solution and preheated to 40C before GelMA was added"
+        "1X PBS was prepared from the 5X stock solution and preheated to 40C before GelMA was added",
       ),
       makeListObject(
-        "A stir bar and glass rod were used to aid in dissolving, small chunks of lyophilized GelMA were added at a time"
+        "A stir bar and glass rod were used to aid in dissolving, small chunks of lyophilized GelMA were added at a time",
       ),
       makeListObject(
-        "4mL of 2.5% stock photoinitiator was pipetted into the solution for a final concentration of 0.5%"
+        "4mL of 2.5% stock photoinitiator was pipetted into the solution for a final concentration of 0.5%",
       ),
     ])}
     <strong>Curing</strong>
     {formatList([
       makeListObject(
-        "The Gene Linker was first used to cure it. Set it to the max 999mJoules and 999 seconds initially, as it was previously found that this was the best setting"
+        "The Gene Linker was first used to cure it. Set it to the max 999mJoules and 999 seconds initially, as it was previously found that this was the best setting",
       ),
       makeListObject(
-        "Ran for 15 minute runs for approximately 2 hours, however only the edges were polymerized after this and it was mostly liquid"
+        "Ran for 15 minute runs for approximately 2 hours, however only the edges were polymerized after this and it was mostly liquid",
       ),
       makeListObject(
-        "Tried the PCR flowhood (254nm) for 20 minutes to see if this maybe would help polymerize"
+        "Tried the PCR flowhood (254nm) for 20 minutes to see if this maybe would help polymerize",
       ),
       makeListObject(
-        "After about 10 minutes it solidified well, for the last 5 minutes it was put next to the window under the sun to fully dry"
+        "After about 10 minutes it solidified well, for the last 5 minutes it was put next to the window under the sun to fully dry",
       ),
       makeListObject("It solidified evenly and dried completely after this"),
       makeListObject(
-        "It was wrapped in aluminum foil and stored in the cupboard for future testing"
+        "It was wrapped in aluminum foil and stored in the cupboard for future testing",
       ),
     ])}
     <img
@@ -840,10 +840,10 @@ const sep28ExperimentalSteps = (
     <strong>Fresh Stock Solution of Igracure</strong>
     {formatList([
       makeListObject(
-        "Fresh photoinitiator solution was made today as a precaution to make sure it is not exposed to light "
+        "Fresh photoinitiator solution was made today as a precaution to make sure it is not exposed to light ",
       ),
       makeListObject(
-        "0.25g was weighed out and added to 10mL of 1X PBS solution "
+        "0.25g was weighed out and added to 10mL of 1X PBS solution ",
       ),
       makeListObject("Solution was inverted until the powder was dissolved "),
       makeListObject("This made 10mL of a 2.5% solution"),
@@ -852,28 +852,28 @@ const sep28ExperimentalSteps = (
     {formatList([
       makeListObject("40mL of 1X PBS was made with DI water from the 5X stock"),
       makeListObject(
-        "20mL of the solution were put into two 250mL flasks, and was put on the hot plate to preheat to 40C"
+        "20mL of the solution were put into two 250mL flasks, and was put on the hot plate to preheat to 40C",
       ),
       makeListObject(
-        "Meanwhile, two aliquots of 3g of lyophilized GelMA were weighed out"
+        "Meanwhile, two aliquots of 3g of lyophilized GelMA were weighed out",
       ),
       makeListObject(
-        "While stirring, the 3g were added slowly in small chunks"
+        "While stirring, the 3g were added slowly in small chunks",
       ),
       makeListObject(
-        "Usually it takes about 30 mins to dissolve, but today it took a bit longer, around 50 minutes"
+        "Usually it takes about 30 mins to dissolve, but today it took a bit longer, around 50 minutes",
       ),
       makeListObject(
-        "The solution was transferred to the plastic containers and continued to dissolve"
+        "The solution was transferred to the plastic containers and continued to dissolve",
       ),
       makeListObject(
-        "4mL of photoinitiator was added to each container and it was mixed in with the glass rod, for a final  photointiator concentration of 0.5%"
+        "4mL of photoinitiator was added to each container and it was mixed in with the glass rod, for a final  photointiator concentration of 0.5%",
       ),
       makeListObject(
-        "The two containers were put under the Airclean600 PCR workstation at 254nm to cure"
+        "The two containers were put under the Airclean600 PCR workstation at 254nm to cure",
       ),
       makeListObject(
-        "The hydrogels were cured for 15 minutes with the lid on and 10 more minutes with the lid off"
+        "The hydrogels were cured for 15 minutes with the lid on and 10 more minutes with the lid off",
       ),
     ])}
   </>

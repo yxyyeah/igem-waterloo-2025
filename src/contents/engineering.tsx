@@ -49,7 +49,7 @@ function AtomicNavigator({ data }: Props) {
 
   const handlePrevAtomic = () => {
     setCurrentIndex(
-      (prev) => (prev - 1 + flatAtomics.length) % flatAtomics.length
+      (prev) => (prev - 1 + flatAtomics.length) % flatAtomics.length,
     );
     setCurrentPhaseIndex(0);
   };
@@ -83,7 +83,7 @@ function AtomicNavigator({ data }: Props) {
                 {atomics.map((_atomic, i) => {
                   // Figure out index in the flattened list
                   const flatIndex = flatAtomics.findIndex(
-                    (f) => f.groupName === groupName && f.iteration === i + 1
+                    (f) => f.groupName === groupName && f.iteration === i + 1,
                   );
                   const isCurrent = flatIndex === currentIndex;
 
