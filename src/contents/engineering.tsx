@@ -206,8 +206,8 @@ export function Engineering() {
           Build: (
             <p>
               On Vectorbee, created versions of the optimized gelE fragment in
-              pAE and pRSETa. Additionally, we had PUC19 as a potential option
-              as well. pAE and pRSETa had T7 promoters, while PUC19 had a lac
+              pAE and pRSETa. Additionally, we had pUC19 as a potential option
+              as well. pAE and pRSETa had T7 promoters, while pUC19 had a lac
               promoter.
             </p>
           ),
@@ -215,7 +215,7 @@ export function Engineering() {
             <p>
               After consulting two of the PHD students at our university. They
               suggested that pAE and pRSETa were not the best choices, but that
-              PUC19 could work. An advantage to using the PUC19 plasmid was a
+              pUC19 could work. An advantage to using the pUC19 plasmid was a
               lac promoter to be able to screen our experiments. Additionally,
               they recommended that we order the plasmids and the gene
               separately, and try Gibson assembling the fragments ourselves, a
@@ -232,7 +232,7 @@ export function Engineering() {
             <p>
               We need to rebuild our plasmids and primers based on the
               suggestions. We decided to launch three molecular designs of the
-              gelE gene with plasmids, one with PUC19, one with pATEXP4, and one
+              gelE gene with plasmids, one with pUC19, one with pATEXP4, and one
               with pATEXP2. These will give a good estimate on how much gelE
               production is required for our system to work, as we have a weaker
               promoter plasmid and two strong promoter plasmids.{" "}
@@ -244,11 +244,11 @@ export function Engineering() {
           Design: (
             <p>
               We aimed to express the gelE gene in <em>E. coli</em> using three
-              different plasmid systems: PUC19, pATEXP2, and pATEXP4. Our design
+              different plasmid systems: pUC19, pATEXP2, and pATEXP4. Our design
               includes three different plasmids because we wanted to test both
               stronger and weaker promoters for constitutive expression of gelE.
               This is important to optimize the concentration of gelE produced.
-              PUC19 features a lac promoter, and the pATEXP plasmids feature a
+              pUC19 features a lac promoter, and the pATEXP plasmids feature a
               pTac promoter, which is a varient of the lac promoter but 10 times
               stronger.
             </p>
@@ -314,7 +314,7 @@ export function Engineering() {
           Learn: (
             <p>
               We were successfully able to amplify gelE19 and gelE2 fragments as
-              well as PUC19. We learned that Phusion and Q5 MasterMix works well
+              well as pUC19. We learned that Phusion and Q5 MasterMix works well
               for cloning purposes but Onetaq is not a good choice.
               Additionally, to be very careful around DNA samples in order to
               not damage them for visualizing. We were originally only loading a

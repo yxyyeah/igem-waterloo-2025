@@ -258,7 +258,7 @@ export const b = (
       </p>
       <div className="indented">
         <p id="266a162d-0296-80a9-9bd9-eb9f8518bc9d" className="">
-          PUC19:
+          pUC19:
         </p>
         <div className="indented">
           <p id="266a162d-0296-8007-a02b-e459557cf75a" className="">
