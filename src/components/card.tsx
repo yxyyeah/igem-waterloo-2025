@@ -1,6 +1,6 @@
 import CardSvg from "../assets/card.svg?react";
 
-import React from "react";
+
 
 interface CardProps {
   textSvg?: string;

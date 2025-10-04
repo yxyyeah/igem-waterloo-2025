@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -40,10 +40,6 @@ export function Home() {
     setColor("#112031");
   }, [setColor]);
 
-  const dev = false;
-  const [showCard1, setShowCard1] = useState(false);
-  const [showCard2, setShowCard2] = useState(false);
-  const [showCard3, setShowCard3] = useState(false);
 
   useGSAP(() => {
     const tl = gsap.timeline();
@@ -59,23 +55,7 @@ export function Home() {
       })
       .to({}, { duration: 0.5 });
 
-    const cardAnimationST = ScrollTrigger.create({
-      animation: tl,
-      id: "cards",
-      trigger: "#scroll-container",
-      start: "top 10%",
-      end: "+=200%",
-      pin: true,
-      scrub: 1,
-      markers: dev,
-      anticipatePin: 1,
-      onUpdate: (self) => {
-        const progress = self.progress;
-        setShowCard1(progress >= 0.08);
-        setShowCard2(progress >= 0.37);
-        setShowCard3(progress >= 0.48);
-      },
-    });
+
 
     // rest of GSAP animations unchanged...
     // (keeping your timelines intact)
@@ -100,19 +80,16 @@ export function Home() {
             id="card1"
             className="rotate-[-15deg] translate-x-[25%] scale-120"
             textSvg={leftTextSvg}
-            showText={showCard1}
           />
           <Card
             id="card2"
             className="-translate-y-[12%] scale-120"
             textSvg={textSvg}
-            showText={showCard2}
           />
           <Card
             id="card3"
             className="rotate-[15deg] -translate-x-[25%] scale-120"
             textSvg={rightTextSvg}
-            showText={showCard3}
           />
         </div>
 
