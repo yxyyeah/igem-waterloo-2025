@@ -369,10 +369,10 @@ export function Home() {
     <>
       <div className="flex flex-row">
         <div className="basis-4/9 place-self-center">
-          <CautisText />
+          <CautisText className="w-full h-auto"/>
         </div>
         <div className="basis-5/9">
-          <UrinarySystem />
+          <UrinarySystem className="w-full h-auto"/>
         </div>
       </div>
 
@@ -380,19 +380,19 @@ export function Home() {
         <div className="flex flex-row relative pt-[10%] pb-[50%]">
           <Card
             id="card1"
-            className="rotate-[-15deg] translate-x-[25%] scale-120"
+            className="rotate-[-15deg] translate-x-[25%] scale-120 w-full h-auto"
             textSvg={leftTextSvg}
             showText={showCard1}
           />
           <Card
             id="card2"
-            className="-translate-y-[12%] scale-120"
+            className="-translate-y-[12%] scale-120 w-full h-auto"
             textSvg={textSvg}
             showText={showCard2}
           />
           <Card
             id="card3"
-            className="rotate-[15deg] -translate-x-[25%] scale-120"
+            className="rotate-[15deg] -translate-x-[25%] scale-120 w-full h-auto"
             textSvg={rightTextSvg}
             showText={showCard3}
           />

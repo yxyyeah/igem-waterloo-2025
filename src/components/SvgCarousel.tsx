@@ -8,15 +8,15 @@ import MiddleText3 from "../assets/middletext3.svg?react";
 const slides = [
   {
     id: 1,
-    content: <MiddleText1 />,
+    content: <MiddleText1 className="w-full h-auto"/>,
   },
   {
     id: 2,
-    content: <MiddleText2 />,
+    content: <MiddleText2 className="w-full h-auto"/>,
   },
   {
     id: 3,
-    content: <MiddleText3 />,
+    content: <MiddleText3 className="w-full h-auto"/>,
   },
 ];
 
