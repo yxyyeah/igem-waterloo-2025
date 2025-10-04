@@ -49,7 +49,7 @@ function AtomicNavigator({ data }: Props) {
 
   const handlePrevAtomic = () => {
     setCurrentIndex(
-      (prev) => (prev - 1 + flatAtomics.length) % flatAtomics.length,
+      (prev) => (prev - 1 + flatAtomics.length) % flatAtomics.length
     );
     setCurrentPhaseIndex(0);
   };
@@ -83,7 +83,7 @@ function AtomicNavigator({ data }: Props) {
                 {atomics.map((_atomic, i) => {
                   // Figure out index in the flattened list
                   const flatIndex = flatAtomics.findIndex(
-                    (f) => f.groupName === groupName && f.iteration === i + 1,
+                    (f) => f.groupName === groupName && f.iteration === i + 1
                   );
                   const isCurrent = flatIndex === currentIndex;
 
@@ -700,8 +700,8 @@ export function Engineering() {
           Design: (
             <p>
               The study was designed to investigate the temperature-dependent
-              stability and efficiency of E. faecalis phages, which play an
-              important role in potential phage therapies for
+              stability and efficiency of <em>E. faecalis</em> phages, which
+              play an important role in potential phage therapies for
               catheter-associated urinary tract infections. Guided by literature
               on bacterial growth kinetics, the Monod equation was selected as
               the foundation for modelling because it provides a quantitative
@@ -714,17 +714,17 @@ export function Engineering() {
           ),
           Build: (
             <p>
-              The model was constructed using parameters for E. faecalis growth
-              derived from published optimization studies. The Monod growth law
-              was adapted to include substrate concentration over time, maximum
-              growth rate, and temperature as inputs, with Km as the key output.
-              Temperatures of 4°C, 18°C, 20°C, 26°C, and 30°C were tested to
-              capture both sub-physiological and near-physiological conditions.
-              Assumptions were made to simplify the system, such as equating
-              growth rate with substrate consumption per cell and using
-              literature values for closely related strains, acknowledging
-              differences between the referenced strains and those employed in
-              HydroGuard.
+              The model was constructed using parameters for{" "}
+              <em>E. faecalis</em> growth derived from published optimization
+              studies. The Monod growth law was adapted to include substrate
+              concentration over time, maximum growth rate, and temperature as
+              inputs, with Km as the key output. Temperatures of 4°C, 18°C,
+              20°C, 26°C, and 30°C were tested to capture both sub-physiological
+              and near-physiological conditions. Assumptions were made to
+              simplify the system, such as equating growth rate with substrate
+              consumption per cell and using literature values for closely
+              related strains, acknowledging differences between the referenced
+              strains and those employed in HydroGuard.
             </p>
           ),
           Test: (
@@ -743,16 +743,16 @@ export function Engineering() {
           ),
           Learn: (
             <p>
-              From this cycle, it was learned that E. faecalis phages exhibit
-              temperature-dependent efficiency, with activity peaking around
-              20°C but declining sharply as temperatures approach 30°C. This
-              insight reinforces the importance of using phage cocktails from
-              diverse families to ensure robustness across variable host and
-              environmental conditions, especially near human body temperature.
-              The findings also highlighted the limitations of relying on a
-              single phage–bacterium system and highlighted the importance for
-              future iterations of the model to incorporate multiple phages with
-              distinct stability profiles.{" "}
+              From this cycle, it was learned that <em>E. faecalis</em> phages
+              exhibit temperature-dependent efficiency, with activity peaking
+              around 20°C but declining sharply as temperatures approach 30°C.
+              This insight reinforces the importance of using phage cocktails
+              from diverse families to ensure robustness across variable host
+              and environmental conditions, especially near human body
+              temperature. The findings also highlighted the limitations of
+              relying on a single phage–bacterium system and highlighted the
+              importance for future iterations of the model to incorporate
+              multiple phages with distinct stability profiles.{" "}
             </p>
           ),
         },
@@ -762,13 +762,13 @@ export function Engineering() {
             <p>
               The model was designed to predict how bacteriophages are released
               from crosslinked GelMA hydrogels in response to gelatinase (GelE),
-              an enzyme secreted by E. faecalis during biofilm formation. The
-              framework captured both the degradation of the hydrogel matrix and
-              the transition of phages from immobilized to mobile states,
-              allowing simulation of cumulative release kinetics. This design
-              aimed to provide a predictive tool for optimizing hydrogel
-              formulations so that phage release would coincide with the onset
-              of biofilm formation.
+              an enzyme secreted by <em>E. faecalis</em> during biofilm
+              formation. The framework captured both the degradation of the
+              hydrogel matrix and the transition of phages from immobilized to
+              mobile states, allowing simulation of cumulative release kinetics.
+              This design aimed to provide a predictive tool for optimizing
+              hydrogel formulations so that phage release would coincide with
+              the onset of biofilm formation.
             </p>
           ),
           Build: (

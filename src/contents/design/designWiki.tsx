@@ -60,8 +60,8 @@ export const a = (
       <p id="215a162d-0296-8045-ad31-ca3d34ff05c7" className="">
         Our novel drug-release mechanism for our gelatin-based hydrogel, gelMA,
         relies on the production of gelatinase (gelE) by <em>E. faecalis</em>, a
-        common uropathogenic bacterium. In fact, E. faecalis is one of the top 3
-        most common organisms in CAUTIs at the species-specific level
+        common uropathogenic bacterium. In fact, <em>E. faecalis</em> is one of
+        the top 3 most common organisms in CAUTIs at the species-specific level
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
           3
@@ -117,7 +117,7 @@ export const b = (
         E. <em>faecalis</em> biofilm occurs in four stages: attachment,
         microcolony formation, biofilm formation, and dispersal. The attachment
         of E. <em>faecalis</em> is mediated through adhesins, proteases, and
-        glycolipids. Ahedsins are enterococcal surface proteins that allow for
+        glycolipids. Adhesins are enterococcal surface proteins that allow for
         interaction with host cell surface receptors, membranes, or ECM
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
@@ -138,9 +138,7 @@ export const b = (
         </sup>
         . Two specific parameters that were monitored to mimic the bladder
         environment are shearing and continuous media replacement. When forming
-        biofilms, E.
-        <em>faecalis</em>
-        bacteria are subjected to shearing
+        biofilms, <em>E. faecalis</em> bacteria are subjected to shearing
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
           8
