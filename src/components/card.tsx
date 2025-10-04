@@ -3,7 +3,7 @@ import CardSvg from "../assets/card.svg?react";
 import React from "react";
 
 interface CardProps {
-  textSvg?: React.FunctionComponent<React.SVGProps<SVGSVGElement>>;
+  textSvg?: string;
   showText?: boolean;
   id?: string;
   className?: string;
@@ -29,7 +29,7 @@ export default function Card({
             ${showText ? "opacity-100" : "opacity-0"}
         `}
       >
-        {TextSvg && <TextSvg />}
+        {TextSvg && <img src={TextSvg} />}
       </div>
     </div>
   );
