@@ -1,11 +1,14 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-
+import Card from "../components/card";
 import CautisText from "../assets/CautisText.svg?react";
 import UrinarySystem from "../assets/urinarysystem.svg?react";
-
+import textSvg from "../assets/sampletext.svg?react";
+import leftTextSvg from "../assets/risingtext.svg?react";
+import rightTextSvg from "../assets/righttext.svg?react";
+import MagnifyingGlass from "../assets/magnifyingGlass.svg?react";
 import CatheterSmall from "../assets/catheterSmall.svg?react";
 import CatheterZoom from "../assets/catheterZoom.svg?react";
 import Catheter2 from "../assets/Catheter2.svg?react";
@@ -37,7 +40,9 @@ export function Home() {
     setColor("#112031");
   }, [setColor]);
   const dev = false;
-
+  const [showCard1, setShowCard1] = useState(false);
+  const [showCard2, setShowCard2] = useState(false);
+  const [showCard3, setShowCard3] = useState(false);
 
   useGSAP(() => {
     const tl = gsap.timeline();
@@ -69,7 +74,12 @@ export function Home() {
       scrub: 1,
       markers: dev,
       anticipatePin: 1,
-
+      onUpdate: (self) => {
+        const progress = self.progress;
+        setShowCard1(progress >= 0.08);
+        setShowCard2(progress >= 0.37);
+        setShowCard3(progress >= 0.48);
+      },
     });
 
     const tl_mag = gsap.timeline();
@@ -367,7 +377,32 @@ export function Home() {
       </div>
 
       <div id="scroll-container">
-
+        <div className="flex flex-row relative pt-[10%] pb-[50%]">
+          <Card
+            id="card1"
+            className="rotate-[-15deg] translate-x-[25%] scale-120"
+            textSvg={leftTextSvg}
+            showText={showCard1}
+          />
+          <Card
+            id="card2"
+            className="-translate-y-[12%] scale-120"
+            textSvg={textSvg}
+            showText={showCard2}
+          />
+          <Card
+            id="card3"
+            className="rotate-[15deg] -translate-x-[25%] scale-120"
+            textSvg={rightTextSvg}
+            showText={showCard3}
+          />
+        </div>
+        <div
+          id="mag"
+          className="absolute top-[15%] right-[75%] w-[50%] h-auto flex items-center justify-center rotate-[50deg] z-10"
+        >
+          <MagnifyingGlass />
+        </div>
         <div className="relative z-5 -mt-[10%]">
           <div
             id="catheter"
