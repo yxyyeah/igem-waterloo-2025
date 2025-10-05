@@ -547,7 +547,7 @@ const plasmidSeqContent4 = (
   </>
 );
 
-// Amplification of Plasmids and Fragments Content Pages (Total 15)
+// Amplification of Plasmids and Fragments Content Pages (16 Total)
 
 const plasmidAmpContent1 = (
   <>
@@ -2475,6 +2475,1193 @@ const plasmidAmpContent16 = (
   </>
 );
 
+// Gibson Assembly and Transformation Content Pages (3 Total)
+
+const gibsonContent1 = (
+  <>
+    {notebookEntry({
+      researchers: "Rhyan McLean",
+      objective: "The goal is to Gibson assemble the gelE19 and PUC19 fragments together, and transform into DH5alpha competent cells.",
+      protocol: "https://docs.google.com/document/d/1daID35UGlVhUhiWIw7ITea5cwyxQ6E1Qh_A3S7M_rFo/edit?tab=t.0",
+      experimentalSteps: (
+        <>
+          <strong>Setting up the Gibson Reaction</strong>
+          {list([
+            "Samples were made in 10µL reactions",
+            "Fragment and plasmids were added to the equivalent of 25ng each",
+            "1.38µL of fragment and 2.14µL of PUC19 were added, as well as 1.48µL of molecular H2O, to make a total of 5µL",
+            "5µL of Hifi Gibson mastermix was then added to the reaction, and gently flicked to mix. Samples were set up on ice",
+            "Sample was put in the thermocycler for 1 hour at 50°C"
+          ])}
+          <strong>Heat Shock Transformation</strong>
+          {list([
+            "Pre-experiment, the heat bath was set to 42°C, and the DH5α competent cells were pulled out and thawed on ice for 10 minutes",
+            "50µL competent cells were aliquoted into microfuge tubes",
+            "A negative control was made (just competent cells) and a positive (3µL of PUC19 on competent cells)",
+            "For the Gibson sample, 5µL was pipetted onto the competent cells, and left on ice for 25 minutes",
+            "Samples were heat shocked for 35 seconds in the 42°C water bath. Samples were then put on ice for 2 minutes",
+            "After, 250µL of LB was added sterilly, and tubes were put in the 37°C incubator for 2 hours (taped down to the incubator while shaking)",
+            "After this time was up, samples were plated with the spread plate method on Amp100Xgal40 plates (50µL and 250µL plates, total of 2 plates for each reaction)",
+            "Plates were stored in the 37°C incubator overnight"
+          ])}
+          {gap("10px")}
+        </>
+      ),
+      outcomes: "The next day, the plates were checked on. Blue and white colonies were seen on the experimental plates. Nothing was seen on the negative control plates, but also nothing was seen on the positive control plates. Next step is to perform a PCR on the transformation colonies to ensure the transformation was successful."
+    })}
+  </>
+);
+
+const gibsonContent2 = (
+  <>
+    {notebookEntry({
+      researchers: "Rhyan McLean",
+      objective: "The objective is to confirm if the transformation worked and if gelE has successfully been inserted into PUC19.",
+      protocol: "https://www.neb.com/en-ca/protocols/2012/12/07/protocol-for-q5-high-fidelity-2x-master-mix-m0492",
+      experimentalSteps: (
+        <>
+          <strong>PCR</strong>
+          <p>Our student advisor, Nicole, gave us her primers NL265 and NL108:</p>
+          <p>NL108 - CCTCTTCGCTATTACGCCAGC</p>
+          <p>NL265 - GCTCGTATGTTGTGTGGAATTGTG</p>
+          {gap("10px")}
+          {list([
+            "These primers have an annealing temp of 54°C and should result in a 1712bp fragment if the transformation was successful",
+            "Running a reaction on both a blue and white colony to confirm if it was successful",
+            "Colony water was prepared for both of these using molecular water (10µL)",
+            "34 cycles were run for the PCR"
+          ])}
+          <p>Reaction Recipe for PCR</p>
+          <div className="overflow-x-auto">
+            <table className="min-w-full border border-gray-300 rounded-lg">
+              <thead className="bg-gray-50">
+                <tr>
+                  <th className="border border-gray-300 px-4 py-2 text-left font-semibold">Reagent</th>
+                  <th className="border border-gray-300 px-4 py-2 text-left font-semibold">Volume for 25µL Reaction</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">Colony Water</td>
+                  <td className="border border-gray-300 px-4 py-2">2.5µL</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">Primer 1</td>
+                  <td className="border border-gray-300 px-4 py-2">2.5µL</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">Primer 2</td>
+                  <td className="border border-gray-300 px-4 py-2">2.5µL</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">Q5 Mastermix</td>
+                  <td className="border border-gray-300 px-4 py-2">12.5µL</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">Molecular Water</td>
+                  <td className="border border-gray-300 px-4 py-2">5µL</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          {gap("10px")}
+          <p>PCR Conditions</p>
+          <div className="overflow-x-auto">
+            <table className="min-w-full border border-gray-300 rounded-lg">
+              <thead className="bg-gray-50">
+                <tr>
+                  <th className="border border-gray-300 px-4 py-2 text-left font-semibold">Step</th>
+                  <th className="border border-gray-300 px-4 py-2 text-left font-semibold">Temperature (°C)</th>
+                  <th className="border border-gray-300 px-4 py-2 text-left font-semibold">Time</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">Initial Denaturation</td>
+                  <td className="border border-gray-300 px-4 py-2">98</td>
+                  <td className="border border-gray-300 px-4 py-2">30 seconds</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">Denaturation</td>
+                  <td className="border border-gray-300 px-4 py-2">98</td>
+                  <td className="border border-gray-300 px-4 py-2">10 seconds</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">Annealing</td>
+                  <td className="border border-gray-300 px-4 py-2">54</td>
+                  <td className="border border-gray-300 px-4 py-2">30 seconds</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">Extension</td>
+                  <td className="border border-gray-300 px-4 py-2">72</td>
+                  <td className="border border-gray-300 px-4 py-2">1 minute 30 seconds</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">Final Extension</td>
+                  <td className="border border-gray-300 px-4 py-2">72</td>
+                  <td className="border border-gray-300 px-4 py-2">2 minutes</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">Hold</td>
+                  <td className="border border-gray-300 px-4 py-2">4</td>
+                  <td className="border border-gray-300 px-4 py-2">Infinity</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          {gap("10px")}
+          <strong>Gel Electrophoresis</strong>
+          {formatList([
+              makeListObject("Made a 1% gel with 0.5g of agarose, 50mL 1X TAE and 5µL SYBR safe"),
+              makeListObject("Mixed PCR samples with 5µL 6X loading dye and loaded 10µL of the sample on the gel. The gel was run for ~30 minutes at 110V"),
+              makeListObject("Samples were loaded as follows:", [
+                makeListObject("1Kb Quickload ladder"),
+                makeListObject("White colony (with insert)"),
+                makeListObject("Blue colony (no insert control)"),
+              ])
+            ])}
+          <div className="flex flex-row items-center justify-center gap-4">
+            <div className="flex flex-col items-center">
+              <img
+                src="https://static.igem.wiki/teams/5572/public/wikiassets/labnotebookecoli/gibson1compressed.webp"
+                alt="Photo 1"
+                className="w-50 h-auto rounded-lg shadow-md"
+              />
+            </div>
+          </div>
+          {list([
+            "The rest of the colony water (7.5µL) was plated on a Amp100Xgal40 plate to recover the cells, and incubated at 37C overnight"
+          ])}
+          {gap("10px")}
+        </>
+      ),
+      outcomes: "A band was seen where expected! Gibson assembly and transformation was successful for the PUC19. The recovery plate was checked the next day, and the recovery was excellent, many blue colonies."
+    })}
+  </>
+);
+
+const gibsonContent3 = (
+  <>
+    {notebookEntry({
+      researchers: "Rhyan McLean",
+      objective: "The gelE in PUC19 construct has been transformed into DH5α, but it needs to be transformed into BL21 for better protein expression.",
+      protocol: "https://www.qiagen.com/us/resources/resourcedetail?id=c1276626-d0b2-4e95-b2c3-dc81803a198c&lang=en",
+      experimentalSteps: (
+        <>
+          <p>July 25, 2025</p>
+          <strong>Making Overnights</strong>
+          {list([
+            "Pipetted 5 mL LB into test tubes, and added 5µL of Amp100",
+            "Streaked a colony from the previous transformation recovery plate and added it to the broth",
+            "Performed in duplicate, one for freezer stock and one for miniprep",
+            "Grew overnight with shaking at 37°C"
+          ])}
+          {gap()}
+          <p>July 26, 2025</p>
+          <strong>Making Freezer Stock</strong>
+          {list([
+            "Kept a freezer stock of the PUC19 construct in DH5α for future use just in case",
+            "A 14% DMSO in LB solution was used",
+            "700µL of overnight culture and 700µL of the DMSO solution were pipetted into a cryotube to make a final DMSO concentration of 7%",
+            "The cryotube was stored at -80°C"
+          ])}
+          {gap("10px")}
+          <strong>Miniprep</strong>
+          {list([
+            "Pelleted the 5 mL overnight culture by centrifuging at 8000 rpm for 2 minutes",
+            "Discarded the supernatant and resuspended the pellet in 250µL P1 solution",
+            "Transferred this solution into a microfuge tube, added 250µL P2 solution, and inverted 5 times to mix",
+            "Added 350µL N3 solution and inverted 5 times to mix",
+            "Centrifuged at 13,000 rpm for 10 minutes",
+            "Added the supernatant to a spin column and spun at 13,000 rpm for 1 minute",
+            "Added 750µL of buffer PE, and centrifuged",
+            "Discarded the supernatant, and centrifuged again to remove excess wash buffer",
+            "Added the column to a microfuge tube, pipetted 30µL buffer EB to the center of the column, and incubated in a 55°C oven for 7 minutes to increase yield",
+            "Centrifuged at 13,000 rpm for 1 minute to elute",
+            "Nano dropped using buffer EB as a blank, concentration was 92.5 ng/µL"
+          ])}
+          {gap("10px")}
+          <strong>Transformation</strong>
+          {list([
+            "Thawed the BL21 competent cells on ice for 15 minutes prior to starting the transformation",
+            "Microfuge tubes were pre-chilled on ice",
+            "Sterilely, 50µL of competent cells were aliquoted to the microfuge tubes",
+            "0.54µL of the miniprepped plasmid was added to the sample tube, and the tubes were incubated on ice for 25 minutes",
+            "Cells were heat shocked by being added to a 42°C water bath for 35 seconds, then put on ice for 2 minutes",
+            "250µL of sterile LB was added to the tubes, and they were put in the 37°C shaker for 1 hour",
+            "While this was shaking, Amp100Xgal40 plates were made by adding 200µL of Amp100 and Xgal40 to a 200 mL bottle of LB Agar, and aliquoting ~20 mL to each plate (to make 10 plates)",
+            "After 1 hour, 50µL of each sample was spread onto one plate and 250µL onto another",
+            "Plates were dried and inverted, then put into a bag in the 37°C incubator overnight"
+          ])}
+          {gap()}
+          <p>July 27, 2025</p>
+          {list([
+            "The plates were followed up on",
+            "The negative control did not grow",
+            "The transformation plates grew well, however they were blue instead of white like expected. Unsure if this is due to the plate containing Xgal, or because the plasmid was lost during transformation",
+            "Decided to conduct an extra test to verify this by plating untransformed BL21 with no plasmid on LB Xgal40 plates",
+            "Additionally, the ampicillin from the lab is old, so Amp100 plates were made with the old ampicillin, and untransformed BL21 was plated"
+          ])}
+          <div className="flex flex-row items-center justify-center gap-4">
+            <div className="flex flex-col items-center">
+              <img
+                src="https://static.igem.wiki/teams/5572/public/wikiassets/labnotebookecoli/gibson2.webp"
+                alt="Photo 2"
+                className="w-50 h-auto rounded-lg shadow-md"
+              />
+            </div>
+          </div>
+          {gap()}
+          <p>July 28, 2025</p>
+          {list([
+            "The untransformed BL21 on the Xgal plates were blue",
+            "Made an overnight culture with 5 mL of LB and 5µL of Amp100, and inoculated a colony of the transformed BL21"
+          ])}
+          {gap()}
+          <p>July 29, 2025</p>
+          {list([
+            "In a cryotube, 700µL of 14% DMSO in LB was added with 700µL of freezer stock to make a final concentration of 7% DMSO in LB",
+            "This was stored in the -80°C freezer for future use"
+          ])}
+          {gap("10px")}
+        </>
+      ),
+      outcomes: "The untransformed BL21 on the Xgal plates was blue, so we can conclude that that is how the strain behaves on Xgal, so the transformation into BL21 was successful and contained the insert. Additionally, the untransformed BL21 on the Amp100 plates did not grow, so the old ampicillin is still useable. The final product was a freezer stock of the PUC19 construct in BL21. This will be used for biofilm growth and formation."
+    })}
+  </>
+);
+
+// Biofilm Growth Content Pages (14 Total)
+
+const biofilmContent1 = (
+  <>
+    {notebookEntry({
+      researchers: "Sharujan Satheeswaran",
+      objective: "The objective is to test various growth conditions and media types to determine which is optimal for biofilm formation.",
+      protocol: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3774191/#:~:text=Pellicle%20biofilm%20and%20YESCA%20agar,h%20before%20analyses%20were%20performed",
+      protocolNotes: "Also used: https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2022.841516/full and https://www.researchgate.net/figure/Types-of-biofilms-formed-by-S-Typhimurium-SV5015-grown-in-different-culture-media-A_fig1_320913143",
+      experimentalSteps: (
+        <>
+          {list([
+            "Tests were completed in various test tubes using different types of broth",
+            "The broths tested were LB+0.1% glucose, TSB (yeast extract, hemen, and vitamin K), Pg broth (TSB with yeast extract and hemen/vitamin K (1%)), BHI, YESCA+0.1% glucose, M9, and LB media",
+            "Media was prepared as follows:"
+          ])}
+          <div className="overflow-x-auto">
+            <table className="min-w-full border border-gray-300 rounded-lg">
+              <thead className="bg-gray-50">
+                <tr>
+                  <th className="border border-gray-300 px-4 py-2 text-left font-semibold">Types of Broth</th>
+                  <th className="border border-gray-300 px-4 py-2 text-left font-semibold">Temperature</th>
+                  <th className="border border-gray-300 px-4 py-2 text-left font-semibold">Additions to Broth</th>
+                  <th className="border border-gray-300 px-4 py-2 text-left font-semibold">Mass of Additions</th>
+                  <th className="border border-gray-300 px-4 py-2 text-left font-semibold">Check list</th>
+                </tr>
+              </thead>
+              <tbody>
+                {/* LB */}
+                <tr>
+                  <td rowSpan={3} className="border border-gray-300 px-4 py-2">LB</td>
+                  <td className="border border-gray-300 px-4 py-2">25 - 26 ℃</td>
+                  <td className="border border-gray-300 px-4 py-2">N/A</td>
+                  <td className="border border-gray-300 px-4 py-2"></td>
+                  <td className="border border-gray-300 px-4 py-2">made</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">30 ℃</td>
+                  <td className="border border-gray-300 px-4 py-2">N/A</td>
+                  <td className="border border-gray-300 px-4 py-2"></td>
+                  <td className="border border-gray-300 px-4 py-2">made</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">37 ℃</td>
+                  <td className="border border-gray-300 px-4 py-2">N/A</td>
+                  <td className="border border-gray-300 px-4 py-2"></td>
+                  <td className="border border-gray-300 px-4 py-2">made</td>
+                </tr>
+
+                {/* TSB – Pg Broth */}
+                <tr>
+                  <td rowSpan={3} className="border border-gray-300 px-4 py-2">
+                    TSB – Pg Broth<br/>
+                  </td>
+                  <td className="border border-gray-300 px-4 py-2">25 - 26 ℃</td>
+                  <td className="border border-gray-300 px-4 py-2">Yeast extract, Hemen and vitamin K *Don’t have these other than yeast extract, will continue with just TSB</td>
+                  <td className="border border-gray-300 px-4 py-2">5g, 1%, 1%</td>
+                  <td className="border border-gray-300 px-4 py-2">made</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">30 ℃</td>
+                  <td className="border border-gray-300 px-4 py-2">Yeast extract, Hemen and vitamin K *Don’t have these other than yeast extract, will continue with just TSB</td>
+                  <td className="border border-gray-300 px-4 py-2">5g, 1%, 1%</td>
+                  <td className="border border-gray-300 px-4 py-2">made</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">37 ℃</td>
+                  <td className="border border-gray-300 px-4 py-2">Yeast extract, Hemen and vitamin K *Don’t have these other than yeast extract, will continue with just TSB</td>
+                  <td className="border border-gray-300 px-4 py-2">5g, 1%, 1%</td>
+                  <td className="border border-gray-300 px-4 py-2">made</td>
+                </tr>
+
+                {/* BHI */}
+                <tr>
+                  <td rowSpan={3} className="border border-gray-300 px-4 py-2">BHI</td>
+                  <td className="border border-gray-300 px-4 py-2">25 - 26 ℃</td>
+                  <td className="border border-gray-300 px-4 py-2">N/A</td>
+                  <td className="border border-gray-300 px-4 py-2"></td>
+                  <td className="border border-gray-300 px-4 py-2">made</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">30 ℃</td>
+                  <td className="border border-gray-300 px-4 py-2">N/A</td>
+                  <td className="border border-gray-300 px-4 py-2"></td>
+                  <td className="border border-gray-300 px-4 py-2">made</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">37 ℃</td>
+                  <td className="border border-gray-300 px-4 py-2">N/A</td>
+                  <td className="border border-gray-300 px-4 py-2"></td>
+                  <td className="border border-gray-300 px-4 py-2">made</td>
+                </tr>
+
+                {/* YESCA */}
+                <tr>
+                  <td rowSpan={3} className="border border-gray-300 px-4 py-2">YESCA</td>
+                  <td className="border border-gray-300 px-4 py-2">25 - 26 ℃</td>
+                  <td className="border border-gray-300 px-4 py-2">0.1% glucose</td>
+                  <td className="border border-gray-300 px-4 py-2">0.2 g of glucose</td>
+                  <td className="border border-gray-300 px-4 py-2">made</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">30 ℃</td>
+                  <td className="border border-gray-300 px-4 py-2">0.1% glucose</td>
+                  <td className="border border-gray-300 px-4 py-2">0.2 g of glucose</td>
+                  <td className="border border-gray-300 px-4 py-2">made</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">37 ℃</td>
+                  <td className="border border-gray-300 px-4 py-2">0.1% glucose</td>
+                  <td className="border border-gray-300 px-4 py-2">0.2 g of glucose</td>
+                  <td className="border border-gray-300 px-4 py-2">made</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          {list([
+            "All media was prepared at pH 7",
+            "Samples were made as 18 tubes in total (6 broths × 3 temperatures), with 5 mL of media in each test tube"
+          ])}
+          <p>Tubes for 37°C</p>
+          {list([
+            "Put in at 1:45 pm Saturday July 5th",
+            "Check in Sunday July 6th, Monday July 7th, and Tuesday July 8th (should be the final day if needed, wait max 8 days) —> Films were not able to stay due to constant shaking (maybe lower rpm)"
+          ])}
+          <p>Will do Tubes for 25°C and 30°C on Sunday or Monday</p>
+          {formatList([
+            makeListObject("Decided not to continue with 25℃ because 37℃ grew well after 1 day - no biofilm formation yet"),
+            makeListObject("Completed test set up for 30℃ in Charles lab 3:45pm - will need to check Wednesday for biofilm formation - check in will be on Monday and Tuesday", [
+              makeListObject("Biofilms started forming earlier only on LB and LB + 0.1% Glucose"),
+              makeListObject("This suggests that 30 degrees is the best temperature to grow E.coli biofilm.")
+            ])
+          ])}
+          {gap("10px")}
+        </>
+      ),
+      outcomes: "It was found that the optimal broth for E.coli growth is regular LB, and that 37C is optimal for growth."
+    })}
+  </>
+);
+
+const biofilmContent2 = (
+  <>
+    {notebookEntry({
+      researchers: "Rhyan McLean",
+      objective: "The objective is to test the growth of E.coli at room temperature, in case the biofilm needs to grow at that temperature based on the drip flow reactor setup. ",
+      experimentalSteps: (
+        <>
+          <p>July 20, 2025</p>
+          <strong>Making LB Broth</strong>
+          {list([
+            "Using the premixed LB broth from Lennox, 10g was weighed out",
+            "This was dissolved in 500mL DI water on the stir plate",
+            "Mixture was aliquoted into 200mL bottles and autoclaved with a sterilization time of 30 mins"
+          ])}
+          <strong>Biofilm Experiment</strong>
+          {list([
+            "Sterilely aliquoted 5mL of LB into two test tubes, one with lid one without",
+            "Inoculated each with a colony of BL21",
+            "Set into the incubator at 25C with a shaking speed of 120rpm"
+          ])}
+          {gap()}
+          <p>July 21, 2025</p>
+          <p>A film is starting to form on the top of both test tubes.</p>
+          {gap("10px")}
+        </>
+      ),
+      outcomes: "This experiment was ultimately aborted because the new alternative biofilm setup was able to be setup at 37C. "
+    })}
+  </>
+);
+
+const biofilmContent3 = (
+  <>
+    {notebookEntry({
+      researchers: "Rhyan McLean and Jeremy Siu",
+      objective: "The plan for this session is to inoculate the drip flow reactor with our strain and begin growing the biofilm. ",
+      protocol: "https://www.hypertextbookshop.com/biofilmbook/v005/r001/Contents/02_Lab_Exercises/01_Construction_Projects/02_Student_Version/04_Drip_Flow_Reactor.html",
+      protocolNotes: "Also used: https://biofilms.biz/wp-content/uploads/2025/07/DFR-110-Operators-Manual-Dec2022.pdf",
+      experimentalSteps: (
+        <>
+          <p>August 2, 2025</p>
+          <strong>Preparation</strong>
+          {list([
+            "Prior to this lab session, on an Amp100 plate, the freezer stock of transformed BL21 was streaked out and grown overnight at 37C",
+            "5L of LB media were prepared using premade LB broth mix and DI water for inoculation of the reactor",
+            "20g of the premade mix was dissolved for every 1L of DI water",
+            "All solutions were autoclaved on a liquid cycle with 30 minute sterilization"
+          ])}
+          <strong>Inoculation</strong>
+          {list([
+            "From the Amp100 plate, several colonies were collected with a sterile inoculation loop and inoculated into a sterile 250mL flask containing 100mL of LB media",
+            "This was left in the shaking incubator overnight at 180rpm"
+          ])}
+          {gap()}
+          <p>August 3, 2025</p>
+          <strong>Culturing</strong>
+          {list([
+            "Aliquoted 1mL of the overnight culture into 100mL of fresh sterile LB in a 250mL flask",
+            "This was put into the shaking incubator at 180RPM and 37C",
+            "The OD was measured after 1 hour 50 mins. and it was 0.01. The culture was put back in and the speed was upped to 220RPM",
+            "The OD was continually measured, however it did not grow much"
+          ])}
+          <strong>Drip Flow Setup</strong>
+          {list([
+            "A mixed bleach solution was made by diluting bleach with water in a glass container. This was pipetted onto the basin portion of the reactor, the part that contains the slides. This solution sat in the container for approximately 10 minutes, then was drained",
+            "After this, MilliQ water was also gently pipetted onto the surfaces of the container, let soak, and then was drained off",
+            "The container was set aside to air dry",
+            "LB media was poured into the carboy to observe the flow",
+            "The media did not flow through the reactor",
+            "Either the filters or something else with the design is preventing flow in the reactor"
+          ])}
+          {gap("10px")}
+        </>
+      ),
+      outcomes: "Future troubleshooting will need to be done to fix the drip flow reactor in order to flow and grow biofilm."
+    })}
+  </>
+);
+
+const biofilmContent4 = (
+  <>
+    {notebookEntry({
+      researchers: "Alexandra D’Souza and Rhyan McLean",
+      objective: "Re-attempt the inoculation of the drip flow reactor has been tweaked to improve the flow of LB through the system.",
+      experimentalSteps: (
+        <>
+          <p>August 9, 2025</p>
+          {list([
+            "Added 5mL of sterile LB and 5µL of Amp100 to a sterile test tube",
+            "Swabbed a few colonies from the grown plate with gelE in BL21 and inoculated using a sterile inoculation loop",
+            "Put the test tube in the 37C shaker and set it to 200RPM overnight"
+          ])}
+          {gap()}
+          <p>August 10, 2025</p>
+          {list([
+            "Pipetted 100mL of sterile LB into a 250mL sterilized baffled flask",
+            "Pipetted 1mL of the overnight culture from yesterday into the flask",
+            "Set on the shaker at 37C and 220rpm",
+            "After 1 hour 30 mins, the OD readings began. The first reading was 0.064. After 2 hours, it was 0.162. After another 20 minutes, it was 0.472. As this was getting close to the desired value, a timer was set for 10 minutes. After 7 of those minutes the OD was 0.528 and after the full 10 it was 0.628",
+            "Using sterile serological pipettes, 2-3mLs of the inoculum were slowly pipetted onto the slides and placed in the 37C for 1 hour 30 mins in order to affix the bacteria onto the slides",
+            "The container was brought to the lab and the reactor was set up",
+            "The burettes were fully closed and 3L of LB media was added to the carboy. Stopcocks were slowly opened and adjusted to a rate of approximately 20 drops per minute",
+            "The flow seemed to be okay and the container was put on another container to angle it downwards for a sloped drip. This was left overnight to drip"
+          ])}
+          {gap()}
+          <p>August 11, 2025</p>
+          {list([
+            "Significant leaking media was seen in the container put underneath the carboy",
+            "Some media looked to have drained properly out of the container into the waste carboy",
+            "2L of LB was poured into the carboy and left to drip",
+            "Went again in the evening to check on the reactor",
+            "Significant leakage was seen again, however there was more effluent still",
+            "The holes were hot glued more and left to set before more LB was added to the reactor",
+            "However, when this happened, one of the burettes burst off, leading the system to completely leak",
+            "Took a scraper and attempted to scrape the slides to see if any biofilm was formed after approximately 19 hours, however there were none"
+          ])}
+          {gap("10px")}
+        </>
+      ),
+      outcomes: "A new system needs to be setup for the time prior in order to be able to obtain dynamic biofilm results for testing, the drip flow reactor will not work unless it is rebuilt or has a redesign."
+    })}
+  </>
+);
+
+const biofilmContent5 = (
+  <>
+    {notebookEntry({
+      researchers: "Olivera Gojsevic and Rhyan McLean",
+      objective: "To grow the gelE E.coli to grow an alternative biofilm method.",
+      experimentalSteps: (
+        <>
+          <p>August 13, 2025</p>
+          {list([
+            "Inoculated a few colonies of gelE in BL21 from the previously grown plate into 5mL LB with 5µL Amp100",
+            "Put in the 37C shaker overnight"
+          ])}
+          {gap()}
+          <p>August 14, 2025</p>
+          {list([
+            "Came into the lab and the shaker had been stopped",
+            "Not sure for how long it was stopped for, but shook the test tube and inoculated 1mL into 100mL of fresh LB",
+            "Put in the 37C shaker",
+            "After 2 hours, the OD was only 0.027",
+            "Did not continue, as we believe it did not grow due to having the original culture stopped in the shaker"
+          ])}
+          {gap("10px")}
+        </>
+      ),
+      outcomes: "Need to grow it again on another day in a more consistent shaker."
+    })}
+  </>
+);
+
+const biofilmContent6 = (
+  <>
+    {notebookEntry({
+      researchers: "Rhyan McLean and Sharujan Satheeswaran",
+      objective: "Trying an alternative dynamic biofilm growth method to use in place of the drip flow reactor in order to produce a dynamic biofilm to gain results.",
+      protocol: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4912112/",
+      protocolNotes: "Also used: https://link.springer.com/protocol/10.1007/978-1-4939-0467-9_1",
+      experimentalSteps: (
+        <>
+          <p>August 15, 2025</p>
+          {list([
+            "Inoculated a few colonies of gelE in BL21 into 5mL of LB with 5µL of Amp100",
+            "Put in the 37C shaker overnight"
+          ])}
+          {gap()}
+          <p>August 16, 2025</p>
+          {list([
+            "Pipetted 1mL of overnight culture into 100mL of fresh LB in a 250mL flask",
+            "Put back onto the 37C shaker",
+            "The first OD reading was measured after 1 hour 30 minutes, and then OD was measured at various time intervals as follows:"
+          ])}
+          <div className="overflow-x-auto">
+            <table className="min-w-full border border-gray-300 rounded-lg">
+              <thead className="bg-gray-50">
+                <tr>
+                  <th className="border border-gray-300 px-4 py-2 text-left font-semibold">Reading</th>
+                  <th className="border border-gray-300 px-4 py-2 text-left font-semibold">Time Elapsed</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">0.061</td>
+                  <td className="border border-gray-300 px-4 py-2">1 hour 30 minutes</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">0.099</td>
+                  <td className="border border-gray-300 px-4 py-2">2 hours</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">0.268</td>
+                  <td className="border border-gray-300 px-4 py-2">2 hours 40 minutes</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">0.404</td>
+                  <td className="border border-gray-300 px-4 py-2">3 hours</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">0.502</td>
+                  <td className="border border-gray-300 px-4 py-2">3 hours 10 minutes</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">0.574</td>
+                  <td className="border border-gray-300 px-4 py-2">3 hours 15 minutes</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">0.623</td>
+                  <td className="border border-gray-300 px-4 py-2">3 hours 18 minutes</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          {gap("10px")}
+          {formatList([
+            makeListObject("Calculated inoculation volumes using the formula: (volume × intended starting OD) / (current OD) = volume of cells to add"),
+            makeListObject("Prepared a 250 mL sterilized baffled flask: half-filled with sterilized glass beads, then added 100 mL sterile LB"),
+            makeListObject("Calculated volumes of cells were aliquoted into three Falcon tubes, centrifuged at 8000 rpm for 3 minutes"),
+            makeListObject("Supernatant was discarded, pellets resuspended in 3 mL 0.85% saline"),
+            makeListObject("Centrifuged again, supernatant discarded"),
+            makeListObject("For the glass beads flask, pellet resuspended in 3 mL saline and added to the flask"),
+            makeListObject("For the slides, pellets resuspended in 2 mL saline"),
+            makeListObject("Glass slides placed in a tray and brought to 37°C incubator; 2 mL of inoculum gently pipetted onto each slide and left to sit for 2 hours"),
+            makeListObject("Glass beads flask placed in 37°C incubator and shaken at 100 rpm"),
+            makeListObject("After slides dried, 25 mL LB added to the container and set to shake at 37°C, 100 rpm"),
+            makeListObject("Biofilm grown for 72 hours, replacing old LB with fresh media every ~24 hours"),
+            makeListObject("Biofilm harvested from slides by scraping into microfuge tubes using a sterile plastic scraper"),
+            makeListObject("Biofilm from glass beads harvested by pipetting off most media, adding beads with PBS into a Falcon tube, inverting to wash, and pipetting a sample into a microfuge tube")
+          ])}
+        </>
+      ),
+    })}
+  </>
+);
+
+const biofilmContent7 = (
+  <>
+    {notebookEntry({
+      researchers: "Rhyan McLean",
+      objective: "Test some of the properties of the grown glass slide  biofilms to obtain results for math and modelling ",
+      experimentalSteps: (
+        <>
+          {list([
+            "One of the biofilm slide samples was saved and put in the 37°C oven overnight to dry out",
+            "The dried biofilm was similar to the fresh biofilm, with a similar consistency, but could be scraped off and turned more orange instead of yellow",
+            "The biofilm was scraped off with a plastic scraper and added to a pre-weighed microfuge tube; the weight of the biofilm was 2.6 mg",
+            "The biofilm covered the length and width of the slide; the slide dimensions are 4.5 cm × 2 cm",
+            "The slide is 1 mm thick, so the biofilm can be estimated to be about 1/4 mm thick"
+          ])}
+        </>
+      ),
+      outcomes: "These parameters are a good starting point, however more biofilms must be grown for CFU count and hydrogel tests. "
+    })}
+  </>
+);
+
+const biofilmContent8 = (
+  <>
+    {notebookEntry({
+      researchers: "Sharujan Satheeswaran",
+      objective: "Creating biofilm to test the first hydrogel product on.",
+      protocol: "",
+      experimentalSteps: (
+        <>
+          <p>August 28, 2025</p>
+          {list([
+            "In a sterile test tube, inoculated 5 mL of LB media with 5 µL Amp100",
+            "Inoculated with a few colonies from the July plate of BL21 with gelE",
+            "This was put in the 37°C shaker overnight"
+          ])}
+          {gap()}
+          <p>August 29, 2025</p>
+          {list([
+            "1 mL of overnight culture was added to a sterile 250 mL flask with 100 mL of LB",
+            "This was set to shake at 220 rpm and 37°C",
+            "The OD readings were as follows:"
+          ])}
+          <div className="overflow-x-auto">
+            <table className="min-w-full border border-gray-300 rounded-lg">
+              <thead className="bg-gray-50">
+                <tr>
+                  <th className="border border-gray-300 px-4 py-2 text-left font-semibold">Time Elapsed</th>
+                  <th className="border border-gray-300 px-4 py-2 text-left font-semibold">OD</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">1 hour 30 minutes</td>
+                  <td className="border border-gray-300 px-4 py-2">0.055</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">2 hours 30 minutes</td>
+                  <td className="border border-gray-300 px-4 py-2">0.12</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">3 hours 30 minutes</td>
+                  <td className="border border-gray-300 px-4 py-2">0.363</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">4 hours</td>
+                  <td className="border border-gray-300 px-4 py-2">0.627</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          {list([
+            "Approximately 4mL of washed and spun down inoculum was transferred onto 4 slides in 1 square container",
+            "The slides were left to sit at 37C for 2 hours to fix the bacteria onto the slides",
+            "25mL of LB media was added to the container, and the container was put in the 37C incubator shaking at 100rpm overnight"
+          ])}
+          {gap()}
+          <p>August 30, 2025</p>
+          {list([
+            "After approximately 24 hours, 10mL of media was pipetted out and 10mL of fresh LB was added in."
+          ])}
+          {gap()}
+          <p>September 1, 2025</p>
+          {list([
+            "After approximately 48 hours, 10mL of media was pipetted out and 10mL of fresh LB was added in."
+          ])}
+          {gap()}
+          <p>September 2, 2025</p>
+          {list([
+            "After approximately 72 hours, the slides were harvested and used to test the hydrogel product on."
+          ])}
+          {gap("10px")}
+        </>
+      ),
+      outcomes: "This method is effective for cultivating biofilm for testing the solution."
+    })}
+  </>
+);
+
+const biofilmContent9 = (
+  <>
+    {notebookEntry({
+      researchers: "Douglas Moulton, Moby Hall, Rhyan McLean, and Mahnoor Butt",
+      objective: "The purpose of this experiment is to harvest the grown biofilm, and test the phage-injected hydrogel on it. Plating will be done before and after phage exposure to determine if the phages inhibit biofilm growth.",
+      protocol: "https://bio.libretexts.org/Bookshelves/Microbiology/Microbiology_Laboratory_Manual_(Hartline)/01%3A_Labs/1.15%3A_Determination_of_Bacterial_Numbers",
+      experimentalSteps: (
+        <>
+          <p>September 4, 2025</p>
+          <strong>Harvesting the Biofilm</strong>
+          {list([
+          "Stopped the shaker and extracted the container with the biofilm filled slides",
+          "Two slides were removed to harvest to get an initial (pre phage) CFU count",
+          "Two slides were removed for testing the hydrogel on"
+          ])}
+          {gap("10px")}
+          <strong>Testing the Hydrogel</strong>
+          {list([
+          "On the hydrogel container, two sites were marked with a sharpie as phage injection sites",
+          "A syringe had been pre sterilized with diluted bleach, DI water, and autoclaving",
+          "The syringe was used to inject 100µL aliquots of T7 phage into each of the injection sites",
+          "These phages had been previously aliquoted from the 1mL stocks in the 4C fridge using a P1000 pipette and sterile tips",
+          "Using sterilized tweezers, one slide was taken out and placed directly onto the injection sites. Slides were flipped upside down so that the side containing the biofilm faced the hydrogel",
+          "This was placed in the 4C fridge overnight as phages should react right away and 4C should preserve the phages",
+          "We also attempted to visualize the slides under a microscope, but our microscope does not have the power to visualize it. So instead, only initial and final CFU counts will be performed, one on fresh biofilm and one after a day of exposure"
+          ])}
+          {gap("10px")}
+          <strong>CFU Assay</strong>
+          {list([
+          "8 LB Amp100 plates were prepared",
+          "4 dilutions were prepared of the initial bacterial biofilm: 10⁻², 10⁻⁴, 10⁻⁶, and 10⁻⁸",
+          "Dilution of 10⁻² was made by aliquoting 10µL of the original biofilm and adding 990µL of molecular water",
+          "Subsequent dilutions were made by taking 10µL of the previous dilution and adding 990µL of water",
+          "100µL of each dilution was plated on a plate and the spread plate method was used",
+          "Once plates were dry, they were inverted and incubated at 37C",
+          "The other 4 plates were saved for tomorrow"
+          ])}
+          <div className="flex flex-row items-center justify-center gap-4">
+            <div className="flex flex-col items-center">
+              <img
+                src="https://static.igem.wiki/teams/5572/public/wikiassets/labnotebookecoli/biofilm1.webp"
+                alt="Photo 1"
+                className="w-50 h-auto rounded-lg shadow-md"
+              />
+            </div>
+          </div>
+          {gap()}
+          <p>September 5, 2025</p>
+          <p>For the after phage exposure CFU assay, the same protocol was followed, taking sample from the bacterial culture surrounding the hydrogel</p>
+          <p>The same dilutions were prepared and plated onto 100mg/mL Ampicillin LB Agar plates, and incubated at 37C</p>
+          <p>Pre Phage Exposure Plates After 24 Hours:</p>
+          <div className="flex flex-row items-center justify-center gap-4">
+            <div className="flex flex-col items-center">
+              <img
+                src="https://static.igem.wiki/teams/5572/public/wikiassets/labnotebookecoli/biofilm2compressed.webp"
+                alt="Photo 2"
+                className="w-50 h-auto rounded-lg shadow-md"
+              />
+            </div>
+          </div>
+          <p>Pre Phage Exposure Plates After Approximately 44 Hours:</p>
+          <div className="flex flex-row items-center justify-center gap-4">
+            <div className="flex flex-col items-center">
+              <img
+                src="https://static.igem.wiki/teams/5572/public/wikiassets/labnotebookecoli/biofilm3.webp"
+                alt="Photo 3"
+                className="w-50 h-auto rounded-lg shadow-md"
+              />
+            </div>
+          </div>
+          <strong>Post Phage Exposure Plates After Approximately 44 Hours:</strong>
+          <div className="flex flex-row items-center justify-center gap-4">
+            <div className="flex flex-col items-center">
+              <img
+                src="https://static.igem.wiki/teams/5572/public/wikiassets/labnotebookecoli/biofilm4.webp"
+                alt="Photo 4"
+                className="w-50 h-auto rounded-lg shadow-md"
+              />
+            </div>
+          </div>
+          {gap("10px")}
+        </>
+      ),
+      outcomes: "Pre phage exposure biofilm growth showed great numbers of bacteria, they were too numerous to obtain a count. However, the plates post phage exposure did not show much inhibition, only one plate appeared to have a decreased bacteria count. This experiment should be repeated with different phages and phage mixtures."
+    })}
+  </>
+);
+
+const biofilmContent10 = (
+  <>
+    {notebookEntry({
+      researchers: "Rhyan McLean",
+      objective: "To produce more biofilm to be able to test more hydrogel systems.",
+      experimentalSteps: (
+        <>
+          <p>September 6, 2025</p>
+          <strong>Making LB</strong>
+          {list([
+          "Dissolved 20g of LB broth mix in 1L of DI water",
+          "Aliquoted 200mL into 5 200mL bottles",
+          "Autoclaved with 30 minutes sterilization"
+          ])}
+          <strong>Inoculation</strong>
+          {list([
+          "Pipetted 5mL of fresh sterile LB into an autoclaved test tube",
+          "Pipetted 5µL of Amp100 into the test tube",
+          "Using a plastic inoculating stick, swabbed several colonies of gelE19 BL21 from the July 31st plate and inoculated in the broth",
+          "Set in the shaking incubator overnight at 37C and 230rpm"
+          ])}
+          {gap()}
+          <p>September 7, 2025</p>
+          {list([
+          "Pipetted 100mL LB media into a sterile flask",
+          "Added 1mL of overnight culture",
+          "Added to the incubator at 37C and 220rpm",
+          "Grew for approximately 4 hours, measuring OD periodically"
+          ])}
+          <p>The bacteria did not grow, even after adding an additional 1mL of starting culture to the flask. The OD values were extremely low and unchanging even after several hours.</p>
+          {gap("10px")}
+        </>
+      ),
+      outcomes: "There have been a few instances lately where overnight inoculations have had to be redone, so perhaps the plate of BL21 is becoming old and needs to be restreaked from the freezer stock. "
+    })}
+  </>
+);
+
+const biofilmContent11 = (
+  <>
+    {notebookEntry({
+      researchers: "Rhyan McLean, Lauren Bryant, Moby Hall, and Jeremy Siu",
+      objective: "To make a fresh plate of E.coli to create new biofilm with as the last plate was not growing anymore.",
+      experimentalSteps: (
+        <>
+          <strong>Preparation of Plates</strong>
+          <p>September 9, 2025</p>
+          {list([
+          "Melted a 200mL bottle of premade LB Agar in the autoclave for 13 minutes",
+          "When it was cooled, 200µL of Amp100 was added to the bottle",
+          "The bottle was inverted to mix, and 8 plates were made (two were messed up), but about 20mL was aliquoted to each plate",
+          "When these were dried and solidified, they were inverted and put in the 4C fridge"
+          ])}
+          <strong>Streaking Out Bacteria</strong>
+          {list([
+          "Using one of the fresh Amp100 LB plates, the BL21 with gelE19 freezer stock was streaked out using the streak method",
+          "The plate was incubated in the 37C overnight"
+          ])}
+          {gap()}
+          <p>September 11, 2025</p>
+          {list([
+          "In a sterile test tube, 5mL of the LB and 5µL of Amp100 were pipetted",
+          "A few colonies of the fresh BL21 plate were added to the tube and was set in the 37C incubator shaking overnight at 200rpm"
+          ])}
+          {gap()}
+          <p>September 12, 2025</p>
+          <strong>Growth of Secondary Culture</strong>
+          {list([
+          "1mL of the overnight culture was added to 100mL LB in a sterile flask",
+          "This was grown in the shaking incubator for 2 hours",
+          "After 2 hours, the OD was only 0.01. After this, 2 more mL of overnight culture was added and was put in the incubator for 40 mins",
+          "After this, the OD was only 0.029. After another 52 minutes, the OD was 0.059. This growth was scrapped"
+          ])}
+          <strong>Inoculating a New Culture</strong>
+          {list([
+            "In a fresh tube, 5mL of LB, 5µL of Amp100, and a few colonies off the fresh plate were added and put in the 37C overnight at 200 rpm."
+          ])}
+          {gap()}
+          <p>September 13, 2025</p>
+          <strong>Growth of Culture</strong>
+          {list([
+            "In a fresh sterile flask, 100mL of LB was added along with 2mls of overnight culture, and put in the shaking incubator at 220rpm and 37C.",
+            "The OD readings were recorded as follows:"
+          ])}
+          <div className="overflow-x-auto">
+            <table className="min-w-full border border-gray-300 rounded-lg">
+              <thead className="bg-gray-50">
+                <tr>
+                  <th className="border border-gray-300 px-4 py-2 text-left font-semibold">Time Elapsed</th>
+                  <th className="border border-gray-300 px-4 py-2 text-left font-semibold">OD</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">1 hour 30 minutes</td>
+                  <td className="border border-gray-300 px-4 py-2">0.064</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">2 hours</td>
+                  <td className="border border-gray-300 px-4 py-2">0.134</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">2 hours 20 minutes</td>
+                  <td className="border border-gray-300 px-4 py-2">0.221</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">2 hours 40 minutes</td>
+                  <td className="border border-gray-300 px-4 py-2">0.580</td>
+                </tr>
+                <tr>
+                  <td className="border border-gray-300 px-4 py-2">3 hours</td>
+                  <td className="border border-gray-300 px-4 py-2">0.639</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          {gap("10px")}
+          <strong>Making Plates</strong>
+          {list([
+          "200mL of premade LB agar was melted in the instapot for 14 minutes",
+          "200µL of Amp100 stock was added and the bottle was inverted",
+          "Plates were poured, approximately 20mL per plate",
+          "8 plates were made, 2 were messed up"
+          ])}
+          <strong>Fixing Bacteria to the Slides</strong>
+          {list([
+          "After the intended OD was reached, the math was calculated for inoculation of each slide. Formula is (volume)(intended starting OD)/(current OD)=volume of cells to add",
+          "(25mL)(0.1)/(0.639)=3.91mL per slide",
+          "These volumes were added to three falcon tubes, and spun down at 8000rpm for 3 minutes",
+          "Supernatant was discarded. The pellet was resuspended in 3mL 0.85% saline. This was spun down again, and supernatant was discarded",
+          "The tubes for the slides were resuspended in 2mL saline",
+          "The glass slides were put in a tray and brought to the 37C incubator. The 2mL of inoculum were gently pipetted onto the slides, and left to sit for 2 hours to fix the bacteria onto the slides",
+          "Once the bacteria had fixed to the slides, they were ready to be setup",
+          "2 slides were put into two containers for a total of 4 slides",
+          "20mLs LB media were added to each container and it was added to the 37C incubator to shake at 100rpm"
+          ])}
+          {gap()}
+          <p>September 14, 2025</p>
+          {list([
+            "After 24 hours, approximately 10mLs of media were taken out of each container, and 10 mL of fresh LB was added."
+          ])}
+          {gap()}
+          <p>September 15, 2025</p>
+          {list([
+            "After 48 hours, approximately 5mL of media were taken out of each container, and 10mL of fresh LB was added."
+          ])}
+          {gap()}
+          <p>September 16, 2025</p>
+          {list([
+            "After apprixmately 72 hours, the slides were harvested and used to test on the biofilm."
+          ])}
+          {gap("10px")}
+        </>
+      ),
+      outcomes: "One of the containers of slides turned out yellow, and the media was opaque due to E.coli density. This was what the biofilm was expected to look like. The other container of slides had media that appeared orange. This is likely contaminated, and this container of slides was discarded."
+    })}
+  </>
+);
+
+const biofilmContent12 = (
+  <>
+    {notebookEntry({
+      researchers: "Olivera Gojsevic, Emily Leung, Moby Hall, Alex D’Souza, Rhyan McLean",
+      objective: "To test the hydrogel solution with different types of phages to see if it is more effective at combatting the biofilm formed. This time, we will test one type of phage on one half (lambdavir), and a mixture of three phages, T7, T4, and lambdavir on the other half.",
+      protocol: "https://bio.libretexts.org/Bookshelves/Microbiology/Microbiology_Laboratory_Manual_(Hartline)/01%3A_Labs/1.14%3A_Acid-Fast_Stain",
+      experimentalSteps: (
+        <>
+          <p>September 16, 2025</p>
+          <strong>Preparing the Phages for Injection</strong>
+          {list([
+          "Using a P1000 pipette, 100µL of lambdavir phage was aliquoted into a microfuge tube",
+          "Using a P1000 pipette, 100µL of T4, T7, and lambdavir phages were aliquoted into a microfuge tube",
+          "These were placed back at 4C until use"
+          ])}
+          <strong>Harvesting the Biofilm</strong>
+          {list([
+          "Stopped the shaker and extracted the container with the biofilm filled slides",
+          "One slide was removed to harvest to get an initial (pre phage) CFU count",
+          "Two slides were removed for testing the hydrogel on",
+          "Sterilized tweezers were used to handle biofilm slides"
+          ])}
+          <strong>Testing the Hydrogel</strong>
+          {list([
+          "On the hydrogel container, two sites were marked with a sharpie as phage injection sites",
+          "A syringe had been pre sterilized with diluted bleach, DI water, and autoclaving",
+          "The syringe was first used to inject 100µL of the lambdavir phage into the hydrogel",
+          "Next, the syringe was used to inject 100µL out of the 300µL phage mixture",
+          "These phages had been previously aliquoted from the 1mL stocks in the 4C fridge using a P1000 pipette and sterile tips",
+          "Using sterilized tweezers, one slide was taken out and placed directly onto the injection sites. Slides were flipped upside down so that the side containing the biofilm faced the hydrogel",
+          "This was placed in the 4C fridge overnight as phages should react right away and 4C should preserve the phages"
+          ])}
+          <strong>CFU Assay</strong>
+          {list([
+          "Assay was done using previously prepared Amp100 LB plates",
+          "4 dilutions were prepared of the initial bacterial biofilm: 10^-2, 10^-4, 10^-6, and 10^-8",
+          "Dilution of 10^-2 was made by aliquoting 10µL of the original biofilm and adding 990µL of molecular water",
+          "Subsequent dilutions were made by taking 10µL of the previous dilution and adding 990µL of water",
+          "100µL of each dilution was plated on a plate and the spread plate method was used",
+          "Once plates were dry, they were inverted and put in the 37C incubator"
+          ])}
+          {gap()}
+          <p>September 17, 2025</p>
+          {list([
+          "The same protocol was followed, making two sets of dilutions: one for lambdavir and one for the lambdavir mixture",
+          "The same dilutions were prepared and plated onto 100µg/mL Amp100 LB plates, and incubated at 37C overnight"
+          ])}
+          {gap("10px")}
+        </>
+      ),
+      outcomes: "No bacteria grew on the CFU plates that were post phage exposure, however nothing grew on the original plates prior to phage exposure either. This is most likely an error in plate preparation, or perhaps the metal spreader was too hot when plating the bacterial biofilm dilutions. This test should be repeated."
+    })}
+  </>
+);
+
+const biofilmContent13 = (
+  <>
+    {notebookEntry({
+      researchers: "Aadila Zakir Hussain, Moby Hall, Alex D’Souza, Rhyan McLean",
+      objective: "To create another biofilm for additional testing of the hydrogel product, to replicate the previous experiment.",
+      experimentalSteps: (
+        <>
+          <p>September 26, 2025</p>
+          {list([
+          "In a sterile test tube, 5mL of the LB and 5µL of Amp100 were pipetted",
+          "A few colonies of the September BL21 plate were added to the tube and set in the 37C incubator shaking overnight at 200rpm"
+          ])}
+          {gap()}
+          <p>September 27, 2025</p>
+          <strong>Growth of Secondary Culture</strong>
+          {list([
+          "2mL of the overnight culture was added to 100mL LB in a sterile flask",
+          "This was grown in the shaking incubator for 2 hours",
+          "The OD was continually monitored until it reached a final OD of 0.597"
+          ])}
+          <strong>Preparing a New Biofilm</strong>
+          {list([
+          "After the OD was reached, cells were aliquoted to reach a final starting OD of 0.1",
+          "Cells were centrifuged and washed and resuspended in 0.9% saline solution",
+          "Cells were pipetted onto the glass slides and fixed onto the slides by an hour of incubation at 37, and then by holding the tray far above an open flame until fixed",
+          "After the cells were fixed, 25mL of LB was pipetted into a plastic container and the slides were placed inside",
+          "The container was incubated at 37C and 100rpm"
+          ])}
+          {gap()}
+          <p>September 28, 2025</p>
+          {list([
+          "After 24 hours, approximately 5mL of LB was removed and 10mL of fresh LB was added to the container."
+          ])}
+          {gap()}
+          <p>September 29, 2025</p>
+          {list([
+          "After 48 hours, approximately 5mL of LB was removed and 10mL of fresh LB was added."
+          ])}
+          {gap()}
+          <p>September 30, 2025</p>
+          {list([
+          "After 72 hours of biofilm growth, the slides were harvested and used for testing."
+          ])}
+          {gap("10px")}
+        </>
+      ),
+      outcomes: "Yellow opaque biofilms were created on the slides, looking similar to previous trails."
+    })}
+  </>
+);
+
+const biofilmContent14 = (
+  <>
+    {notebookEntry({
+      researchers: "Rhyan McLean and Alex D'Souza",
+      objective: "To replicate the previous phage test on the hydrogel to observe degradation of the biofilm.",
+      protocol: "https://bio.libretexts.org/Bookshelves/Microbiology/Microbiology_Laboratory_Manual_(Hartline)/01%3A_Labs/1.15%3A_Determination_of_Bacterial_Numbers",
+      experimentalSteps: (
+        <>
+          <p>September 30, 2025</p>
+          <strong>Preparation of Phages for Injection and Preparation of Syringe</strong>
+          {list([
+          "Prior to use the syringe was sterilized in 0.1% bleach solution for 20 minutes, then rinsed with DI water",
+          "After that it was autoclaved with 30 minute sterilization",
+          "Using a P1000 pipette, 100µL of lambdavir phage was aliquoted into a microfuge tube",
+          "Using a P1000 pipette, 100µL of each T4, T7, and lambdavir phages were aliquoted into a microfuge tube (for a total of 300µL)",
+          "These were stored at 4C until use"
+          ])}
+          <strong>Harvest of the Biofilm</strong>
+          {list([
+          "Stopped the shaker and extracted the container with the biofilm filled slides",
+          "A sample was taken to get initial (pre phage) CFU count",
+          "Two slides were removed for testing the hydrogel on",
+          "Sterilized tweezers were used to handle biofilm slides"
+          ])}
+          <strong>Testing of the Hydrogel System</strong>
+          {list([
+          "On the hydrogel container, two sites were marked with a sharpie as phage injection sites",
+          "The syringe was first used to inject 100µL of the lambdavir phage into the hydrogel. Then, 100µL of the phage mixture was injected into the other site",
+          "Phages are slowly injected beneath the surface of the hydrogel to disperse throughout the hydrogel",
+          "Using sterilized tweezers, one slide was taken out and placed directly onto the injection sites. Slides were flipped upside down so that the side containing the biofilm faced the hydrogel",
+          "This was placed in the 4C fridge overnight as phages should react right away and 4C should preserve the phages"
+          ])}
+          <strong>CFU Assay</strong>
+          {list([
+          "Assay was done using freshly prepared Amp100 plates",
+          "4 dilutions were prepared of the initial bacterial biofilm, 10-2, 10-4, 10-6, and 10-8",
+          "Dilution of 10-2 was taken by aliquoting 10µL of the original biofilm and adding 990µL of DI water",
+          "Subsequent dilutions were made by taking 10µL of the previous dilution and adding 990µL of water",
+          "100µL of each dilution was plated on a plate and the spread plate method was used",
+          "Once plates were dry they were inverted and put to incubate in the 37C incubator"
+          ])}
+          {gap()}
+          <p>October 1, 2025</p>
+          {list([
+          "The same protocol was followed to do a CFU assay post phage exposure, making two sets of dilutions, one for lambdavir and one for the lambdavir mixture",
+          "The same dilutions were prepared and plated onto 100mg/mL Amp100 LB plates, and incubated at 37C overnight",
+          "Small holes were seen in the hydrogel around the phage injection site",
+          "The phage liquid had disappeared in the injection site",
+          "The biofilm on the slide that had been in contact with the phage was gone, the only biofilm left was on top of the slide at the end of the slide (the end that had not been exposed to phages)"
+          ])}
+          <p>Here is an image of the degraded biofilm, towards the top of the image shows some leftover biofilm in the left corner, while the bottom the biofilm near the phage injection site shows no biofilm.</p>
+          <div className="flex flex-row items-center justify-center gap-4">
+            <div className="flex flex-col items-center">
+              <img
+                src="https://static.igem.wiki/teams/5572/public/wikiassets/labnotebookecoli/biofilm5compressed.webp"
+                alt="Photo 5"
+                className="w-50 h-auto rounded-lg shadow-md"
+              />
+            </div>
+          </div>
+          <p>This image shows the small holes that are present in the hydrogel after exposure to phages. Holes look like tiny pinpricks.</p>
+          <div className="flex flex-row items-center justify-center gap-4">
+            <div className="flex flex-col items-center">
+              <img
+                src="https://static.igem.wiki/teams/5572/public/wikiassets/labnotebookecoli/biofilm6compressed.webp"
+                alt="Photo 6"
+                className="w-50 h-auto rounded-lg shadow-md"
+              />
+            </div>
+          </div>
+          {gap()}
+          <p>October 2, 2025</p>
+          <p>The plates were followed up on, however no growth was seen on any of the sets of plates.</p>
+          {gap()}
+          <p>October 3, 2025</p>
+          <p>The plates were checked in on again, and some growth was seen on the lambdavir plates, but no growth was seen on the phage mixture plates. </p>
+          <div className="flex flex-row items-center justify-center gap-4">
+            <div className="flex flex-col items-center">
+              <img
+                src="https://static.igem.wiki/teams/5572/public/wikiassets/labnotebookecoli/biofilm7compressed.webp"
+                alt="Photo 7"
+                className="w-50 h-auto rounded-lg shadow-md"
+              />
+            </div>
+          </div>
+          <div className="flex flex-row items-center justify-center gap-4">
+            <div className="flex flex-col items-center">
+              <img
+                src="https://static.igem.wiki/teams/5572/public/wikiassets/labnotebookecoli/biofilm8compressed.webp"
+                alt="Photo 8"
+                className="w-50 h-auto rounded-lg shadow-md"
+              />
+            </div>
+          </div>
+          {gap("10px")}
+        </>
+      ),
+      outcomes: "Evidence of degradation is present (holes in hydrogel, reduced biofilm amount, phage mixture gone even when inspecting the phage site with a needle tip. However, it is unsure why colonies of E.coli are not appearing on the original plates pre exposure to biofilm. The plates used for the pre phage CFU assay were from last assay, so the plate preparation may have been incorrect. The plates used for the post phage exposure were fresh. This assay suggests that phages are working to degrade biofilms, and that a phage cocktail is more effective than a singular type of phage. Additionally, the gelE in biofilms appears to degrade the gelatin in the hydrogel to some extent (tiny holes)."
+    })}
+  </>
+);
+
+
   // 👇 Put all 6 pages in an array
   const pages = [
     // Home page
@@ -2629,19 +3816,19 @@ const plasmidAmpContent16 = (
       imageSvg={<PetriDish4 />}
       items={[
         {
-          title: "Sample Item 2",
-          date: "9.2",
-          content: phagePrepContent1,
+          title: "Gibson Assembly and Transformation",
+          date: "July 16-17, 2025",
+          content: gibsonContent1,
         },
         {
-          title: "Sample Item 3",
-          date: "9.3",
-          content: phagePrepContent1,
+          title: "Confirmation PCR of Transformation",
+          date: "July 23, 2025",
+          content: gibsonContent2,
         },
         {
-          title: "Sample Item 4",
-          date: "9.3",
-          content: phagePrepContent1,
+          title: "Transformation into BL21",
+          date: "July 25-29, 2025",
+          content: gibsonContent3,
         },
       ]}
       onBack={() => setPageIndex(0)}
@@ -2653,19 +3840,74 @@ const plasmidAmpContent16 = (
       imageSvg={<PetriDish5 />}
       items={[
         {
-          title: "Sample Item 2",
-          date: "9.2",
-          content: phagePrepContent1,
+          title: "TEsting of Growth Conditions for E.coli Biofilm",
+          date: "July 2, 2025",
+          content: biofilmContent1,
         },
         {
-          title: "Sample Item 3",
-          date: "9.3",
-          content: phagePrepContent1,
+          title: "Testing Growth Conditions Room Temp",
+          date: "July 20, 2025",
+          content: biofilmContent2,
         },
         {
-          title: "Sample Item 4",
-          date: "9.3",
-          content: phagePrepContent1,
+          title: "Inoculation of the Drip Flow Reactor - Attempt 1",
+          date: "August 2-3, 2025",
+          content: biofilmContent3,
+        },
+        {
+          title: "Inoculation of the Drip Flow Reactor - Attempt 2",
+          date: "August 9-11, 2025",
+          content: biofilmContent4,
+        },
+        {
+          title: "Inoculation of gelE E.coli",
+          date: "August 13-14, 2025",
+          content: biofilmContent5,
+        },
+        {
+          title: "Alternative Growth of Biofilm",
+          date: "August 15-19, 2025",
+          content: biofilmContent6,
+        },
+        {
+          title: "Assessing Biofilm",
+          date: "August 19, 2025",
+          content: biofilmContent7,
+        },
+        {
+          title: "Continued Growth of Biofilm",
+          date: "August 28-September 2, 2025",
+          content: biofilmContent8,
+        },
+        {
+          title: "Quantification of Biofilm Cells",
+          date: "September 4-6, 2025",
+          content: biofilmContent9,
+        },
+        {
+          title: "More Biofilm Growth",
+          date: "September 6-10, 2025",
+          content: biofilmContent10,
+        },
+        {
+          title: "Preparation of Fresh E.coli",
+          date: "September 9-16, 2025",
+          content: biofilmContent11,
+        },
+        {
+          title: "Testing of the Biofilm",
+          date: "September 16-19, 2025",
+          content: biofilmContent12,
+        },
+        {
+          title: "Continued Growth of Biofilm",
+          date: "September 26-30, 2025",
+          content: biofilmContent13,
+        },
+        {
+          title: "Testing of Biofilm",
+          date: "September 30-October 3, 2025",
+          content: biofilmContent14,
         },
       ]}
       onBack={() => setPageIndex(0)}
