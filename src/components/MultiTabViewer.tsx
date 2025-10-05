@@ -3,7 +3,7 @@ import React, { useState } from "react";
 type TabData = {
   title: string;
   date: string;
-  content: string;
+  content: JSX.Element;
 };
 
 type MultiTabViewerProps = {
@@ -78,7 +78,7 @@ export const MultiTabViewer: React.FC<MultiTabViewerProps> = ({ tabs }) => {
                   idx === activeIndex ? "text-black" : "text-white"
                 }`}
               >
-                {/* {tab.title} */}
+                {/* {_tab.title} */} {/* remove/add this line to hide/show the title on tabs */}
               </button>
             );
           })}
@@ -101,7 +101,10 @@ export const MultiTabViewer: React.FC<MultiTabViewerProps> = ({ tabs }) => {
           </button>
 
           <div className="text-black mb-4">
-            <div className="font-bold mb-2">{tabs[activeIndex].date}</div>
+            <div className="flex justify-between items-center mb-2">
+              <div className="font-bold text-lg">{tabs[activeIndex].title}</div>
+              <div className="text-base text-gray-600">{tabs[activeIndex].date}</div>
+            </div>
             <div>{tabs[activeIndex].content}</div>
           </div>
         </div>
