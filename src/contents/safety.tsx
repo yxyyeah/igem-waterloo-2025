@@ -50,7 +50,7 @@ const sections = [
         <Line />
         <p>
           <li>
-            All phages chosen for this experiment were whitelisted *E.coli*
+            All phages chosen for this experiment were whitelisted *E. coli*
             phages.
           </li>
           <li>
@@ -68,15 +68,15 @@ const sections = [
         <p>
           <li>
             We chose commonly used, BSL-1, whitelisted, non-pathogenic organisms
-            E. coli BL21 and DH5α to work within our lab space.
+            <em>E. coli</em> BL21 and DH5α to work within our lab space.
           </li>
           <li>
-            As the solution is based on the pathogenic E. faecalis, gelE was
-            expressed as a proof of concept in E. coli first.
+            As the solution is based on the pathogenic <em>E. faecalis</em>,
+            gelE was expressed as a proof of concept in <em>E. coli</em> first.
           </li>
           <li>
             BSL-2 spaces were identified and plans were made in case work with
-            E. faecalis was executed.
+            <em>E. faecalis</em> was executed.
           </li>
         </p>
         <h5>Working with Chemical Solutions</h5>

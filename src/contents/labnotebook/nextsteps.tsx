@@ -18,7 +18,9 @@ export function NextSteps() {
       <div className="nextsteps-container">
         {gap("80px")}
         <h1>Next Steps</h1>
-        <p>Biofilm Growth with E. faecalis strain OG1RF</p>
+        <p>
+          Biofilm Growth with <em>E. faecalis</em> strain OG1RF
+        </p>
         {gap()}
         {initiation}
         {gap()}
@@ -336,10 +338,10 @@ const initiation = (
     <br />
     <p>
       <em>
-        Growth of an E. faecalis biofilm on a polystyrene 96-well microtiter
-        plate with the use of nutrient rich medium can result in mature biofilms
-        after 72 h. Assays for biofilms can follow the initial attachment stage
-        of biofilm formation.
+        Growth of an <em>E. faecalis</em> biofilm on a polystyrene 96-well
+        microtiter plate with the use of nutrient rich medium can result in
+        mature biofilms after 72 h. Assays for biofilms can follow the initial
+        attachment stage of biofilm formation.
       </em>
     </p>
     <br />

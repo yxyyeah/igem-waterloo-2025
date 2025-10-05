@@ -48,7 +48,7 @@ export const a = (
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
           2
         </sup>
-        . Prescence of a UTI can shift pH above 7, but can also decrease pH
+        . Presence of a UTI can shift pH above 7, but can also decrease pH
         depending on the type of bacteria. This brought up the concern that
         insignificant changes in pH may not activate our hydrogel’s
         phage-release system, and that a more specific target would need to be
@@ -60,8 +60,8 @@ export const a = (
       <p id="215a162d-0296-8045-ad31-ca3d34ff05c7" className="">
         Our novel drug-release mechanism for our gelatin-based hydrogel, gelMA,
         relies on the production of gelatinase (gelE) by <em>E. faecalis</em>, a
-        common uropathogenic bacterium. In fact, E. faecalis is one of the top 3
-        most common organisms in CAUTIs at the species-specific level
+        common uropathogenic bacterium. In fact, <em>E. faecalis</em> is one of
+        the top 3 most common organisms in CAUTIs at the species-specific level
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
           3
@@ -111,13 +111,14 @@ export const b = (
         .
       </p>
       <p id="216a162d-0296-80a6-9b78-d8cce8496d37" className="">
+        <br />
         <strong>Simulating this Microbial Environment: </strong>
       </p>
       <p id="276a162d-0296-8083-bef3-cfda56d59968" className="">
-        E. <em>faecalis</em> biofilm occurs in four stages: attachment,
+        <em>E. faecalis</em> biofilm occurs in four stages: attachment,
         microcolony formation, biofilm formation, and dispersal. The attachment
-        of E. <em>faecalis</em> is mediated through adhesins, proteases, and
-        glycolipids. Ahedsins are enterococcal surface proteins that allow for
+        of <em>E. faecalis</em> is mediated through adhesins, proteases, and
+        glycolipids. Adhesins are enterococcal surface proteins that allow for
         interaction with host cell surface receptors, membranes, or ECM
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
@@ -138,9 +139,7 @@ export const b = (
         </sup>
         . Two specific parameters that were monitored to mimic the bladder
         environment are shearing and continuous media replacement. When forming
-        biofilms, E.
-        <em>faecalis</em>
-        bacteria are subjected to shearing
+        biofilms, <em>E. faecalis</em> bacteria are subjected to shearing
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
           8
@@ -165,6 +164,7 @@ export const b = (
       </p>
       <p id="216a162d-0296-8028-9fd4-c7d7d9cd1b08" className=""></p>
       <p id="216a162d-0296-801a-9c90-fe2ece5eed53" className="">
+        <br />
         <strong>GelE Expression Test Systems:</strong>
       </p>
       <p id="276a162d-0296-80c7-9623-dfb2e2476c0d" className="">
@@ -187,66 +187,53 @@ export const b = (
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
           4
         </sup>
-        . Therefore, during a urinary tract infection, when a buildup of
-        E.faecalis occurs, gelE is automatically produced and released
+        . Therefore, during a urinary tract infection, when a buildup of{" "}
+        <em>E. faecalis</em>occurs, gelE is automatically produced and released
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          1
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          0
+          10
         </sup>
         .
       </p>
       <p id="21da162d-0296-8011-a5a3-e10297f81392" className="">
         To imitate this system in our lab, we are carrying out two phases of
-        gelE expression, first in engineered E.<em>coli</em>, and then in E.
-        <em>faecalis.</em> As E.<em>faecalis </em>is a level two organism and
-        requires special permission and facilities, we will be mimicking GelE
-        expression in E.<em>coli</em> first. The E.<em>coli</em> expression
+        gelE expression, first in engineered<em>E. coli</em>, and then in{" "}
+        <em>E. faecalis.</em> As <em>E. faecalis </em>is a level two organism
+        and requires special permission and facilities, we will be mimicking
+        GelE expression in<em>E. coli</em> first. The<em>E. coli</em> expression
         system genetically engineers the GelE gene into BL21 to express the
         protein.
       </p>
       <p id="276a162d-0296-8086-a297-ce47171f5639" className=""></p>
       <p id="21da162d-0296-80b1-9e1e-deb5c7ae85f0" className="">
-        <strong>Escherichia coli Proof of Concept: </strong>
+        <br />
+        <strong>
+          <em>Escherichia coli</em> Proof of Concept:{" "}
+        </strong>
       </p>
       <p id="21da162d-0296-80bb-b3cd-eba6c872a4f8" className="">
-        To perform our solution at a BSL level 1 scale, the DH5α strain of
-        E.coli was genetically engineered to include gelE. This is tested in
-        three plasmids, pATEXP2, pATEXP4, and pUC19.
+        To perform our solution at a BSL level 1 scale, the DH5α strain of E.
+        coli was genetically engineered to include gelE. This is tested in three
+        plasmids, pATEXP2, pATEXP4, and pUC19.
       </p>
       <p id="21da162d-0296-80a6-9232-d811789ed542" className="">
         pUC19 is a commonly used cloning vector designed for protein expression
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          1
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          1
+          11
         </sup>
         . It is a high-copy number plasmid, with a constitutive promoter system
         (lac system)
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          1
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          1
+          11
         </sup>
         . The constitutive promoter was incorporated to mimic how gelE is
-        automatically released in E.<em>faecalis </em>when there is a high
+        automatically released in <em>E. faecalis</em> when there is a high
         microbial population
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          1
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          0
+          10
         </sup>
         .
       </p>
@@ -258,7 +245,7 @@ export const b = (
         produce ideal amounts of gelE.
       </p>
       <p id="266a162d-0296-80c5-9a90-d8c5afc83985" className="">
-        The constructs were designed by replacing the MCS in PUC19 and pATEXP4,
+        The constructs were designed by replacing the MCS in pUC19 and pATEXP4,
         and the GFP gene and MCS in pATEXP2.
       </p>
       <p id="266a162d-0296-802b-92b8-c21575eab472" className="">
@@ -274,7 +261,7 @@ export const b = (
       </p>
       <div className="indented">
         <p id="266a162d-0296-80a9-9bd9-eb9f8518bc9d" className="">
-          PUC19:
+          pUC19:
         </p>
         <div className="indented">
           <p id="266a162d-0296-8007-a02b-e459557cf75a" className="">
@@ -355,7 +342,7 @@ export const b = (
       <p />
       <p id="21da162d-0296-80e2-a69f-e9f3705a99f0" className="">
         The GelE fragment was introduced into these systems through Gibson
-        Assembly, and transformed into the DH5α strain of E.coli, which is
+        Assembly, and transformed into the DH5α strain of E. coli, which is
         optimal for cloning. To ensure that protein will be expressed
         adequately, once the plasmids have been cloned they will be transformed
         into BL21. BL21 is ideal for protein expression.
@@ -385,37 +372,26 @@ export const c = (
         in gelatin with methacryloyl groups found in methacrylate anhydride (MA)
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          1
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
+          12
         </sup>
         . This replacement allows the gelMA polymer to be photo-crosslinked,
         producing a hydrogel
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          1
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
+          12
         </sup>
         . Despite the alteration of side groups, gelE can still theoretically
         degrade gelMA, as it prefers cleavage sites where Leu, Phe, Tyr, or Ala
         exist
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          1
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          3
+          13
         </sup>
         . Further, semi-synthetic hydrogels have many tunable properties which
         allow us to optimize the hydrogel characteristics for our applications.
       </p>
-      <p id="216a162d-0296-8039-a7b8-fbbf6b318118" className="">
+      <p id="216a162d-0296-8039-a7b8-fbbf6b318118">
+        <br />
         <strong>Design Considerations:</strong>
       </p>
       <p id="24da162d-0296-80c2-a1ee-cae6734b7cc2" className="">
@@ -424,11 +400,7 @@ export const c = (
         to the outer surface of the drainage tube, in contact with the urethra
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          1
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          4
+          14
         </sup>
         . The hydrogel for HydroGuard consists of a thin gelatin-starch layer
         impregnated with phages, with a thicker gelMA outer layer. This is done
@@ -436,32 +408,20 @@ export const c = (
         prior to the controlled phage release
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          1
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          5
+          15
         </sup>
         . Gelatin, a biocompatible hydrogel base, provides a non-toxic, low
         immunogenicity, and biocompatible base for the gel
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          1
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          6
+          16
         </sup>
         . Typically, gelatin-based hydrogels are not as structurally sound in
         comparison to fully synthetic gels, owing to their swelling properties
         and reactivity to external stimuli
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          1
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          6
+          16
         </sup>
         . Physically crosslinked gelatin hydrogels rely on weak, non-covalent
         bonds for structure, which is unlikely to confer mechanical stability
@@ -470,11 +430,7 @@ export const c = (
         between polymer networks and provides the gel with far more stability
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          1
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          6
+          16
         </sup>
         . However, typical chemical crosslinking agents posed toxicity concerns
         during the design process, so we opted for functionalized gelatin that,
@@ -497,11 +453,7 @@ export const c = (
           0.7% w/v, depending on the concentration of polymer in solution
           <span />
           <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-            1
-          </sup>
-          <span />
-          <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-            7
+            17
           </sup>
           . Therefore, the optimal concentration of Irgacure for GelMA synthesis
           was to be empirically determined, and found to be 0.5% w/v. The
@@ -511,11 +463,7 @@ export const c = (
           starting amount of gelatin in grams, also have a smaller pore size
           <span />
           <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-            1
-          </sup>
-          <span />
-          <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-            7
+            17
           </sup>
           .
         </p>
@@ -554,22 +502,14 @@ export const d = (
         minimizing the effects of phage-resistant strains
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          1
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          8
+          18
         </sup>
         . Further, by using a phage cocktail, a variety of organisms involved in
         biofilm formation can be targeted whilst not disturbing the human
         microbiome
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          1
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          9
+          19
         </sup>
         , ensuring immediate bacterial disruption and proliferation within the
         biofilm.
@@ -582,21 +522,13 @@ export const d = (
         upstream
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          0
+          20
         </sup>
         . φFL1C(Δ36)PnisA is an engineered derivative of ΦEf11, which contains a
         nisin-inducible cassette
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          0
+          20
         </sup>
         . It has been specifically engineered so that when integrated into the
         OG1RF strain of <em>E. faecalis </em>and external induction with nisin
@@ -605,11 +537,7 @@ export const d = (
         begins
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          0
+          20
         </sup>
         . In addition, ΦEf11-derived integrase systems have been developed into
         integration plasma vectors by Yang et al., which provide stable
@@ -617,11 +545,7 @@ export const d = (
         chromosomal DNA of OGR1F
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          1
+          21
         </sup>
         .
       </p>
@@ -633,82 +557,50 @@ export const d = (
         is a <em>Myoviridae</em> phage
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
+          22
         </sup>
         . It exhibits strong lytic activity against a variety of
         <em>E. faecalis</em> strains, including the vancomycin-resistant strain
         V583 and <em>E. faecalis</em> with mature biofilms over two weeks old
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
+          22
         </sup>
         . SFQ1 is a <em>Siphobiridae</em> phage
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          3
+          23
         </sup>
         . It is characterized by its short latent period of ~ 10 minutes and a
         large burst size of ~110 PFU/cell
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          3
+          23
         </sup>
         . It has been documented that SFQ1 is able to degrade 24-hour to
         72-hour-old biofilms formed by OGR1F strain within 6 hours
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          3
+          23
         </sup>
         . These biofilms are typically difficult to target with conventional
         antibiotics, so SFQ1 is a good candidate for the phage cocktail
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          3
+          23
         </sup>
         . SFQ1’s mode of action is typically through its recognition of
         <em>E. facelis</em> specific surface receptors, including their teichoic
         acids, surface polysaccharides, and their poli and ComEA proteins
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          3
+          23
         </sup>
         . They also bind to and recognize <em>E. faecalis</em> wall-associated
         carbohydrate moieties
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          3
+          23
         </sup>
         . Once SFQ1 injects its DNA, hijacks the host cell’s replication
         machinery and produces its progeny, host cell lysis occurs, which is
@@ -716,31 +608,19 @@ export const d = (
         <em>E. faecalis</em> peptidoglycan
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          3
+          23
         </sup>
         . These lytic enzymes are also key to the degradation of the host cell’s
         biofilm
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          3
+          23
         </sup>
         . This process directly degrades both the cellular and extracellular
         biofilm components
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          3
+          23
         </sup>
         .
       </p>
@@ -748,33 +628,21 @@ export const d = (
         Finally, vB_Efs8_KEN04 is a <em>Herelleviridiae </em>phage
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          4
+          24
         </sup>
         . vB_Efs8_KEN04 is an incredibly versatile phage against
         <em>E. faecalis</em> and was found effective against a variety of
         multidrug-resistant <em>E. faecalis </em>and their biofilms
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          4
+          24
         </sup>
         . It is a tolerant phage that is stable from a pH of 3 to 7 and a
         temperature range of -80C to 37C. This resistance to environmental
         stresses makes it a very good candidate for the cocktail
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          4
+          24
         </sup>
         .
       </p>
@@ -819,22 +687,14 @@ export const d = (
         present, partially inhibiting phage-induced lysis
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          5
+          25
         </sup>
         . This could be a limitation in the effectiveness of phage therapy for
         this application, and is regulated through a system present in
         <em>E. faecalis</em> with LytSR and IrgAB
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          5
+          25
         </sup>
         . This system would likely not be present in the genetically engineered
         constitutively GelE expressing <em>E. coli</em> used in this model
@@ -846,11 +706,7 @@ export const d = (
         bladder and serve different purposes, and can be present in urine
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          6
+          26
         </sup>
         , which would be in contact and flow through a catheter. When designing
         a GelMA hydrogel for this application in particular, properties were
@@ -863,11 +719,7 @@ export const d = (
         tissue showing 11.665 mg/kg of MMP-2
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          6
+          26
         </sup>
         . MMP-2 and MMP-9 can diffuse into hydrophilic networks, which has been
         investigated in PEGDA hydrogels hydrogel at a rate depending on the
@@ -875,11 +727,7 @@ export const d = (
         producing restricted and slower diffusion
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          7
+          27
         </sup>
         . Most significantly, MMP-9 and MMP-2 have specific gelatin targets that
         they are able to degrade, with MMP-2 cleaving gelatin type I and
@@ -888,29 +736,17 @@ export const d = (
         and V
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
+          28
         </sup>
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          8
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          9
+          29
         </sup>
         . Conversely, <em>E. faecalis</em> GelE targets gelatin, soluble
         collagens, and insoluble collagens, with less selective targeting
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          3
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          0
+          30
         </sup>
         . The selectivity of MMP-9 and MMP-2 has shown promise for another kind
         of selectively degraded hydrogel, where higher levels of MMP-2 are
@@ -920,11 +756,7 @@ export const d = (
         targeting and degradations
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          3
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          1
+          31
         </sup>
         . A hydrogel with higher crosslinking then should restrict the diffusion
         of MMP-9 and MMP-2 enzymes and reduce the availability of accessible
@@ -943,11 +775,7 @@ export const d = (
         cells, reducing effectiveness
         <span />
         <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          3
-        </sup>
-        <span />
-        <sup style={{ transform: "scale(0.6)", display: "inline-block" }}>
-          2
+          32
         </sup>
         . Therefore, we hope to use our novel solution combination of hydrogel
         and phage therapy to combat catheter-based urinary tract infections.
