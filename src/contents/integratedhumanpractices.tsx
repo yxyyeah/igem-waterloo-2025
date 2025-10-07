@@ -90,7 +90,6 @@ const bill = (
   <>
     <div id="282a162d-0296-8062-8210-c53d7bb1e8b3" className="page sans">
       <header>
-        <h1 className="page-title">Dr Bill Gibson</h1>
         <p className="page-description"></p>
       </header>
       <div className="page-body">
