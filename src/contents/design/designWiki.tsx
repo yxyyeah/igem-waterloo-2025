@@ -3,7 +3,7 @@ export const a = (
     <style>
       {`
       .force-style * {
-        color: #e5e7eb !important;
+        color: #24567E !important;
         font-family: 'Inter', sans-serif !important;
         font-size: 18px !important;
         line-height: 2 !important;
@@ -78,7 +78,7 @@ export const b = (
     <style>
       {`
       .force-style * {
-        color: #e5e7eb !important;
+        color: #24567E !important;
         font-family: 'Inter', sans-serif !important;
         font-size: 18px !important;
         line-height: 2 !important;
@@ -356,7 +356,7 @@ export const c = (
     <style>
       {`
       .force-style * {
-        color: #e5e7eb !important;
+        color: #24567E !important;
         font-family: 'Inter', sans-serif !important;
         font-size: 18px !important;
         line-height: 2 !important;
@@ -482,7 +482,7 @@ export const d = (
     <style>
       {`
       .force-style * {
-        color: #e5e7eb !important;
+        color: #24567E !important;
         font-family: 'Inter', sans-serif !important;
         font-size: 18px !important;
         line-height: 2 !important;
@@ -789,7 +789,7 @@ export const e = (
     <style>
       {`
       .force-style * {
-        color: #e5e7eb !important;
+        color: #24567E !important;
         font-family: 'Inter', sans-serif !important;
         font-size: 18px !important;
         line-height: 2 !important;
