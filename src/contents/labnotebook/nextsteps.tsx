@@ -58,96 +58,176 @@ const pfuassay = (
     <h4 style={{ textDecoration: "underline" }}>
       PFU Assay for Phages in Hydrogels
     </h4>
-    <p>Protocol adapted from {citeRef(3)}, {citeRef(4)}.</p>
+    <p>
+      Protocol adapted from {citeRef(3)}, {citeRef(4)}.
+    </p>
     {gap()}
     <em>
-      Plaque-forming units (PFUs) are quantified by the classic double-layer agar plaque assay: serial dilutions of the phage sample are mixed with host bacteria in soft agar and poured onto agar plates, then plaques (zones of lysis) are counted after incubation (3). This same approach applies to phages embedded in a hydrogel. For example, Abed et al. mixed a concentrated phage solution into a polymer (SA-CMC-HA) and induced crosslinking (with CaCl₂) to form a phage-containing gel (4). In our case, phage suspensions are mixed into GelMA precursor and UV-cured to embed the phage.    </em>
+      Plaque-forming units (PFUs) are quantified by the classic double-layer
+      agar plaque assay: serial dilutions of the phage sample are mixed with
+      host bacteria in soft agar and poured onto agar plates, then plaques
+      (zones of lysis) are counted after incubation (3). This same approach
+      applies to phages embedded in a hydrogel. For example, Abed et al. mixed a
+      concentrated phage solution into a polymer (SA-CMC-HA) and induced
+      crosslinking (with CaCl₂) to form a phage-containing gel (4). In our case,
+      phage suspensions are mixed into GelMA precursor and UV-cured to embed the
+      phage.{" "}
+    </em>
     {gap()}
     <strong>Prepare phage-hydrogel mixtures:</strong>
     <ul className="list-disc space-y-4" style={{ paddingLeft: "20px" }}>
-      <li>Make serial dilutions of the phage stock in buffer (e.g. LB or SM buffer)</li>
+      <li>
+        Make serial dilutions of the phage stock in buffer (e.g. LB or SM
+        buffer)
+      </li>
       <li>Insert phages into hydrogel via syringe</li>
     </ul>
     <strong>Section hydrogels and inoculate biofilm:</strong>
     <ul className="list-disc space-y-4" style={{ paddingLeft: "20px" }}>
-    <li>Cut the cured GelMA into equal-sized pieces (e.g. discs or blocks)</li>
-    <li>Add a fixed volume of biofilm to each piece
-      <ul className="list-disc space-y-4" style={{ paddingLeft: "20px" }}>
-        <li>A typical procedure is to use ~100-200 µL of an overnight bacterial culture (adjusted to OD₆₀₀≈0.2) per gel piece</li>
-      </ul>
-    </li>
-    <li>Incubate at 37 °C for ~24 h to allow bacterial biofilm formation and phage infection
-      <ul className="list-disc space-y-4" style={{ paddingLeft: "20px" }}>
-        <li>Place the gel in a well or container, add bacterial suspension, and incubate 24 h</li>
-      </ul>
-    </li>
+      <li>
+        Cut the cured GelMA into equal-sized pieces (e.g. discs or blocks)
+      </li>
+      <li>
+        Add a fixed volume of biofilm to each piece
+        <ul className="list-disc space-y-4" style={{ paddingLeft: "20px" }}>
+          <li>
+            A typical procedure is to use ~100-200µL of an overnight bacterial
+            culture (adjusted to OD₆₀₀≈0.2) per gel piece
+          </li>
+        </ul>
+      </li>
+      <li>
+        Incubate at 37°C for ~24h to allow bacterial biofilm formation and phage
+        infection
+        <ul className="list-disc space-y-4" style={{ paddingLeft: "20px" }}>
+          <li>
+            Place the gel in a well or container, add bacterial suspension, and
+            incubate 24h
+          </li>
+        </ul>
+      </li>
     </ul>
     <strong>Remove bacteria and rinse:</strong>
     <ul className="list-disc space-y-4" style={{ paddingLeft: "20px" }}>
-    <li>After incubation, carefully remove any liquid from the gel (pipette off supernatant)</li>
-    <li>Gently rinse the gel 1-2 times with PBS (e.g. 100 µL PBS, twice) to wash away non-adherent cells</li>
+      <li>
+        After incubation, carefully remove any liquid from the gel (pipette off
+        supernatant)
+      </li>
+      <li>
+        Gently rinse the gel 1-2 times with PBS (e.g. 100µL PBS, twice) to wash
+        away non-adherent cells
+      </li>
     </ul>
     <strong>Serial dilution and plaque assay:</strong>
     <ul className="list-disc space-y-4" style={{ paddingLeft: "20px" }}>
-      <li>Perform serial 10-fold dilutions of the released phage solution in a suitable broth (e.g. LB or TSB)</li>
-      <li>For each dilution, mix an aliquot (e.g. 100 µL) with an equal volume of fresh log-phase BL21 culture and 3-4 mL molten soft agar (0.5-0.7% agar). Pour the mixture onto an LB agar plate and let it solidify (double-layer agar method)
+      <li>
+        Perform serial 10-fold dilutions of the released phage solution in a
+        suitable broth (e.g. LB or TSB)
+      </li>
+      <li>
+        For each dilution, mix an aliquot (e.g. 100µL) with an equal volume of
+        fresh log-phase BL21 culture and 3-4mL molten soft agar (0.5-0.7% agar).
+        Pour the mixture onto an LB agar plate and let it solidify (double-layer
+        agar method)
         <ul className="list-disc space-y-4" style={{ paddingLeft: "20px" }}>
-          <li>Alternatively, spot 10 µL drops of each dilution onto a pre-made bacterial lawn (spot assay). Incubate the plates overnight at 37 °C. Count the plaques on plates that have 30-300 plaques; calculate PFU/mL in the original sample</li>
+          <li>
+            Alternatively, spot 10µL drops of each dilution onto a pre-made
+            bacterial lawn (spot assay). Incubate the plates overnight at 37°C.
+            Count the plaques on plates that have 30-300 plaques; calculate
+            PFU/mL in the original sample
+          </li>
         </ul>
       </li>
     </ul>
     <strong>Data Interpretation:</strong>
     <ul className="list-disc space-y-4" style={{ paddingLeft: "20px" }}>
-    <li>The PFU count from each gel reflects how many phages were active after release</li>
-    <li>Hydrogels loaded with a higher initial phage concentration should yield more plaques, up to saturation. In other words, as expected, a gel containing more phage (lower dilution) produces a higher PFU count in the assay. Include controls such as gel with no phage (should give 0 plaques) and phage without gel to verify the assay.
-    </li>
+      <li>
+        The PFU count from each gel reflects how many phages were active after
+        release
+      </li>
+      <li>
+        Hydrogels loaded with a higher initial phage concentration should yield
+        more plaques, up to saturation. In other words, as expected, a gel
+        containing more phage (lower dilution) produces a higher PFU count in
+        the assay. Include controls such as gel with no phage (should give 0
+        plaques) and phage without gel to verify the assay.
+      </li>
     </ul>
   </>
 );
 
-
 const lysisassay = (
-
   <>
     <h4 style={{ textDecoration: "underline" }}>
       OD600-Based Growth-Curve Lysis Assay
     </h4>
-    <p>Protocol adapted from {citeRef(1)}, {citeRef(2)}.</p>
+    <p>
+      Protocol adapted from {citeRef(1)}, {citeRef(2)}.
+    </p>
     {gap()}
     <em>
-    Measuring bacterial growth and phage-induced lysis by tracking optical density at 600 nm is a standard approach.  
-    In this type of assay, a known volume of host culture (diluted to a low OD₆₀₀) is mixed with phage and incubated in a 96-well plate, and OD₆₀₀ is recorded over time (1, 2). 
-    Patpatia et al. suggests that a successful lytic infection keeps the culture OD well below the uninfected control (e.g. &lt;50% of control by ~5 h). 
-    Golikova et al. likewise describe a 96‑well OD₆₀₀ screening: growth curves of bacteria with and without virus are compared, and a drop in OD₆₀₀ in the virus-treated wells indicates lysis.
+      Measuring bacterial growth and phage-induced lysis by tracking optical
+      density at 600 nm is a standard approach. In this type of assay, a known
+      volume of host culture (diluted to a low OD₆₀₀) is mixed with phage and
+      incubated in a 96-well plate, and OD₆₀₀ is recorded over time (1, 2).
+      Patpatia et al. suggests that a successful lytic infection keeps the
+      culture OD well below the uninfected control (e.g. &lt;50% of control by
+      ~5h). Golikova et al. likewise describe a 96‑well OD₆₀₀ screening: growth
+      curves of bacteria with and without virus are compared, and a drop in
+      OD₆₀₀ in the virus-treated wells indicates lysis.
     </em>
     {gap()}
     <strong>Initial OD600:</strong>
     <ul className="list-disc space-y-4" style={{ paddingLeft: "20px" }}>
       <li>
-        First measure OD₆₀₀ of the biofilm (blanked with medium), should typically be ~0.7 optimally
+        First measure OD₆₀₀ of the biofilm (blanked with medium), should
+        typically be ~0.7 optimally
       </li>
     </ul>
     <strong>Plate Setup and Infection:</strong>
     <ul className="list-disc space-y-4" style={{ paddingLeft: "20px" }}>
-      <li>Cut a piece/piece(s) of the phage-embedded GelMA hydrogel into the 96-well plate or even a flask</li>
-      <li>Dispense ~140–200 µL of the biofilm culture into the wells of a sterile 96-well plate</li>
-      <li>Prepare phage dilutions so that adding a small volume (e.g. 10 µL) yields the desired MOI and known titre</li>
-      <li>Add the phage suspension to the wells (and add plain medium to control wells)</li>
-      <li>Included at least three replicates for each condition and parallel no-phage controls</li>
+      <li>
+        Cut a piece/piece(s) of the phage-embedded GelMA hydrogel into the
+        96-well plate or even a flask
+      </li>
+      <li>
+        Dispense ~140–200µL of the biofilm culture into the wells of a sterile
+        96-well plate
+      </li>
+      <li>
+        Prepare phage dilutions so that adding a small volume (e.g. 10µL) yields
+        the desired MOI and known titre
+      </li>
+      <li>
+        Add the phage suspension to the wells (and add plain medium to control
+        wells)
+      </li>
+      <li>
+        Included at least three replicates for each condition and parallel
+        no-phage controls
+      </li>
     </ul>
     <strong>Incubation and Monitoring:</strong>
     <ul className="list-disc space-y-4" style={{ paddingLeft: "20px" }}>
-      <li>Incubate the plate at 37 °C with shaking</li>
-      <li>Using a plate reader, record OD₆₀₀ of each well at regular intervals (typically every 30–60 minutes for ~8–24 h)
+      <li>Incubate the plate at 37°C with shaking</li>
+      <li>
+        Using a plate reader, record OD₆₀₀ of each well at regular intervals
+        (typically every 30–60 minutes for ~8–24h)
         <ul className="list-disc space-y-4" style={{ paddingLeft: "20px" }}>
-          <li>In lieu of a plate reader, one could periodically remove samples and measure in a cuvette</li> 
+          <li>
+            In lieu of a plate reader, one could periodically remove samples and
+            measure in a cuvette
+          </li>
         </ul>
       </li>
     </ul>
     <strong>Data Interpretation:</strong>
     <ul className="list-disc space-y-4" style={{ paddingLeft: "20px" }}>
-    <li>Plot the OD₆₀₀ growth curves for each well</li>
-    <li>A lytic phage will cause the infected wells’ OD₆₀₀ to rise less (or fall) compared to the uninfected control</li>
+      <li>Plot the OD₆₀₀ growth curves for each well</li>
+      <li>
+        A lytic phage will cause the infected wells’ OD₆₀₀ to rise less (or
+        fall) compared to the uninfected control
+      </li>
     </ul>
   </>
 );
@@ -534,18 +614,23 @@ function References() {
         </li>
         {/* 2 */}
         <li id="ref2">
-        Golikova, A., Stiffler, A., & Silveira, C. (2025). Identification of phage lysis from environmental samples based on 96-well plate screening.{" "}
-        <a
+          Golikova, A., Stiffler, A., & Silveira, C. (2025). Identification of
+          phage lysis from environmental samples based on 96-well plate
+          screening.{" "}
+          <a
             href="https://www.protocols.io/view/identification-of-phage-lysis-from-environmental-s-dqy95xz6"
             target="_blank"
             style={{ color: "inherit" }}
           >
             https://www.protocols.io/view/identification-of-phage-lysis-from-environmental-s-dqy95xz6
-        </a>
+          </a>
         </li>
         {/* 3 */}
         <li id="ref3">
-          Richards, K., & Malik, D. J. (2021). Microencapsulation of Bacteriophages Using Membrane Emulsification in Different pH-Triggered Controlled Release Formulations for Oral Administration. Pharmaceuticals, 14(5), 424.{" "}
+          Richards, K., & Malik, D. J. (2021). Microencapsulation of
+          Bacteriophages Using Membrane Emulsification in Different pH-Triggered
+          Controlled Release Formulations for Oral Administration.
+          Pharmaceuticals, 14(5), 424.{" "}
           <a
             href="https://doi.org/10.3390/ph14050424"
             target="_blank"
@@ -556,7 +641,10 @@ function References() {
         </li>
         {/* 4 */}
         <li id="ref4">
-          Abed, S., Beig, M., Barzi, S. M., Shafiei, M., Shahraki, A. H., Sadeghi, S., & Sohrabi, A. (2024). Development of phage-containing hydrogel for treating Enterococcus faecalis-infected wounds. PLOS ONE, 19(10), e0312469.{" "}
+          Abed, S., Beig, M., Barzi, S. M., Shafiei, M., Shahraki, A. H.,
+          Sadeghi, S., & Sohrabi, A. (2024). Development of phage-containing
+          hydrogel for treating Enterococcus faecalis-infected wounds. PLOS ONE,
+          19(10), e0312469.{" "}
           <a
             href="https://doi.org/10.1371/journal.pone.0312469"
             target="_blank"
@@ -581,7 +669,10 @@ function References() {
         </li>
         {/* 6 */}
         <li id="ref6">
-          Ding, H., Yang, Y., Li, X., Cheung, G. S.-P., Matinlinna, J. P., Burrow, M., & Tsoi, J. K.-H. (2022). A simple AI-enabled method for quantifying bacterial adhesion on dental materials. Biomaterial Investigations in Dentistry, 9(1), 75–83.{" "}
+          Ding, H., Yang, Y., Li, X., Cheung, G. S.-P., Matinlinna, J. P.,
+          Burrow, M., & Tsoi, J. K.-H. (2022). A simple AI-enabled method for
+          quantifying bacterial adhesion on dental materials. Biomaterial
+          Investigations in Dentistry, 9(1), 75–83.{" "}
           <a
             href="https://doi.org/10.1080/26415275.2022.2114479"
             target="_blank"
@@ -592,7 +683,9 @@ function References() {
         </li>
         {/* 7 */}
         <li id="ref7">
-          Skogman, M. E., Vuorela, P. M., & Fallarero, A. (2016). A platform of anti-biofilm assays suited to the exploration of natural compound libraries. Journal of Visualized Experiments, (118).{" "}
+          Skogman, M. E., Vuorela, P. M., & Fallarero, A. (2016). A platform of
+          anti-biofilm assays suited to the exploration of natural compound
+          libraries. Journal of Visualized Experiments, (118).{" "}
           <a
             href="https://doi.org/10.3791/54829"
             target="_blank"
