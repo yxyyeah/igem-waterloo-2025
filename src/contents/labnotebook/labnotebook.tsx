@@ -39,7 +39,12 @@ function LabNotebookMain() {
       >
         <HydrogelBig />
       </div>
-      <NextSteps />
+      <div
+        className="flex flex-col px-[10%] py-[5%] cursor-pointer border-5 rounded-full border-transparent hover:border-blue-400 hover:shadow-[0_0_20px_5px_rgba(59,130,246,0.5)] transition-all"
+        onClick={() => navigate("/lab-notebook/nextSteps")}
+      >
+        <HydrogelBig />
+      </div>
     </div>
   );
 }
@@ -55,6 +60,7 @@ export function LabNotebook() {
         <Route path="ecoli" element={<Ecoli />} />
         <Route path="reactor" element={<Reactor />} />
         <Route path="hydrogel" element={<Hydrogel />} />
+        <Route path="nextsteps" element={<NextSteps />} />
       </Routes>
     </div>
   );

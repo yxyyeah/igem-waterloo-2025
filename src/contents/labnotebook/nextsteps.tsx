@@ -1,8 +1,11 @@
+import { lenisRef } from "../../utils/lenisInstance";
+
 function gap(x?: string) {
   return <div style={{ marginTop: x ?? "40px" }} />;
 }
 
 export function NextSteps() {
+  lenisRef.current?.lenis?.scrollTo(0, { immediate: true });
   return (
     <div>
       <style>{`
