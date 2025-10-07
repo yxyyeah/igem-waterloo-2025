@@ -88,9 +88,9 @@ export function Footer() {
       <div className="container">
         <div className="mx-auto max-w-7xl px-4 py-4">
           {/* Desktop: two rows of logos with the main mark and socials on the left */}
-          <div className="grid grid-cols-[20%_80%] items-center">
+          <div className="grid grid-cols-[25%_75%] items-center">
             {/* Left: main logo + socials */}
-            <div className="flex flex-col items-start gap-4 width-[30%]">
+            <div className="flex flex-col items-start gap-2 width-[25%]">
               <img
                 src="https://static.igem.wiki/teams/5572/public/wikiassets/wikifooter/waterloo-igem-logo.webp"
                 alt="Main mark"
@@ -107,7 +107,7 @@ export function Footer() {
                   <img
                     src="https://static.igem.wiki/teams/5572/public/wikiassets/wikifooter/social-media-icons/website-icon.webp"
                     alt="Website"
-                    className="h-6 w-6"
+                    className="h-auto w-6"
                   />
                 </a>
                 <a
@@ -119,7 +119,7 @@ export function Footer() {
                   <img
                     src="https://static.igem.wiki/teams/5572/public/wikiassets/wikifooter/social-media-icons/instagram-icon.webp"
                     alt="Instagram"
-                    className="h-6 w-6"
+                    className="h-auto w-6"
                   />
                 </a>
                 <a
@@ -131,7 +131,7 @@ export function Footer() {
                   <img
                     src="https://static.igem.wiki/teams/5572/public/wikiassets/wikifooter/social-media-icons/linkedin-icon.webp"
                     alt="LinkedIn"
-                    className="h-6 w-6"
+                    className="h-auto w-6"
                   />
                 </a>
                 <a
@@ -143,7 +143,7 @@ export function Footer() {
                   <img
                     src="https://static.igem.wiki/teams/5572/public/wikiassets/wikifooter/social-media-icons/gitlab-icon.webp"
                     alt="GitLab"
-                    className="h-6 w-6"
+                    className="h-auto w-6"
                   />
                 </a>
               </div>
