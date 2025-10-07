@@ -472,7 +472,7 @@ export function Engineering() {
               phage underneath the hydrogel,
             </p>
           ),
-          Learn: <p>This method</p>,
+          Learn: <p>This method seems to be effective for the current laboratory test. After 24 hours when the solution is followed up on, there appears to be holes in the hydrogel where it seems to be degraded. Additionally, the bubble of phages is completely disappeared, including the area around the injection site. This suggests that the biofilm has begun to degrade the hydrogel and release phages. Further engineering should include converting this test into a model that is cured around the catheter. </p>,
         },
         {
           title: "Optimization of Curing",
