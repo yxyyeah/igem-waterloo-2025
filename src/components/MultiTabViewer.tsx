@@ -78,7 +78,8 @@ export const MultiTabViewer: React.FC<MultiTabViewerProps> = ({ tabs }) => {
                   idx === activeIndex ? "text-black" : "text-white"
                 }`}
               >
-                {/* {_tab.title} */} {/* remove/add this line to hide/show the title on tabs */}
+                {/* {_tab.title} */}{" "}
+                {/* remove/add this line to hide/show the title on tabs */}
               </button>
             );
           })}
@@ -103,7 +104,9 @@ export const MultiTabViewer: React.FC<MultiTabViewerProps> = ({ tabs }) => {
           <div className="text-black mb-4">
             <div className="flex justify-between items-center mb-2">
               <div className="font-bold text-lg">{tabs[activeIndex].title}</div>
-              <div className="text-base text-gray-600">{tabs[activeIndex].date}</div>
+              <div className="text-base text-gray-600">
+                {tabs[activeIndex].date}
+              </div>
             </div>
             <div>{tabs[activeIndex].content}</div>
           </div>
