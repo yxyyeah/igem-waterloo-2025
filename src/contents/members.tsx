@@ -106,6 +106,11 @@ const labDesign = [
     lead: true,
   },
   {
+    name: "Mahnoor Butt",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/mahnoor-butt.webp",
+    lead: true,
+  },
+  {
     name: "Rhyan McLean",
     photo: "https://static.igem.wiki/teams/5572/public/photo/rhyan-mclean.webp",
     lead: true,
@@ -133,6 +138,10 @@ const labDesign = [
       "https://static.igem.wiki/teams/5572/public/photo/grace-delmistro.webp",
   },
   {
+    name: "Hannah Tao",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/hannah-tao.webp",
+  },
+  {
     name: "Jeremy Siu",
     photo: "https://static.igem.wiki/teams/5572/public/photo/jeremy-siu.webp",
   },
@@ -147,11 +156,7 @@ const labDesign = [
       "https://static.igem.wiki/teams/5572/public/photo/lauren-robinson.webp",
   },
   {
-    name: "Mahnoor Butt",
-    photo: "https://static.igem.wiki/teams/5572/public/photo/mahnoor-butt.webp",
-  },
-  {
-    name: "Moby",
+    name: "Moby Hall",
     photo: "https://static.igem.wiki/teams/5572/public/photo/mhall.webp",
   },
   {
@@ -225,6 +230,10 @@ const mathModeling = [
     photo: "https://static.igem.wiki/teams/5572/public/photo/ahyan-kabir.webp",
   },
   {
+    name: "Akshay Arora",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/akshay-arora.webp",
+  },
+  {
     name: "Angie Chen",
     photo:
       "https://static.igem.wiki/teams/5572/public/photo/angelina-chen.webp",
@@ -238,6 +247,10 @@ const mathModeling = [
     name: "Catherine Jin",
     photo:
       "https://static.igem.wiki/teams/5572/public/photo/catherine-jin.webp",
+  },
+  {
+    name: "Curtis Yeung",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/curtis-yeung.webp",
   },
   {
     name: "Elakshi Jain",
@@ -261,9 +274,22 @@ const mathModeling = [
     photo: "https://static.igem.wiki/teams/5572/public/photo/naomi-eshetu.webp",
   },
   {
+    name: "Samantha Schwartz",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/igem-logo.webp",
+  },
+  {
     name: "Sydney Sherwood",
     photo:
       "https://static.igem.wiki/teams/5572/public/photo/sydney-sherwood.webp",
+  },
+  {
+    name: "Tracy Hua",
+    photo: "https://static.igem.wiki/teams/5572/public/photo/igem-logo.webp",
+  },
+  {
+    name: "Yash Soobarah",
+    photo:
+      "https://static.igem.wiki/teams/5572/public/photo/yash-soobarah.webp",
   },
   {
     name: "Yusra Pervez",
