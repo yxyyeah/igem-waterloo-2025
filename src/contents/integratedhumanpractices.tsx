@@ -452,7 +452,212 @@ const wcmr = (
   </>
 );
 
+const overview = (
+  <div>
+    <p id="286a162d-0296-8027-bad0-c96079367828">
+      Catheter-associated urinary tract infections (CAUTIs) are a major concern
+      in healthcare, making up approximately 75% of all hospital-acquired
+      urinary tract infections. Biofilm formation on indwelling urinary
+      catheters leads to persistent infections that are difficult to treat and
+      contribute to rising antimicrobial resistance.
+    </p>
+    <p id="286a162d-0296-805a-b058-da42c21bd472">
+      When designing our project, it was important to us to take into
+      consideration not only the current treatments that are being explored in
+      the field of biomedical sciences and synthetic biology to combat CAUTIs,
+      but also the long-term viability of those solutions and how they would
+      benefit the vulnerable populations that CAUTIs disproportionately affect.
+      We also made sure to keep in mind the various health policies and
+      regulations related to medical devices in Canada while designing our
+      solution.
+    </p>
+    <p id="286a162d-0296-8014-abbb-e6654f775148">
+      Moreover, we decided to ensure that our solution would align with United
+      Nations Sustainable Development Goal #3: Ensure healthy lives and promote
+      well-being for all at all ages. It was important to us that we do our part
+      in contributing to the world reaching these goals by 2030.
+    </p>
+    <p id="286a162d-0296-80b9-af6c-ed173ce88562">
+      Learn more about the stakeholders we interviewed below.
+    </p>
+    <p id="286a162d-0296-80f1-b3de-dcbd91183514">
+      <strong>2. Summary of Sources and Findings</strong>
+    </p>
+    <p id="286a162d-0296-8024-a9c6-db79a75d7c3c">
+      [1] Gauron &amp; Bigand (2021): A clinical study demonstrated that
+      implementing evidence-based practices, like safety huddles and
+      catheter-use monitoring, can reduce CAUTI rates in post-surgical patients.
+      However, these procedural interventions do not address the biological root
+      cause: biofilm formation.
+    </p>
+    <p id="286a162d-0296-807f-9f7e-d4805ff3b0c8">
+      [2] Patel et al. (2023): Updated clinical guidelines emphasize minimizing
+      unnecessary catheter use and maintaining aseptic techniques. Despite
+      improvements, these strategies do not actively prevent biofilm formation
+      or respond to the chemical signals associated with early infection, such
+      as pH changes.
+    </p>
+    <p id="286a162d-0296-803a-b041-ef689d453e59">
+      [3] Flores-Mireles et al. (2019): This review details how CAUTIs account
+      for up to 40% of hospital-acquired infections. Biofilms form quickly and
+      are highly resistant to antibiotics. The authors stress the urgent need
+      for biofilm-targeted and preventative interventions beyond standard
+      hygiene practices.
+    </p>
+    <p id="286a162d-0296-80ef-9c1f-f21a85f82195">
+      [4] Saini et al. (2017): This study investigated antibiotic-coated
+      catheters in a murine model, showing reduced bacterial colonization and
+      inflammation. However, this method relies on antibiotics, raising concerns
+      about long-term resistance and lack of controlled, responsive release
+      mechanisms.
+    </p>
+    <p id="286a162d-0296-806a-82bc-c888b8848602">
+      [5] Williams et al. (2025): Use of chlorhexidine gluconate (CHG) during
+      catheter care reduced CAUTIs in a rehabilitation setting. However,
+      research is limited outside ICU settings, and antiseptic approaches do not
+      actively prevent biofilm formation.
+    </p>
+    <p id="286a162d-0296-801e-9e38-e8f580a82844">
+      [6] Na et al. (2024): A multicenter Korean study showed that infection
+      prevention programs (education, audits, protocols) lowered CAUTI rates.
+      Nonetheless, outcomes heavily depended on long-term compliance and do not
+      address microbial biofilms.
+    </p>
+    <p id="286a162d-0296-8072-b5bf-e8d9ba597f6a">
+      [7] Plando et al. (2024): A quality improvement initiative that combined
+      staff training, patient education, and protocol reviews led to a reduction
+      in CAUTIs. However, these behavioral approaches do not eliminate the
+      biological threats posed by biofilms.
+    </p>
+    <h3 id="286a162d-0296-80d0-b6d8-eca7ebd6933a">
+      <strong>3. Key Takeaways</strong>
+    </h3>
+    <ul id="286a162d-0296-8068-9b5b-f28e72edd545" className="bulleted-list">
+      <li style={{ listStyleType: "disc" }}>
+        Current prevention methods (aseptic techniques, catheter management,
+        antiseptic or antibiotic coatings) help reduce infection risk but{" "}
+        <strong>do not eliminate biofilm threats</strong>.
+      </li>
+    </ul>
+    <ul id="286a162d-0296-80f5-a9c6-f02e6159b3d2" className="bulleted-list">
+      <li style={{ listStyleType: "disc" }}>
+        The persistence of CAUTIs and biofilms calls for{" "}
+        <strong>novel, bioresponsive strategies</strong>.
+      </li>
+    </ul>
+    <ul id="286a162d-0296-80d0-a6fe-cedae22ebd96" className="bulleted-list">
+      <li style={{ listStyleType: "disc" }}>
+        Synthetic biology tools like pH-responsive hydrogels and enzyme delivery
+        systems may offer a more <strong>targeted and adaptive</strong> solution
+        to overcome limitations of existing technologies.
+      </li>
+    </ul>
+    <h3 id="286a162d-0296-8056-907f-fec91b153d5a">
+      <strong>References:</strong>
+    </h3>
+    <p id="286a162d-0296-80a6-baa5-fc369a9098be">
+      [1] G. Gauron and T. Bigand, "Implementation of evidence-based strategies
+      to reduce catheter-associated urinary tract infections among hospitalized,
+      post-surgical adults," <em>Am. J. Infect. Control</em>, vol. 49, no. 6,
+      pp. 843-845, Jun. 2021, doi: 10.1016/j.ajic.2020.11.016. [
+      <a
+        style={{ color: "inherit" }}
+        href="https://pubmed.ncbi.nlm.nih.gov/33221473/"
+      >
+        https://pubmed.ncbi.nlm.nih.gov/33221473/
+      </a>
+      ]
+    </p>
+    <p id="286a162d-0296-8099-8469-d72c23453c1b">
+      [2] P. K. Patel et al., "Strategies to prevent catheter-associated urinary
+      tract infections in acute-care hospitals: 2022 update,"{" "}
+      <em>Infect. Control Hosp. Epidemiol.</em>, vol. 44, no. 8, pp. 1209–1231,
+      2023, doi: 10.1017/ice.2023.137. [
+      <a
+        style={{ color: "inherit" }}
+        href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11287483/"
+      >
+        https://pmc.ncbi.nlm.nih.gov/articles/PMC11287483/
+      </a>
+      ]
+    </p>
+    <p id="286a162d-0296-80d0-b75d-d694d5bcd77d">
+      [3] A. Flores-Mireles, T. N. Hreha, and D. A. Hunstad, "Pathophysiology,
+      treatment, and prevention of catheter-associated urinary tract infection,"{" "}
+      <em>Top. Spinal Cord Inj. Rehabil.</em>, vol. 25, no. 3, pp. 228–240,
+      2019, doi: 10.1310/sci2503-228. [
+      <a
+        style={{ color: "inherit" }}
+        href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6743745/"
+      >
+        https://pmc.ncbi.nlm.nih.gov/articles/PMC6743745/
+      </a>
+      ]
+    </p>
+    <p id="286a162d-0296-80c1-89b0-f27c0b469358">
+      [4] H. Saini, A. Vadekeetil, S. Chhibber, and K. Harjai,
+      "Azithromycin-Ciprofloxacin-Impregnated Urinary Catheters Avert Bacterial
+      Colonization, Biofilm Formation, and Inflammation in a Murine Model of
+      Foreign-Body-Associated Urinary Tract Infections Caused by Pseudomonas
+      aeruginosa," <em>Antimicrob. Agents Chemother.</em>, vol. 61, no. 3, pp.
+      e01906-16, Mar. 2017, doi: 10.1128/AAC.01906-16. [
+      <a
+        style={{ color: "inherit" }}
+        href="https://pubmed.ncbi.nlm.nih.gov/28031194/"
+      >
+        https://pubmed.ncbi.nlm.nih.gov/28031194/
+      </a>
+      ]
+    </p>
+    <p id="286a162d-0296-8059-bab0-ee73f3195d00">
+      [5] L. Williams, F. Collins, and C. Hall-Thomas, "Wiping
+      catheter-associated urinary tract infections away with chlorhexidine
+      gluconate," <em>Rehabil. Nurs.</em>, vol. 50, no. 1, pp. 19-23, Feb. 2025,
+      doi: 10.1097/RNJ.0000000000000485. [
+      <a
+        style={{ color: "inherit" }}
+        href="https://pubmed.ncbi.nlm.nih.gov/39930581/"
+      >
+        https://pubmed.ncbi.nlm.nih.gov/39930581/
+      </a>
+      ]
+    </p>
+    <p id="286a162d-0296-80aa-ac26-e95d35dec301">
+      [6] S. H. Na et al., “Impact of infection prevention programs on
+      catheter-associated urinary tract infections analyzed in multicenter
+      study,” <em>J. Korean Med. Sci.</em>, vol. 39, no. 18, p. e151, May 2024,
+      doi: 10.3346/jkms.2024.39.e151. [
+      <a
+        style={{ color: "inherit" }}
+        href="https://pubmed.ncbi.nlm.nih.gov/38742291/"
+      >
+        https://pubmed.ncbi.nlm.nih.gov/38742291/
+      </a>
+      ]
+    </p>
+    <p id="286a162d-0296-806a-92de-f1f92b802b95">
+      [7] R. Plando et al., "Prevention and Control of Catheter-Associated
+      Urinary Tract Infection (CAUTI): A Patient Safety and Quality Improvement
+      Project," <em>Cureus</em>, vol. 16, no. 10, p. e72105, Oct. 2024, doi:
+      10.7759/cureus.72105. [
+      <a
+        style={{ color: "inherit" }}
+        href="https://pubmed.ncbi.nlm.nih.gov/39575052/"
+      >
+        https://pubmed.ncbi.nlm.nih.gov/39575052/
+      </a>
+      ]
+    </p>
+  </div>
+);
+
 const sections = [
+  {
+    id: "overview",
+    title: "Overview",
+    icon: <WaterDrop className="w-6 h-6" />,
+    content: overview,
+  },
   {
     id: "bradley",
     title: "Dr. Bradley Langford",
