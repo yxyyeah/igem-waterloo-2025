@@ -3,32 +3,32 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Card from "../components/card";
-import CautisText from "../assets/CautisText.svg?react";
-import UrinarySystem from "../assets/urinarysystem.svg?react";
-import textSvg from "../assets/sampletext.svg?react";
-import leftTextSvg from "../assets/risingtext.svg?react";
-import rightTextSvg from "../assets/righttext.svg?react";
-import MagnifyingGlass from "../assets/magnifyingGlass.svg?react";
-import CatheterSmall from "../assets/catheterSmall.svg?react";
-import CatheterZoom from "../assets/catheterZoom.svg?react";
-import Catheter2 from "../assets/Catheter2.svg?react";
-import Catheter3 from "../assets/Catheter3.svg?react";
-import Catheter4 from "../assets/Catheter4.svg?react";
-import Catheter5 from "../assets/Catheter5.svg?react";
-import Catheter6 from "../assets/Catheter6.svg?react";
-import Catheter7 from "../assets/Catheter7.svg?react";
-import Plaque from "../assets/plaque.svg?react";
+import CautisText from "../assets/CautisText.svg";
+import UrinarySystem from "../assets/urinarysystem.svg";
+import textSvg from "../assets/sampletext.svg";
+import leftTextSvg from "../assets/risingtext.svg";
+import rightTextSvg from "../assets/righttext.svg";
+import MagnifyingGlass from "../assets/magnifyingGlass.svg";
+import CatheterSmall from "../assets/catheterSmall.svg";
+import CatheterZoom from "../assets/catheterZoom.svg";
+import Catheter2 from "../assets/Catheter2.svg";
+import Catheter3 from "../assets/Catheter3.svg";
+import Catheter4 from "../assets/Catheter4.svg";
+import Catheter5 from "../assets/Catheter5.svg";
+import Catheter6 from "../assets/Catheter6.svg";
+import Catheter7 from "../assets/Catheter7.svg";
+import Plaque from "../assets/plaque.svg";
 import { SvgCarousel } from "../components/SvgCarousel";
 import OurSolution from "../assets/oursolution.svg?react";
 import WhiteBg from "../assets/whitebg.svg?react";
-import { useBackgroundColor } from "../context/BackgroundColorContext";
-import CatheterNew from "../assets/catheternew.svg?react";
-import FinalText from "../assets/finaltext.svg?react";
-import PlusPlus from "../assets/plusplus.svg?react";
 import LongText from "../assets/longtext.svg?react";
 import Shield from "../assets/shield.svg?react";
-import Phage from "../assets/phage.svg?react";
-import FinalWord from "../assets/finalword.svg?react";
+import { useBackgroundColor } from "../context/BackgroundColorContext";
+import CatheterNew from "../assets/catheternew.svg";
+import FinalText from "../assets/finaltext.svg";
+import PlusPlus from "../assets/plusplus.svg";
+import Phage from "../assets/phage.svg";
+import FinalWord from "../assets/finalword.svg";
 import { useNavigate } from "react-router-dom";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -369,10 +369,14 @@ export function Home() {
     <>
       <div className="flex flex-row">
         <div className="basis-4/9 place-self-center">
-          <CautisText className="w-full h-auto" />
+          <img src={CautisText} alt="Cautis Text" className="w-full h-auto" />
         </div>
         <div className="basis-5/9">
-          <UrinarySystem className="w-full h-auto" />
+          <img
+            src={UrinarySystem}
+            alt="Urinary System"
+            className="w-full h-auto"
+          />
         </div>
       </div>
 
@@ -401,63 +405,103 @@ export function Home() {
           id="mag"
           className="absolute top-[15%] right-[75%] w-[50%] h-auto flex items-center justify-center rotate-[50deg] z-10"
         >
-          <MagnifyingGlass className="w-full h-auto" />
+          <img
+            src={MagnifyingGlass}
+            alt="Magnifying Glass"
+            className="w-full h-auto"
+          />
         </div>
         <div className="relative z-5 -mt-[10%]">
           <div
             id="catheter"
             className="absolute inset-0 will-change-transform will-change-opacity"
           >
-            <CatheterSmall className="w-full h-auto rotate-[18deg] scale-155" />
+            <img
+              src={CatheterSmall}
+              alt="Catheter Small"
+              className="w-full h-auto rotate-[18deg] scale-155"
+            />
           </div>
           <div
             id="catheter2"
             className="absolute inset-0 will-change-transform will-change-opacity"
           >
-            <Catheter2 className="w-full h-auto rotate-[18deg] scale-155" />
+            <img
+              src={Catheter2}
+              alt="Catheter 2"
+              className="w-full h-auto rotate-[18deg] scale-155"
+            />
           </div>
           <div
             id="catheter3"
             className="absolute inset-0 will-change-transform will-change-opacity"
           >
-            <Catheter3 className="w-full h-auto rotate-[18deg] scale-155" />
+            <img
+              src={Catheter3}
+              alt="Catheter 3"
+              className="w-full h-auto rotate-[18deg] scale-155"
+            />
           </div>
           <div
             id="catheter4"
             className="absolute inset-0 will-change-transform will-change-opacity"
           >
-            <Catheter4 className="w-full h-auto rotate-[18deg] scale-155" />
+            <img
+              src={Catheter4}
+              alt="Catheter 4"
+              className="w-full h-auto rotate-[18deg] scale-155"
+            />
           </div>
           <div
             id="catheter5"
             className="absolute inset-0 will-change-transform will-change-opacity"
           >
-            <Catheter5 className="w-full h-auto rotate-[18deg] scale-155" />
+            <img
+              src={Catheter5}
+              alt="Catheter 5"
+              className="w-full h-auto rotate-[18deg] scale-155"
+            />
           </div>
           <div
             id="catheter6"
             className="absolute inset-0 will-change-transform will-change-opacity"
           >
-            <Catheter6 className="w-full h-auto rotate-[18deg] scale-155" />
+            <img
+              src={Catheter6}
+              alt="Catheter 6"
+              className="w-full h-auto rotate-[18deg] scale-155"
+            />
           </div>
           <div
             id="catheter7"
             className="absolute inset-0 will-change-transform will-change-opacity"
           >
-            <Catheter7 className="w-full h-auto rotate-[18deg] scale-155" />
+            <img
+              src={Catheter7}
+              alt="Catheter 7"
+              className="w-full h-auto rotate-[18deg] scale-155"
+            />
           </div>
 
           <div
             id="catheterZoom"
             className="absolute inset-0 will-change-transform will-change-opacity"
           >
-            <CatheterZoom className="w-full h-auto rotate-[18deg] -translate-y-[10%] scale-140" />
+            <img
+              src={CatheterZoom}
+              alt="Catheter Zoom"
+              className="w-full h-auto rotate-[18deg] -translate-y-[10%] scale-140"
+            />
           </div>
           <div
             id="plaque"
             className="absolute inset-0 will-change-transform will-change-opacity"
           >
-            <Plaque className="w-full h-auto rotate-[25deg] translate-y-[10%]" />
+            <img
+              src={Plaque}
+              alt="Plaque"
+              className="w-full h-auto rotate-[25deg] translate-y-[10%]"
+            />
           </div>
         </div>
         <div className="pt-[80%]"></div>
@@ -473,21 +517,29 @@ export function Home() {
           id="shield1"
         />
         <Shield className="absolute top-[64%] w-full h-auto" id="shield2" />
-        <Phage
+        <img
+          src={Phage}
+          alt="Phage"
           className="absolute top-[63%] w-full h-auto will-change-opacity scale-70"
           id="phage"
         />
       </div>
       <div className="relative mt-[20%] mb-[60%]" id="catheternew">
-        <CatheterNew
+        <img
+          src={CatheterNew}
+          alt="Catheter New"
           className="w-full h-auto scale-190 will-change-transform will-change-opacity"
           id="catheternew1"
         />
-        <FinalText
+        <img
+          src={FinalText}
+          alt="Final Text"
           className="absolute top-[10%] w-full h-auto scale-60 will-change-transform will-change-opacity"
           id="finaltext"
         />
-        <PlusPlus
+        <img
+          src={PlusPlus}
+          alt="Plus Plus"
           className="absolute -top-[30%] w-full h-auto will-change-opacity"
           id="plusplus"
         />
@@ -506,7 +558,9 @@ export function Home() {
 `}
       </style>
 
-      <FinalWord
+      <img
+        src={FinalWord}
+        alt="Final Word"
         className="w-full h-auto mb-[20%] cursor-pointer rounded hover-bounce will-change-transform"
         onClick={() => navigate("/design")}
       />

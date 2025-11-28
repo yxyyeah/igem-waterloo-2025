@@ -1,16 +1,14 @@
-import CardSvg from "../assets/card.svg?react";
-
-import React from "react";
+import CardSvg from "../assets/card.svg";
 
 interface CardProps {
-  textSvg?: React.FunctionComponent<React.SVGProps<SVGSVGElement>>;
+  textSvg?: string;
   showText?: boolean;
   id?: string;
   className?: string;
 }
 
 export default function Card({
-  textSvg: TextSvg,
+  textSvg,
   id,
   className,
   showText = true,
@@ -18,7 +16,7 @@ export default function Card({
   return (
     <div id={id} className={`relative w-full h-auto ${className}`}>
       {/* Card background */}
-      <CardSvg className="w-full h-auto" />
+      <img src={CardSvg} alt="Card Background" className="w-full h-auto" />
 
       {/* Text overlay (conditionally shown) */}
       <div
@@ -29,7 +27,9 @@ export default function Card({
             ${showText ? "opacity-100" : "opacity-0"}
         `}
       >
-        {TextSvg && <TextSvg className="w-full h-auto" />}
+        {textSvg && (
+          <img src={textSvg} alt="Card Text" className="w-full h-auto" />
+        )}
       </div>
     </div>
   );
