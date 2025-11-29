@@ -46,6 +46,14 @@ export function Home() {
   const [showCard3, setShowCard3] = useState(false);
 
   useGSAP(() => {
+    // Kill all existing ScrollTriggers to prevent conflicts
+    ScrollTrigger.getAll().forEach((st) => st.kill());
+
+    // Refresh ScrollTrigger after a brief delay to recalculate positions
+    setTimeout(() => {
+      ScrollTrigger.refresh();
+    }, 100);
+
     const tl = gsap.timeline();
     tl.to("#card2", {
       rotation: 10,
@@ -364,6 +372,11 @@ export function Home() {
       toggleActions: "play none none reset",
       markers: dev,
     });
+
+    // Cleanup function
+    return () => {
+      ScrollTrigger.getAll().forEach((st) => st.kill());
+    };
   });
 
   return (

@@ -11,6 +11,7 @@ import { IntegratedHumanPractices } from "./contents/integratedhumanpractices";
 import { LabNotebook } from "./contents/labnotebook/labnotebook";
 import { Education } from "./contents/education";
 import { Safety } from "./contents/safety";
+import { Awards } from "./contents/awards";
 
 interface Base {
   name: string | undefined;
@@ -121,6 +122,13 @@ const Pages: (Page | Folder)[] = [
         lead: "Describe how your team identified and addressed potential safety issues associated with your project.",
       },
     ],
+  },
+  {
+    name: "Awards",
+    title: "Awards",
+    path: "/awards",
+    component: Awards,
+    lead: "Celebrate Our Achievements! Discover the awards and recognitions our team has earned throughout the iGEM competition.",
   },
 ];
 

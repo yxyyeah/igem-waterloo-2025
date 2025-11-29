@@ -10,8 +10,30 @@ import { useState, useEffect } from "react";
 import "./FancyNavbar.css";
 import Logo from "../../assets/navbar_logo.svg?react";
 
+// Fireworks component
+const Fireworks = () => {
+  const particles = Array.from({ length: 12 });
+
+  return (
+    <div className="fireworks-container">
+      {particles.map((_, i) => (
+        <div
+          key={i}
+          className="firework-particle"
+          style={
+            {
+              "--angle": `${(i * 360) / 12}deg`,
+            } as React.CSSProperties
+          }
+        />
+      ))}
+    </div>
+  );
+};
+
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
+  const [showFireworks, setShowFireworks] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -60,6 +82,23 @@ export function Navbar() {
         </NavDropdown>
       );
     } else if ("path" in item && item.path) {
+      // Special handling for Awards with fireworks
+      if (item.name === "Awards") {
+        return (
+          <Nav.Link
+            key={`page-${pageIndex}`}
+            as={Link}
+            to={item.path}
+            onMouseEnter={() => setShowFireworks(true)}
+            onMouseLeave={() => setShowFireworks(false)}
+            style={{ position: "relative" }}
+          >
+            {item.name}
+            {showFireworks && <Fireworks />}
+          </Nav.Link>
+        );
+      }
+
       return (
         <Nav.Link key={`page-${pageIndex}`} as={Link} to={item.path}>
           {item.name}
