@@ -3,7 +3,6 @@ import { lenisRef } from "../utils/lenisInstance";
 import { useBackgroundColor } from "../context/BackgroundColorContext";
 import PageTitle from "../components/PageTitle";
 import medalVideo from "../assets/output_1.mp4";
-import medalSilver from "../assets/medal-silver.webp";
 
 export function Awards() {
   const { setColor } = useBackgroundColor();
@@ -39,7 +38,7 @@ export function Awards() {
           </video>
 
           <img
-            src={medalSilver}
+            src="https://static.igem.wiki/teams/5572/public/image/medal-silver.webp"
             alt="Silver Medal"
             className={`absolute top-0 left-0 w-full rounded-lg transform origin-center scale-108 transition-all duration-1000 ${videoEnded ? "opacity-100" : "opacity-0"}`}
           />
