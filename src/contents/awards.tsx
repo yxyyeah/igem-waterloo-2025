@@ -31,6 +31,7 @@ export function Awards() {
             className="w-full rounded-lg"
             autoPlay
             muted
+            playsInline
             onTimeUpdate={handleTimeUpdate}
           >
             <source src={medalVideo} type="video/mp4" />
@@ -45,7 +46,7 @@ export function Awards() {
         </div>
 
         <div className="text-center mt-20">
-          <p className="text-6xl font-black text-[#000080] drop-shadow-2xl animate-pulse tracking-wider">
+          <p className="text-5xl font-black text-[#000080] drop-shadow-2xl animate-pulse tracking-wider">
             🥳We won the Silver Medal🥳
           </p>
           <div className="mt-4 flex justify-center gap-2">

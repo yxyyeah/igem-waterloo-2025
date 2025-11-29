@@ -1,28 +1,22 @@
 import { useState } from "react";
 import LeftPrimary from "../assets/engineering/left-primary.svg?react";
 import RightPrimary from "../assets/engineering/right-primary.svg?react";
-import MiddleText1 from "../assets/middletext1.svg";
-import MiddleText2 from "../assets/middletext2.svg";
-import MiddleText3 from "../assets/middletext3.svg";
+import MiddleText1 from "../assets/middletext1.svg?react";
+import MiddleText2 from "../assets/middletext2.svg?react";
+import MiddleText3 from "../assets/middletext3.svg?react";
 
 const slides = [
   {
     id: 1,
-    content: (
-      <img src={MiddleText1} alt="Middle Text 1" className="w-full h-auto" />
-    ),
+    content: <MiddleText1 className="w-full h-auto" />,
   },
   {
     id: 2,
-    content: (
-      <img src={MiddleText2} alt="Middle Text 2" className="w-full h-auto" />
-    ),
+    content: <MiddleText2 className="w-full h-auto" />,
   },
   {
     id: 3,
-    content: (
-      <img src={MiddleText3} alt="Middle Text 3" className="w-full h-auto" />
-    ),
+    content: <MiddleText3 className="w-full h-auto" />,
   },
 ];
 

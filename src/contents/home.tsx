@@ -3,8 +3,8 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Card from "../components/card";
-import CautisText from "../assets/CautisText.svg";
-import UrinarySystem from "../assets/urinarysystem.svg";
+import CautisText from "../assets/CautisText.svg?react";
+import UrinarySystem from "../assets/urinarysystem.svg?react";
 import textSvg from "../assets/sampletext.svg";
 import leftTextSvg from "../assets/risingtext.svg";
 import rightTextSvg from "../assets/righttext.svg";
@@ -17,18 +17,18 @@ import Catheter4 from "../assets/Catheter4.svg";
 import Catheter5 from "../assets/Catheter5.svg";
 import Catheter6 from "../assets/Catheter6.svg";
 import Catheter7 from "../assets/Catheter7.svg";
-import Plaque from "../assets/plaque.svg";
+import Plaque from "../assets/plaque.svg?react";
 import { SvgCarousel } from "../components/SvgCarousel";
-import OurSolution from "../assets/oursolution.svg";
+import OurSolution from "../assets/oursolution.svg?react";
 import WhiteBg from "../assets/whitebg.svg?react";
-import Shield from "../assets/shield.svg";
+import Shield from "../assets/shield.svg?react";
 
 import { useBackgroundColor } from "../context/BackgroundColorContext";
-import CatheterNew from "../assets/catheternew.svg";
-import FinalText from "../assets/finaltext.svg";
-import PlusPlus from "../assets/plusplus.svg";
-import Phage from "../assets/phage.svg";
-import FinalWord from "../assets/finalword.svg";
+import CatheterNew from "../assets/catheternew.svg?react";
+import FinalText from "../assets/finaltext.svg?react";
+import PlusPlus from "../assets/plusplus.svg?react";
+import Phage from "../assets/phage.svg?react";
+import FinalWord from "../assets/finalword.svg?react";
 import { useNavigate } from "react-router-dom";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -382,14 +382,10 @@ export function Home() {
     <>
       <div className="flex flex-row">
         <div className="basis-4/9 place-self-center">
-          <img src={CautisText} alt="Cautis Text" className="w-full h-auto" />
+          <CautisText className="w-full h-auto" />
         </div>
         <div className="basis-5/9">
-          <img
-            src={UrinarySystem}
-            alt="Urinary System"
-            className="w-full h-auto"
-          />
+          <UrinarySystem className="w-full h-auto" />
         </div>
       </div>
 
@@ -510,11 +506,7 @@ export function Home() {
             id="plaque"
             className="absolute inset-0 will-change-transform will-change-opacity"
           >
-            <img
-              src={Plaque}
-              alt="Plaque"
-              className="w-full h-auto rotate-[25deg] translate-y-[10%]"
-            />
+            <Plaque className="w-full h-auto rotate-[25deg] translate-y-[10%]" />
           </div>
         </div>
         <div className="pt-[80%]"></div>
@@ -522,52 +514,36 @@ export function Home() {
 
       <SvgCarousel />
       <div className="relative" id="longtextscroll">
-        <img
-          src={OurSolution}
-          alt="Our Solution"
-          className="w-full h-full mt-[20%] p-[10%]"
-        />
+        <OurSolution className="w-full h-full mt-[20%] p-[10%]" />
         <img
           src="https://static.igem.wiki/teams/5572/public/image/longtext.svg"
           alt="Long Text"
           className="absolute w-full h-full -mt-[40%]"
         />
         <WhiteBg className="-mx-[27%] w-[140vw] h-full z-0 -mt-[10%]" />
-        <img
-          src={Shield}
-          alt="Shield"
+        <Shield
           className="absolute top-[40%] w-full h-auto will-change-transform will-change-opacity"
           id="shield1"
         />
-        <img
-          src={Shield}
-          alt="Shield"
+        <Shield
           className="absolute top-[64%] w-full h-auto"
           id="shield2"
         />
-        <img
-          src={Phage}
-          alt="Phage"
+        <Phage
           className="absolute top-[63%] w-full h-auto will-change-opacity scale-70"
           id="phage"
         />
       </div>
       <div className="relative mt-[20%] mb-[60%]" id="catheternew">
-        <img
-          src={CatheterNew}
-          alt="Catheter New"
+        <CatheterNew
           className="w-full h-auto scale-190 will-change-transform will-change-opacity"
           id="catheternew1"
         />
-        <img
-          src={FinalText}
-          alt="Final Text"
+        <FinalText
           className="absolute top-[10%] w-full h-auto scale-60 will-change-transform will-change-opacity"
           id="finaltext"
         />
-        <img
-          src={PlusPlus}
-          alt="Plus Plus"
+        <PlusPlus
           className="absolute -top-[30%] w-full h-auto will-change-opacity"
           id="plusplus"
         />
@@ -586,9 +562,7 @@ export function Home() {
 `}
       </style>
 
-      <img
-        src={FinalWord}
-        alt="Final Word"
+      <FinalWord
         className="w-full h-auto mb-[20%] cursor-pointer rounded hover-bounce will-change-transform"
         onClick={() => navigate("/design")}
       />
