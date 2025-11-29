@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { lenisRef } from "../utils/lenisInstance";
 import { useBackgroundColor } from "../context/BackgroundColorContext";
 import PageTitle from "../components/PageTitle";
-import medalVideo from "../assets/medal.mp4";
+import medalVideo from "../assets/output_1.mp4";
 import medalSilver from "../assets/medal-silver.webp";
 
 export function Awards() {
