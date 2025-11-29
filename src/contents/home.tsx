@@ -21,7 +21,6 @@ import Plaque from "../assets/plaque.svg";
 import { SvgCarousel } from "../components/SvgCarousel";
 import OurSolution from "../assets/oursolution.svg";
 import WhiteBg from "../assets/whitebg.svg?react";
-import LongText from "../assets/longtext.svg";
 import Shield from "../assets/shield.svg";
 
 import { useBackgroundColor } from "../context/BackgroundColorContext";
@@ -529,7 +528,7 @@ export function Home() {
           className="w-full h-full mt-[20%] p-[10%]"
         />
         <img
-          src={LongText}
+          src="https://static.igem.wiki/teams/5572/public/image/longtext.svg"
           alt="Long Text"
           className="absolute w-full h-full -mt-[40%]"
         />
