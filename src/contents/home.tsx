@@ -20,6 +20,7 @@ import Catheter7 from "../assets/Catheter7.svg";
 import Plaque from "../assets/plaque.svg?react";
 import { SvgCarousel } from "../components/SvgCarousel";
 import OurSolution from "../assets/oursolution.svg?react";
+import LongText from "../assets/longtext.svg?react";
 import WhiteBg from "../assets/whitebg.svg?react";
 import Shield from "../assets/shield.svg?react";
 
@@ -515,11 +516,7 @@ export function Home() {
       <SvgCarousel />
       <div className="relative" id="longtextscroll">
         <OurSolution className="w-full h-full mt-[20%] p-[10%]" />
-        <img
-          src="https://static.igem.wiki/teams/5572/public/image/longtext.svg"
-          alt="Long Text"
-          className="absolute w-full h-full -mt-[40%]"
-        />
+        <LongText className="absolute w-full h-full -mt-[40%]" />
         <WhiteBg className="-mx-[27%] w-[140vw] h-full z-0 -mt-[10%]" />
         <Shield
           className="absolute top-[40%] w-full h-auto will-change-transform will-change-opacity"
